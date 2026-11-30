@@ -3,13 +3,11 @@
 :order: 3
 :canonical_id: II.3
 :folio: §71
+:folios: §71, §72, §73, §74, §75, §76, §77, §78, §79
 :page: 74
 :title: Helmholtz's Physical Geometry and Rigid Bodies
 
 .. _efg-ch_02-sec_03_helmholtz-en:
-
-.. folio:: §71
-   :page: 74
 
 Helmholtz's Physical Geometry and Rigid Bodies
 ==============================================
@@ -20,9 +18,6 @@ Helmholtz's Physical Geometry and Rigid Bodies
 
 § 71. Is untrue if it means that the necessary reference of geometrical propositions to matter renders pure Geometry empirical,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §71
-   :page: p. 76
 
 .. _efg-p77:
 
@@ -38,9 +33,6 @@ This conclusion, I believe, is valid of all actual measurement. But the possibil
 
 § 72. And is inadequate to his conclusion if it means, what is true, that actual measurement involves approximately rigid bodies
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §72
-   :page: p. 78
 
 .. _efg-p79:
 
@@ -61,9 +53,6 @@ and we may suppose this network to form the occasion for our geometer's reflecti
 § 73. Geometry deals with an abstract matter, whose physical properties are disregarded; and Physics must presuppose Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §73
-   :page: p. 80
-
 **73.** The utility, for Dynamics, of our abstract geometrical matter, is sufficiently evident. For having, by its means, a power of determining the configurations of material systems in whatever part of space, and knowing that changes of configuration are not due to mere change of place, we are able to attribute these changes to the action of other matter, and thus to establish the notion of force, which would be impossible if change of shape might be due to empty space.
 
 .. _efg-p81:
@@ -78,9 +67,6 @@ Erdmann.
 § 74. Erdmann accepted the conclusions of Riemann and Helmholtz,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §74
-   :page: p. 81
-
 **74.** In connection with Riemann and Helmholtz, it is natural to consider Erdmann's philosophical work on their theories [#efg_fn92]_. This is certainly the most important book on the subject which has appeared from the philosophical side, and in spite of the fact that, like the whole theory of Riemann and Helmholtz, it is inapplicable to projective Geometry, it still deserves a very full discussion.
 
 .. _efg-p82:
@@ -92,18 +78,12 @@ Erdmann agrees throughout with the conclusions of Riemann and Helmholtz, except 
 § 75. And regarded the axioms as necessarily successive steps in classifying space as a species of manifold
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §75
-   :page: p. 82
-
 **75.** After a general introduction, and a short history of the development of Metageometry, Erdmann proceeds, in his second chapter, to discuss what are the axioms of Euclidean Geometry. The arithmetical axioms, as they are called, he leaves aside, as applying to magnitude in general; what we want here, he says, is a definition of space, for which the geometrical axioms are alone relevant. But a definition of space, he says—following Riemann—demands a genus of which space shall be a species, and this, since our space is psychologically unique, can only be furnished by analytical mathematics (p. 36). Now the space-forms dealt with by Geometry are magnitudes, and conceptions of magnitude are everywhere applied in Geometry. But before Riemann, only particular determinations of space could be exhibited as magnitudes, and thus the desired definition was impossible to obtain. Now, however, we can subsume space as a whole under a general conception of magnitude, and thus obtain, besides the space-intuition and the space-conception, a third form, namely, the conception of space as a magnitude (*Grössenbegriff vom Raum*, pp. 38–39). The definition of this will give us the complete, but not redundant, system of axioms, which could not be obtained by transforming the general intuition of space into the space-conception, for want of a plurality of instances (p. 40).
 
 .. _efg-76:
 
 § 76. His deduction involves four fallacious assumptions, namely:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §76
-   :page: p. 82
 
 .. _efg-p83:
 
@@ -114,9 +94,6 @@ Erdmann agrees throughout with the conclusions of Riemann and Helmholtz, except 
 § 77. That conceptions must be abstracted from a series of instances;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §77
-   :page: p. 83
-
 **77.** As regards the first point, it is to be observed that people certainly had some conception of space before Riemann invented the notion of a manifold, and that this conception was certainly something other than the common qualities of all the points, lines or figures in space. In the second place, Erdmann's view would make it impossible to conceive God, unless one were a polytheist, or the universe—unless, like Leibnitz, one imagined a series of possible worlds, set over against God, and none of them, therefore, a true Universe—or, to take an instance more likely to appeal to an empiricist, the necessarily unique centre of mass of the material universe. Any universal, in short, which is a bond or unity between things, and not merely a common property among independent objects, becomes impossible on Erdmann's view. We cannot, therefore, unless we adopt Mill's philosophy intact, regard the conception of space as demanding a series of instances from which to abstract. But even if we did so regard it, Riemann's manifolds would leave us without resources. For Euclidean space still appears as unique, at the end of his series of determinations. We have instances of manifolds, but not instances of Euclidean space. Thus if Erdmann's theory of conceptions were correct, he would still be left searching in vain for the conception of Euclidean space.
 
 .. _efg-78:
@@ -124,18 +101,12 @@ Erdmann agrees throughout with the conclusions of Riemann and Helmholtz, except 
 § 78. That all definition is classification;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §78
-   :page: p. 83
-
 **78.** The second point, the view that all definition is classification, is closely allied to the first, and the two together plunge us into the depths of scholastic formal logic. The same instances of things which could not, on Erdmann's view, be conceived, may now be adduced as things which cannot be defined. Whatever was said above applies here also, and the point need not, therefore, be further discussed [#efg_fn94]_.
 
 .. _efg-79:
 
 § 79. That conceptions of magnitude can be applied to space as a whole;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §79
-   :page: p. 84
 
 .. _efg-p84:
 

@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.1.4 (2026-11-30)
+------------------
+
+- Removed duplicate ``.. toctree::`` blocks alongside ``.. collection::`` in ``docsrc/foundations_of_geometry/index.rst`` and ``docsrc/principles_of_mathematics/index.rst``.
+- Migrated all 348 inline ``.. folio::`` directives across 43 section tracks into frontmatter ``:folio:`` / ``:folios:`` provenance metadata (307/307 folio badges resolved).
+- Authored concise, scholarly ``summary.rst`` (``:layout: book``) files for both Book Roots and all 17 chapter containers (19 summaries total), reaching ``issues=0 | advisories=0`` under ``publish audit-book --strict``.
+- Updated ``tests/test_codex.py`` to match the English-first folder-per-unit hierarchy (``*/index.rst``, ``*/summary.rst``, ``*/notes.rst``) and verify all container summaries.
+
 0.1.3 (2026-11-14)
 ------------------
 

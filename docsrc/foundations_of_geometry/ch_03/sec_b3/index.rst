@@ -3,13 +3,11 @@
 :order: 7
 :canonical_id: III.B.3
 :folio: §158
+:folios: §158, §159, §160, §161
 :page: 161
 :title: II. The Axiom of Dimensions
 
 .. _efg-ch_03-sec_b3-en:
-
-.. folio:: §158
-   :page: 161
 
 II. The Axiom of Dimensions
 ===========================
@@ -21,9 +19,6 @@ II. The Axiom of Dimensions
 § 158. Space must have a finite integral number of dimensions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §158
-   :page: p. 161
-
 .. _efg-p162:
 
 **158.** We have seen, in discussing the axiom of Free Mobility, that all position is relative, that is, a position exists only by virtue of relations [#efg_fn164]_. It follows that, if positions can be defined at all, they must be uniquely and exhaustively defined by some finite number of such relations. If Geometry is to be possible, it must happen that, after enough relations have been given to determine a point uniquely, its relations to any fresh known point are deducible from the relations already given. Hence we obtain, as an *à priori* condition of Geometry, logically indispensable to its existence, the axiom that *Space must have a finite integral number of Dimensions*. For every relation required in the definition of a point constitutes a dimension, and a fraction of a relation is meaningless. The number of relations required must be finite, since an infinite number of dimensions would be practically impossible to determine. If we remember our axiom of Free Mobility, and remember also that space is a continuum, we may state our axiom, for metrical Geometry, in the form given by Helmholtz (v. :ref:`Chap. I. § 25 <efg-25>`): "In a space of n dimensions, the position of every point is uniquely determined by the measurement of n continuous independent variables (coordinates). [#efg_fn165]_"
@@ -32,9 +27,6 @@ II. The Axiom of Dimensions
 
 § 159. But the restriction to three is empirical
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §159
-   :page: p. 162
 
 **159.** So much, then, is *à priori* necessary to metrical Geometry. The restriction of the dimensions to three seems, on the contrary, to be wholly the work of experience [#efg_fn166]_. This restriction cannot be logically necessary, for as soon as we have formulated any analytical system, it appears wholly arbitrary. Why, we are driven to ask, cannot we add a fourth coordinate to our *x*, *y*, *z*, or give a geometrical meaning to :math:`x^{4}`? In this more special form, we are tempted to regard the axiom of dimensions, like the number of inhabitants of a town, as a purely statistical fact, with no greater necessity than such facts have.
 
@@ -45,9 +37,6 @@ Geometry affords intrinsic evidence of the truth of my division of the axiom of 
 § 160. The general axiom follows from the relativity of position
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §160
-   :page: p. 162
-
 .. _efg-p163:
 
 **160.** Let us, since the point seems of some interest, repeat our proof of the apriority of this axiom from a slightly different point of view. We will begin, this time, from the most abstract conception of space, such as we find in Riemann's dissertation, or in Erdmann's extents. We have here, an ordered manifold, infinitely divisible and allowing of Free Mobility [#efg_fn168]_. Free Mobility involves, as we saw, the power of passing continuously from any one point to any other, by any course which may seem pleasant to us; it involves, also, that, in such a course, no changes occur except changes of mere position, *i.e.*, positions do not differ from one another in any qualitative way. (This absence of qualitative difference is the distinguishing mark of space as opposed to other manifolds, such as the colour- and tone-systems: in these, every element has a definite qualitative sensational value, whereas in space, the sensational value of a position depends wholly on its spatial relation to our own body, and is thus not intrinsic, but relative.) From the absence of qualitative differences among positions, it follows logically that positions exist only by virtue of other positions; one position differs from another just because they are two, not because of anything intrinsic in either. Position is thus defined simply and solely by relation to other positions. Any position, therefore, is completely defined when, and only when, enough such relations have been given to enable us to determine its relation to any new position, this new position being defined by the same number of relations. Now, in order that such definition may be at all possible, a finite number of relations must suffice. But every such relation constitutes a dimension. Therefore, if Geometry is to be possible, it is *à priori* necessary that space should have a finite integral number of dimensions.
@@ -56,9 +45,6 @@ Geometry affords intrinsic evidence of the truth of my division of the axiom of 
 
 § 161. The limitation to three dimensions, unlike most empirical knowledge, is accurate and certain
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §161
-   :page: p. 163
 
 .. _efg-p164:
 

@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: XLIX.1
 :folio: §412
+:folios: §412, §413, §414, §415
 :page: 429
 :title: Definitions of Various Spaces as Classes of Relations
 
@@ -11,9 +12,6 @@
 .. _pom-ch-49:
 .. _pom-ch-49-en:
 .. _pom-ch_49-sec_01-en:
-
-.. folio:: §412
-   :page: 429
 
 Definitions of Various Spaces as Classes of Relations
 =====================================================
@@ -25,9 +23,6 @@ Definitions of Various Spaces as Classes of Relations
 § 412. All kinds of spaces are definable in purely logical terms
 ----------------------------------------------------------------
 
-.. folio:: §412
-   :page: p. 429
-
 .. _pom-p429:
 
 .. _pom-p430:
@@ -38,9 +33,6 @@ Definitions of Various Spaces as Classes of Relations
 
 § 413. Definition of projective spaces of three dimensions
 ----------------------------------------------------------
-
-.. folio:: §413
-   :page: p. 430
 
 .. _pom-p431:
 
@@ -59,9 +51,6 @@ It seems scarcely necessary to give a formal definition of descriptive or metric
 § 414. Definition of Euclidean spaces of three dimensions
 ---------------------------------------------------------
 
-.. folio:: §414
-   :page: p. 432
-
 .. _pom-p433:
 
 **414.** (2) *Euclidean space of three dimensions.* A Euclidean space of three dimensions is a class of terms containing at least two members, and such that any two of them have one and only one asymmetrical one-one relation of a class, which will be called the class of vectors, defined by the following characteristics [#pom_fn432_2]_: the converse of a vector, or the relative product of two vectors, is a vector; if a given vector holds between *a* and *b*, *c* and *d*, then the vector which holds between *a* and *c* is the same as that which holds between *b* and *d*; any term of the space has any assigned relation of the class to at least one term of the space; if the *n*\ th power (where *n* is any integer) of any vector of the class is identity, then the vector itself is identity; there is a vector whose *n*\ th power is a given vector; any two vectors have one and only one symmetrical relation of a certain class having the following properties: the relation of any two vectors is measured by a real number, positive or negative, and is such that the relation of a vector to itself is always measured by a positive number, and that the measure of the relation of the relative product of two vectors to a third vector is the sum of the measures of their several relations to the third vector; there is a vector satisfying the definition of an irrational power of a vector given below; there are vectors which are not relative products of powers of two given vectors; if *i*, *j*, *k* be three vectors, no one of which is a relative product of powers of one or both of the others, then all vectors are relative products of powers of *i*, *j*, *k*.
@@ -76,9 +65,6 @@ This definition is, of course, by no means the only one which can be given of Eu
 
 § 415. Definition of Clifford’s spaces of two dimensions
 --------------------------------------------------------
-
-.. folio:: §415
-   :page: p. 434
 
 **415.** As another example which may serve to enlarge our ideas, I shall take the space invented by Clifford, or rather the space which is formally analogous to his surface of zero curvature and finite extent [#pom_fn434_1]_. I shall first briefly explain the nature of this space, and then proceed to a formal definition. Spaces of the type in question may have any number of dimensions, but for the sake of simplicity I shall confine myself to two dimensions. In this space, most of the usual Euclidean properties hold as regards figures not exceeding a certain size; that is to say, the sum of the angles of a triangle is two right angles, and there are motions, which may be called translations, in which all points travel along straight lines. But in other respects, the space is very different from Euclidean space. To begin with, the straight line is a closed series, and the whole space has a finite area. In the second place, every motion is a translation; a circular transformation (*i.e.* one which preserves distances from a certain fixed point unaltered) is never a motion, *i.e.* never leaves every distance unaltered; but all translations can, as in Euclidean space, be compounded out of translations in two fixed directions. In this space, as in Euclid, we have parallels, *i.e.* straight lines which remain at a constant distance apart, and can be simultaneously described in a motion; also straight lines can be represented by linear equations. But the formula for distance is quite unlike the Euclidean formula. Thus if *πk* be the length of the whole straight line, and (*x*, *y*), (:math:`x'`, :math:`y'`) be the coordinates of any two points (choosing a system in which the straight line has a linear equation), then if *ω* be the angle between the lines *x* = 0, *y* = 0, the distance of the two points in question is *d*, where
 

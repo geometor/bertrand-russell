@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: XLVII.1
 :folio: §388
+:folios: §388, §389, §390, §391
 :page: 404
 :title: Critique of Euclid, Superposition, and Rigid Bodies
 
@@ -11,9 +12,6 @@
 .. _pom-ch-47:
 .. _pom-ch-47-en:
 .. _pom-ch_47-sec_01-en:
-
-.. folio:: §388
-   :page: 404
 
 Critique of Euclid, Superposition, and Rigid Bodies
 ===================================================
@@ -25,9 +23,6 @@ Critique of Euclid, Superposition, and Rigid Bodies
 § 388. Metrical geometry presupposes projective or descriptive geometry
 -----------------------------------------------------------------------
 
-.. folio:: §388
-   :page: p. 404
-
 .. _pom-p404:
 
 **388.** The subject of the present chapter is elementary Geometry, as treated by Euclid or by any other author prior to the nineteenth century. This subject includes the usual analytical Geometry, whether Euclidean or non-Euclidean; it is distinguished from projective and descriptive Geometry, not by any opposition corresponding to that of Euclid and non-Euclid, but by its method and its indefinables. The question whether its indefinables can, or cannot, be defined in terms of those of projective and descriptive Geometry, is a very difficult one, which I postpone to the :ref:`following chapter <pom-ch-48-relation-en>`. For the present, I shall develop the subject straightforwardly, in a manner as similar to Euclid’s as is consistent with the requisite generality and with the avoidance of fallacies. Metrical Geometry is logically subsequent to the two kinds which we have examined, for it necessarily assumes one or other of these two kinds, to which it merely adds further specifications. I shall, as a rule, assume descriptive Geometry, mentioning projective Geometry only in connection with points in which it shows important metrical differences from descriptive Geometry. In the former case, all the first twenty-six propositions of Euclid will hold. In the latter, the first, seventh, sixteenth, and seventeenth require modification; for these propositions assume, in one form or another, that the straight line is not a closed series. Propositions after the twenty-sixth—or, with a suitable definition of parallels, after the twenty-eighth—depend, with few exceptions, upon the postulate of parallels, and are therefore not to be assumed generally.
@@ -37,9 +32,6 @@ Critique of Euclid, Superposition, and Rigid Bodies
 § 389. Errors in Euclid
 -----------------------
 
-.. folio:: §389
-   :page: p. 404
-
 .. _pom-p405:
 
 **389.** Since Euclid still has popularly, and even with mathematicians, a reputation for rigour, in virtue of which his circumlocution and long-windedness are condoned, it may be worth while to point out, to begin with, a few of the errors in his first twenty-six propositions [#pom_fn404_1]_. To begin with the first proposition. There is no evidence whatever that the circles which we are told to construct intersect, and if they do not, the whole proposition fails. Euclid’s problems are often regarded as existence-theorems, and from this point of view, it is plain, the assumption that the circles in question intersect is precisely the same as the assumption that there is an equilateral triangle on a given base. And in elliptic space, where the straight line is a closed series, the construction fails when the length of the base exceeds half the length of the whole straight line. As regards the second and third propositions, there is nothing to be said, except that they are not existence-theorems. The corresponding existence-theorem—*i.e.* on any straight line, in either direction from a given point on the line, there is a point whose distance from the given point is equal to a given distance—is equivalent to the postulate concerning the circle, and is thus prior to the second and third propositions. With regard to the fourth, there is a great deal to be said; indeed Euclid’s proof is so bad that he would have done better to assume this proposition as an axiom [#pom_fn405_1]_. As the issues raised by this proof are of great importance, both to mathematics and to philosophy, I shall set forth its fallacies at some length.
@@ -48,9 +40,6 @@ Critique of Euclid, Superposition, and Rigid Bodies
 
 § 390. Superposition is not a valid method
 ------------------------------------------
-
-.. folio:: §390
-   :page: p. 405
 
 .. _pom-p406:
 
@@ -62,9 +51,6 @@ The fact is that motion, as the word is used by geometers, has a meaning entirel
 
 § 391. Errors in Euclid (continued)
 -----------------------------------
-
-.. folio:: §391
-   :page: p. 406
 
 .. _pom-p407:
 

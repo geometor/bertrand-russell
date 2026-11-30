@@ -3,13 +3,11 @@
 :order: 4
 :canonical_id: II.4
 :folio: §80
+:folios: §80, §81, §82, §83, §84, §85, §86, §87, §88, §89
 :page: 86
 :title: Erdmann's Axioms and the Epistemology of Mechanics
 
 .. _efg-ch_02-sec_04_erdmann-en:
-
-.. folio:: §80
-   :page: 86
 
 Erdmann's Axioms and the Epistemology of Mechanics
 ==================================================
@@ -21,18 +19,12 @@ Erdmann's Axioms and the Epistemology of Mechanics
 § 80. And that if conceptions of magnitude could be so applied, all the adjectives of space would result from their application
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §80
-   :page: p. 86
-
 **80.** This suggests the fourth and last of the above points, that the *qualities* of space, even if space could be successfully regarded as a magnitude, would have to be entirely omitted in such a manner of regarding it, and that, therefore, none of its important or essential properties would emerge from such treatment. For to regard space as a magnitude involves, as we saw, a comparison with something qualitatively similar, and an abstraction from the similar qualities. To some extent and by the help of certain doubtful arguments, such a comparison is instituted by Riemann and Erdmann; but when they have instituted it, they forget all about the common qualities on which its possibility depends. But these are precisely the fundamental properties of space, and those from which, as I shall endeavour to prove in Chapter III., the axioms common to Euclid and Metageometry follow *à priori*. Such are the dangers of the quantitative bias.
 
 .. _efg-81:
 
 § 81. Erdmann regards Geometry alone as incapable of deciding on the truth of the axiom of Congruence,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §81
-   :page: p. 86
 
 .. _efg-p87:
 
@@ -45,9 +37,6 @@ Erdmann's Axioms and the Epistemology of Mechanics
 § 82. Which he affirms to be empirically proved by Mechanics.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §82
-   :page: p. 88
-
 **82.** This hypothesis, however, is not introduced for its own sake, but only to usher in the Helmholtzian *deus ex machina*, Mechanics. For Mechanics proves—so Erdmann confidently continues—that rigidity must hold, not merely as to ratios, in the above restricted geometrical sense, but as to absolute magnitudes (p. 62). Hence we get at last true Congruence, empirical as Mechanics is empirical, and impossible to prove apart from Mechanics. I have already criticized Helmholtz's view of the dependence of Geometry on Mechanics, and need not here speak of it at length. It is a pity that Erdmann has in no way specified the procedure by which Mechanics decides the geometrical alternatives—indeed he seems to rely on the *ipse dixit* of Helmholtz. How, if Geometry would be totally unable to discover a change in dimensions of the kind suggested, the Laws of Motion, which throughout depend on Geometry, should be able to discover it if it existed, I am wholly at a loss to understand. Uniform motion in a straight line, for example, presupposes geometrical measurement; if this measurement is mistaken, what Mechanics imagines to be uniform motion is not really such, but Mechanics can never discover the discrepancy. If the Laws of Motion had been regarded as *à priori*, Geometry might possibly have been reinforced by them; but so long as they are empirical, they presuppose geometrical measurement, and cannot therefore condition or affect it.
 
 .. _efg-p89:
@@ -59,9 +48,6 @@ Erdmann's conclusion, in the second chapter, is that Congruence is probable, but
 § 83. The variety and inadequacy of Erdmann's tests of apriority
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §83
-   :page: p. 89
-
 .. _efg-p90:
 
 **83.** The third chapter, on the philosophical consequences of Metageometry, need not be discussed at length, since it deals rather with space than with Geometry. At the same time, it will be worth while to treat briefly of Erdmann's criterion of apriority. On this subject it is very difficult to discover his meaning, since it seems to vary with the topic he is discussing. Thus at one time (p. 147) he rejects most emphatically the Kantian connection of the *à priori* and the subjective [#efg_fn97]_, and yet at another time (p. 96) he regards every presentation of external things as partly *à priori*, partly empirical, merely because such a presentation is due to an interaction between ourselves and things, and is therefore partly due to subjective activity, partly due to outside objects. Hence, he says, the distinction is not between different presentations, but between different aspects of one and the same presentation. This seems to return wholly to the Kantian psychological criterion of subjectivity, with the added disadvantage that it makes the distinction, like that of analytic and synthetic, epistemologically worthless. And yet he never hesitates to pronounce every piece of knowledge in turn empirical. The fact seems to be, that where he wants a more logical criterion, he adopts a modification of Helmholtz's criterion for sensations. If space be an *à priori* form, he says, no experience could possibly change it (p. 108); but this Metageometry has proved not to be the case, since we can intuit the perceptions which non-Euclidean space would give us (p. 115). I have criticised this argument in discussing Helmholtz; at present we are concerned with Erdmann's criterion of apriority. The subjectivity-criterion—though he certainly uses it in discussing the apriority of space, and solemnly decides, by its means, that space is both *à priori* and empirical since a change either in us or in the outer world could change it (p. 97)—would seem, like several of his other tests, to be a lapse on his part: the criterion which he means to use is Helmholtz's. This criterion, I think, with a slight change of wording, might be accepted; it seems to me a necessary, but not a sufficient condition. The *à priori*, we may say, is not only that which no experience can change, but that without which experience would become impossible. It is the omission to discuss the conditions which render geometrical (and mechanical) experience possible, to my mind, which vitiates the empirical conclusions of Helmholtz and Erdmann. Why certain conditions should be necessary for experience—whether on account of the constitution of the mind, or for some other reason—is a further question, which introduces the relation of the *à priori* to the subjective. But in discussing the question as to what knowledge is *à priori*, as opposed to the question concerning the further consequences of apriority, it is well to keep to the purely logical criterion, and so preserve our independence of psychological controversies. The fact, if it be a fact, that the world might be such as to defy our attempts to know it, will not, with the above criterion, invalidate the conclusion that certain elements in knowledge are *à priori*; for whether fulfilled or not, they remain necessary conditions for the existence of any knowledge at all.
@@ -70,9 +56,6 @@ Erdmann's conclusion, in the second chapter, is that Congruence is probable, but
 
 § 84. Invalidate his final conclusions on the theory of Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §84
-   :page: p. 90
 
 .. _efg-p91:
 
@@ -94,9 +77,6 @@ Lotze.
 § 85. Lotze has discussed two questions in the theory of Geometry:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §85
-   :page: p. 93
-
 .. _efg-p93:
 
 **85.** Lotze's argument as regards Geometry [#efg_fn100]_—which follows a metaphysical argument as to the ontological nature of space, and assumes the results of this argument—consists of two parts: the first discusses the various meanings logically assignable (pp. 233–247) to the proposition that other spaces than Euclid's are possible, and the second criticizes, in detail, the procedure of Metageometry. The first of these questions is very important, and demands considerable care as to the logical import of a judgment of possibility. Although Lotze's discussion is excellent in many respects, I cannot persuade myself that he has hit on the only true sense in which non-Euclidean spaces are possible. I shall endeavour to make good this statement in the following pages.
@@ -105,9 +85,6 @@ Lotze.
 
 § 86. (1) He regards the possibility of non-Euclidean spaces as suggested by the subjectivity of space,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §86
-   :page: p. 93
 
 .. _efg-p94:
 
@@ -126,18 +103,12 @@ The second possibility also, Lotze thinks, is not that of Metageometry, but in t
 § 87. And rejects it owing to a mathematical misunderstanding,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §87
-   :page: p. 96
-
 **87.** Admitting, then, in Lotze's sense, the subjectivity of space, the above possibility does not seem so empty as he imagines. He discusses it briefly, however, in order to pass on to what he regards as the real meaning of Metageometry. In this he is guilty of a mathematical mistake, which causes much irrelevant reasoning. For he believes that Metageometry constructs its spaces out of straight lines and angles in all respects similar to Euclid's, whence he derives an easy victory in proving that these elements can lead only to the one space. In this he has been misled by the phraseology of non-Euclideans, as well as by Euclid's separation of definitions and axioms. For the fact is, of course, that straight lines are only fully defined when we add to the formal definition the axioms of the straight line and of parallels. Within Euclidean space, Euclid's definition suffices to distinguish the straight line from all other curves; the two axioms referred to are then absorbed into the definition of space. But apart from the restriction to Euclidean space, the definition has to be supplemented by the two axioms, in order to define completely the Euclidean straight line. Thus Lotze has misconceived the bearing of non-Euclidean constructions, and has simply missed the point in arguing as he does. The possibility contemplated by a non-Euclidean, if it fell under any of Lotze's cases, would fall under the second case discussed above.
 
 .. _efg-88:
 
 § 88. Having missed the most important sense of their possibility,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §88
-   :page: p. 96
 
 .. _efg-p97:
 
@@ -151,9 +122,6 @@ But these are a minority: most, more cautious, admit that our space, so far as o
 
 § 89. Which is that they fulfil the logical conditions to which any form of externality must conform
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §89
-   :page: p. 97
 
 .. _efg-p98:
 

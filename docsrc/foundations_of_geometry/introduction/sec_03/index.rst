@@ -3,13 +3,11 @@
 :order: 3
 :canonical_id: Intro.3
 :folio: §9
+:folios: §9
 :page: 5
 :title: Methodological Forecast of the Work
 
 .. _efg-introduction-sec_03-en:
-
-.. folio:: §9
-   :page: 5
 
 Methodological Forecast of the Work
 ===================================
@@ -20,9 +18,6 @@ Methodological Forecast of the Work
 
 § 9. Forecast of the work
 -------------------------
-
-.. folio:: §9
-   :page: p. 5
 
 .. _efg-p6:
 

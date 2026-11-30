@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: I.1
 :folio: §10
+:folios: §10, §11, §12, §13, §14, §15
 :page: 7
 :title: First Period: The Synthetic Period
 
@@ -11,9 +12,6 @@
 .. _efg-ch-01:
 .. _efg-ch-01-en:
 .. _efg-ch_01-sec_01-en:
-
-.. folio:: §10
-   :page: 7
 
 First Period: The Synthetic Period
 ==================================
@@ -24,9 +22,6 @@ First Period: The Synthetic Period
 
 § 10. Metageometry began by rejecting the axiom of parallels
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §10
-   :page: p. 7
 
 **10.** When a long established system is attacked, it usually happens that the attack begins only at a single point, where the weakness of the established doctrine is peculiarly evident. But criticism, when once invited, is apt to extend much further than the most daring, at first, would have wished.
 
@@ -39,9 +34,6 @@ So it has been with Geometry. The liquefaction of Euclidean orthodoxy is the axi
 
 § 11. Its history may be divided into three periods: the synthetic, the metrical and the projective
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §11
-   :page: p. 7
 
 .. _efg-p8:
 
@@ -65,9 +57,6 @@ First Period.
 § 12. The first period was inaugurated by Gauss,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §12
-   :page: p. 10
-
 **12.** The originator of the whole system, *Gauss*, does not appear, as regards strictly non-Euclidean Geometry, in any of his hitherto published papers, to have given more than results; his proofs remain unknown to us. Nevertheless he was the first to investigate the consequences of denying the axiom of parallels [#efg_fn8]_, and in his letters he communicated these consequences to some of his friends, among whom was Wolfgang Bolyai. The first mention of the subject in his letters occurs when he was only 18; four years later, in 1799, writing to W. Bolyai, he enunciates the important theorem that, in hyperbolic Geometry, there is a maximum to the area of a triangle. From later writings it appears that he had worked out a system nearly, if not quite, as complete as those of Lobatchewsky and Bolyai [#efg_fn9]_.
 
 It is important to remember, however, that Gauss's work on curvature, which *was* published, laid the foundation for the whole method of the second period, and was undertaken, according to Riemann and Helmholtz [#efg_fn10]_, with a view to an (unpublished) investigation of the foundations of Geometry. His work in this direction will, owing to its method, be better treated of under the second period, but it is interesting to observe that he stood, like many pioneers, at the head of two tendencies which afterwards diverged.
@@ -76,9 +65,6 @@ It is important to remember, however, that Gauss's work on curvature, which *was
 
 § 13. Whose suggestions were developed independently by Lobatchewsky
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §13
-   :page: p. 10
 
 .. _efg-p11:
 
@@ -91,9 +77,6 @@ In the introduction to his little German book, Lobatchewsky laments the slight i
 § 14. And Bolyai
 ~~~~~~~~~~~~~~~~
 
-.. folio:: §14
-   :page: p. 11
-
 .. _efg-p12:
 
 **14.** Very similar is the system of *Johann Bolyai*, so similar, indeed, as to make the independence of the two works, though a well-authenticated fact, seem all but incredible. Johann Bolyai first published his results in 1832, in an appendix to a work by his father Wolfgang, entitled; "Appendix, scientiam spatii absolute veram exhibens: a veritate aut falsitate Axiomatis XI. Euclidei (a priori haud unquam decidenda) independentem; adjecta ad casum falsitatis, quadratura circuli geometrica." Gauss, whose bosom friend he became at college  and remained through life, was, as we have seen, the inspirer of Wolfgang Bolyai, and used to say that the latter was the only man who appreciated his philosophical speculations on the axioms of Geometry; nevertheless, Wolfgang appears to have left to his son Johann the detailed working out of the hyperbolic system. The works of both the Bolyai are very rare, and their method and results are known to me only through the renderings of Frischauf and Halsted [#efg_fn13]_. Both as to method and as to results, the system is very similar to Lobatchewsky's, so that neither need detain us here. Only the initial postulates, which are more explicit than Lobatchewsky's, demand a brief attention. Frischauf's introduction, which has a philosophical and Newtonian air, begins by setting forth that Geometry deals with absolute (empty) space, obtained by abstracting from the bodies in it, that two figures are called congruent when they differ only in position, and that the axiom of Congruence is indispensable in all determination of spatial magnitudes. Congruence was to refer to geometrical bodies, with none of the properties of ordinary bodies except impenetrability (Erdmann, *Axiome der Geometrie*, p. 26). A straight line is defined as determined by two of its points [#efg_fn14]_, and a plane as determined by three. These premisses, with a slight exception as to the straight line, we shall hereafter find essential to every Geometry. I have drawn attention to them, as it is often supposed that non-Euclideans deny the axiom of Congruence, which, here and elsewhere, is never the case. The stress laid on this axiom by Bolyai is probably due to the influence of Gauss, whose work on the curvature of surfaces laid the foundation for the use made of congruence by Helmholtz.
@@ -102,9 +85,6 @@ In the introduction to his little German book, Lobatchewsky laments the slight i
 
 § 15. The purpose of all three was to show that the axiom of parallels could not be deduced from the others, since its denial did not lead to contradictions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §15
-   :page: p. 12
 
 .. _efg-p13:
 

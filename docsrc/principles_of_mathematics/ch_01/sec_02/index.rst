@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: I.2
 :folio: pom-§6
+:folios: pom-§6, pom-§7, pom-§8, pom-§9, pom-§10
 :page: 5
 :title: Logical Constants, Variables, and Relation to Pure Logic
 
 .. _pom-ch_01-sec_02-en:
-
-.. folio:: pom-§6
-   :page: 5
 
 Logical Constants, Variables, and Relation to Pure Logic
 ========================================================
@@ -20,9 +18,6 @@ Logical Constants, Variables, and Relation to Pure Logic
 
 § 6. And employs variables
 --------------------------
-
-.. folio:: pom-§6
-   :page: p. 5
 
 .. _pom-p6:
 
@@ -35,9 +30,6 @@ The distinction between a variable and a constant is somewhat obscured by mathem
 § 7. Which may have any value without exception
 -----------------------------------------------
 
-.. folio:: pom-§7
-   :page: p. 6
-
 .. _pom-p7:
 
 **7.** It is customary in mathematics to regard our variables as restricted to certain classes: in Arithmetic, for instance, they are supposed to stand for numbers. But this only means that *if* they stand for numbers, they satisfy some formula, *i.e.* the hypothesis that they are numbers implies the formula. This, then, is what is really asserted, and in this proposition it is no longer necessary that our variables should be numbers: the implication holds equally when they are not so. Thus, for example, the proposition “*x* and *y* are numbers implies (*x* + *y*)\ :math:`^{2}` = :math:`x^{2}` + 2\ *xy* + :math:`y^{2}`” holds equally if for *x* and *y* we substitute Socrates and Plato [#pom_fn7_1]_: both hypothesis and consequent, in this case, will be false, but the implication will still be true. Thus in every proposition of pure mathematics, when fully stated, the variables have an absolutely unrestricted field: any conceivable entity may be substituted for any one of our variables without impairing the truth of our proposition.
@@ -46,9 +38,6 @@ The distinction between a variable and a constant is somewhat obscured by mathem
 
 § 8. Mathematics deals with types of relations
 ----------------------------------------------
-
-.. folio:: pom-§8
-   :page: p. 7
 
 .. _pom-p8:
 
@@ -59,18 +48,12 @@ The distinction between a variable and a constant is somewhat obscured by mathem
 § 9. Applied mathematics is defined by the occurrence of constants which are not logical
 ----------------------------------------------------------------------------------------
 
-.. folio:: pom-§9
-   :page: p. 8
-
 **9.** Thus pure mathematics must contain no indefinables except logical constants, and consequently no premisses, or indemonstrable propositions, but such as are concerned exclusively with logical constants and with variables. It is precisely this that distinguishes pure from applied mathematics. In applied mathematics, results which have been shown by pure mathematics to follow from some hypothesis as to the variable are actually asserted of some constant satisfying the hypothesis in question. Thus terms which were variables become constant, and a new premiss is always required, namely: this particular entity satisfies the hypothesis in question. Thus for example Euclidean Geometry, as a branch of pure mathematics, consists wholly of propositions having the hypothesis “*S* is a Euclidean space.” If we go on to: “The space that exists is Euclidean,” this enables us to assert of the space that exists the consequents of all the hypotheticals constituting Euclidean Geometry, where now the variable *S* is replaced by the constant *actual space*. But by this step we pass from pure to applied mathematics.
 
 .. _pom-10:
 
 § 10. Relation of mathematics to logic
 --------------------------------------
-
-.. folio:: pom-§10
-   :page: p. 8
 
 .. _pom-p9:
 

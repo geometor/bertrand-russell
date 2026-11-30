@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: LI.1
 :folio: §423
+:folios: §423, §424, §425, §426, §427, §428, §429, §430, §431
 :page: 445
 :title: Logical Arguments Against Points and Vindication of Absolute Position
 
@@ -11,9 +12,6 @@
 .. _pom-ch-51:
 .. _pom-ch-51-en:
 .. _pom-ch_51-sec_01-en:
-
-.. folio:: §423
-   :page: 445
 
 Logical Arguments Against Points and Vindication of Absolute Position
 =====================================================================
@@ -24,9 +22,6 @@ Logical Arguments Against Points and Vindication of Absolute Position
 
 § 423. Absolute and relative position
 -------------------------------------
-
-.. folio:: §423
-   :page: p. 445
 
 .. _pom-p445:
 
@@ -40,9 +35,6 @@ The question as to which of these two theories applies to the actual world is, l
 
 § 424. Lotze’s arguments against absolute position
 --------------------------------------------------
-
-.. folio:: §424
-   :page: p. 446
 
 **424.** The arguments against the absolute theory are, in my opinion, one and all fallacious. They are best collected in Lotze’s *Metaphysic* (§108ff.). They are there confused with arguments for the subjectivity of space—an entirely distinct question, as should have been evident from the fact that Kant, in the *Critique*, appears to have advocated the theory of absolute position [#pom_fn446_1]_. Omitting arguments only bearing on this latter point, we have the following summary of Lotze’s arguments against absolute space.
 
@@ -63,9 +55,6 @@ The question as to which of these two theories applies to the actual world is, l
 § 425. Lotze’s theory of relations
 ----------------------------------
 
-.. folio:: §425
-   :page: p. 446
-
 .. _pom-p447:
 
 **425.** (1) All these arguments depend, at bottom, upon the first, the dogma concerning relations. As it is of the essence of the absolute theory to deny this dogma, I shall begin by examining it at some length [#pom_fn446_2]_. “All relations,” Lotze tells us, “only *are* as presentations in a relating consciousness, or as internal states in the real elements which, as we are wont to say, stand in these relations.” This dogma Lotze regards as self-evident, as indeed he well may; for I doubt if there is one anterior philosopher, unless it be Plato, who does not, consciously or unconsciously, employ the dogma as an essential part of his system. To deny it, therefore, is a somewhat hardy undertaking. Let us, nevertheless, examine the consequences to which the dogma leads us.
@@ -83,9 +72,6 @@ Thus the theory of relations propounded by Lotze is, in fact, a theory that ther
 § 426. The subject-predicate theory of propositions
 ---------------------------------------------------
 
-.. folio:: §426
-   :page: p. 448
-
 .. _pom-p449:
 
 **426.** Every proposition, true or false—so the present theory contends—ascribes a predicate to a subject, and—what is a corollary from the above—there is only one subject. The consequences of this doctrine are so strange, that I cannot believe they have been realised by those who maintain it. The theory is in fact self-contradictory. For if the Absolute has predicates, then there are predicates; but the proposition “there are predicates” is not one which the present theory can admit. We cannot escape by saying that the predicates merely qualify the Absolute; for the Absolute cannot be qualified by nothing, so that the proposition “there are predicates” is logically prior to the proposition “the Absolute has predicates.” Thus the theory itself demands, as its logical *prius*, a proposition without a subject and a predicate; moreover this proposition involves diversity, for even if there be only one predicate, this must be different from the one subject. Again, since there is a predicate, the predicate is an entity, and its predicability of the Absolute is a relation between it and the Absolute. Thus the very proposition which was to be non-relational turns out to be, after all, relational, and to express a relation which current philosophical language would describe as purely external. For both subject and predicate are simply what they are—neither is modified by its relation to the other. To be modified by the relation could only be to have some other predicate, and hence we should be led into an endless regress. In short, no relation ever modifies either of its terms. For if it holds between *A* and *B*, then it is between *A* and *B* that it holds, and to say that it modifies *A* and *B* is to say that it really holds between different terms *C* and *D*. To say that two terms which are related would be different if they were not related, is to say something perfectly barren; for if they were different, they would be other, and it would not be the terms in question, but a different pair, that would be unrelated. The notion that a term can be modified arises from neglect to observe the eternal self-identity of all terms and all logical concepts, which alone form the constituents of propositions [#pom_fn448_1]_. What is called modification consists merely in having at one time, but not at another, some specific relation to some other specific term; but the term which sometimes has and sometimes has not the relation in question must be unchanged, otherwise it would not be *that* term which had ceased to have the relation.
@@ -96,9 +82,6 @@ The general objection to Lotze’s theory of relations may be thus summed up. Th
 
 § 427. Lotze’s three kinds of Being
 -----------------------------------
-
-.. folio:: §427
-   :page: p. 449
 
 **427.** (2) I come now to the second of Lotze’s objections to empty space. This is again of a somewhat abstract logical character, but it is far easier to dispose of, since it depends upon a view more or less peculiar to Lotze. There are, it says, three and only three kinds of being, no one of which belongs to space. These are (*α*) the being of things, which consists in activity or the power to produce effects; (*β*) the validity of a truth; (*γ*) the being which belongs to the contents of our presentations.
 
@@ -125,9 +108,6 @@ Returning now to Lotze’s three kinds of being, it is sufficiently evident that
 § 428. Argument from the identity of indiscernibles
 ---------------------------------------------------
 
-.. folio:: §428
-   :page: p. 451
-
 .. _pom-p452:
 
 **428.** (3) Lotze’s third argument has been a great favourite, ever since Leibniz introduced it. All points, we are told, are exactly alike, and therefore any two must have the same mutual relation as any other two; yet their mutual distances must differ, and even, according to Lotze (though in this, in the sense in which he seems to mean it, he is mistaken), the relation of every pair must be peculiar to that pair. This argument will be found to depend again upon the subject-predicate logic which we have already examined. To be exactly alike can only mean—as in Leibniz’s Identity of Indiscernibles—not to have different predicates. But when once it is recognised that there is no essential distinction between subjects and predicates, it is seen that any two simple terms simply differ immediately—they are two, and this is the sum-total of their differences. Complex terms, it is true, have differences which can be revealed by analysis. The constituents of the one may be *A*, *B*, *C*, *D*, while those of the other are *A*, *E*, *F*, *G*. But the differences of *B*, *C*, *D* from *E*, *F*, *G* are still immediate differences, and immediate differences must be the source of all mediate differences. Indeed it is a sheer logical error to suppose that, if there were an ultimate distinction between subjects and predicates, subjects could be distinguished by differences of predicates. For before two subjects can differ as to predicates, they must already be two; and thus the immediate diversity is prior to that obtained from diversity of predicates. Again, two terms cannot be distinguished in the first instance by difference of relation to other terms; for difference of relation presupposes two distinct terms, and cannot therefore be the ground of their distinctness. Thus if there is to be any diversity at all, there must be immediate diversity, and this kind belongs to points.
@@ -141,9 +121,6 @@ Wherein, then, lies the plausibility of the notion that all points are exactly a
 § 429. Points are not active
 ----------------------------
 
-.. folio:: §429
-   :page: p. 452
-
 .. _pom-p453:
 
 **429.** (4) Lotze’s fourth argument is an endeavour to effect a *reductio ad absurdum*, by proving that, on the absolute theory, points must interact. The being of every point, Lotze contends, must consist in the fact that it distinguishes itself from every other, and takes up an invariable position relatively to every other. Many fallacies are contained in this argument. In the first place, there is what may be called the ratiocinator’s fallacy, which consists in supposing that everything has to be explained by showing that it is something else. Thus the being of a point, for Lotze, must be found in its difference from other points, while, as a matter of fact, its being is simply its being. So far from being explained by something else, the being of a point is presupposed in all other propositions about it, as *e.g.* in the proposition that the point differs from other points. Again, the phrase that the point distinguishes *itself* from all other points seems to be designed to imply some kind of self-assertion, as though the point would not be different unless it chose to differ. This suggestion helps out the conclusion, that the relations between points are in reality a form of interaction. Lotze, believing as he does that activity is essential to existence, is unable to imagine any other relation between existents than that of interaction. How hopelessly inapplicable such a view is, will appear from an analysis of interaction. Interaction is an enormously complex notion, presupposing a host of other relations, and involving, in its usual form, the distinction of a thing from its qualities—a distinction dependent on the subject-predicate logic already criticized. Interaction, to begin with, is either the simultaneous action of *A* on *B* and *B* on *A*, or the action of the present states of *A* and *B* conjointly on their states at the next instant. In either case it implies action. Action generally may be defined as a causal relation between one or more states of one or more things at the present instant and one or more states of the same or different things at a subsequent instant. When there is only one thing in both cases, the action is immanent if the thing be the same in cause and effect, transient if the cause be in one thing and the effect in another. In order to speak of action, rather than causality simply, it is necessary to suppose things enduring for a certain time, and having changing states. Thus the notion of interaction presupposes the following relations: (1) diversity between things; (2) diversity between the states of things; (3) simultaneity; (4) succession; (5) causality; (6) the relation of a thing to its states. This notion, involving, as a moment’s inspection shows, six simpler relations in its analysis, is supposed to be *the* fundamental relation! No wonder absurdities are produced by such a supposition. But the absurdities belong to Lotze, not to space. To reduce the relations of points to interactions, on the ground that interaction is the type of all relations, is to display a complete incapacity in the simplest problems of analysis. The relations of points are not interactions, any more than before and after, or diversity, or greater and less, are interactions. They are eternal relations of entities, like the relation of 1 to 2 or of interaction itself to causality. Points do not *assign* positions to each other, as though they were each other’s pew-openers: they eternally have the relations which they have, just like all other entities. The whole argument, indeed, rests upon an absurd dogma, supported by a false and scholastic logic.
@@ -152,9 +129,6 @@ Wherein, then, lies the plausibility of the notion that all points are exactly a
 
 § 430. Argument from the necessary truths of geometry
 -----------------------------------------------------
-
-.. folio:: §430
-   :page: p. 454
 
 .. _pom-p454:
 
@@ -166,9 +140,6 @@ The theory of necessity urged by Kant, and adopted here by Lotze, appears radica
 
 § 431. Points do not imply one another
 --------------------------------------
-
-.. folio:: §431
-   :page: p. 454
 
 .. _pom-p455:
 

@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: XLV.1
 :folio: §361
+:folios: §361, §362, §363, §364, §365, §366
 :page: 381
 :title: Pieri's Projective Postulates, Lines, and Involutions
 
@@ -11,9 +12,6 @@
 .. _pom-ch-45:
 .. _pom-ch-45-en:
 .. _pom-ch_45-sec_01-en:
-
-.. folio:: §361
-   :page: 381
 
 Pieri's Projective Postulates, Lines, and Involutions
 =====================================================
@@ -25,9 +23,6 @@ Pieri's Projective Postulates, Lines, and Involutions
 § 361. Recent threefold scrutiny of geometrical principles
 ----------------------------------------------------------
 
-.. folio:: §361
-   :page: p. 381
-
 .. _pom-p381:
 
 **361.** The foundations of Geometry have been subjected, in recent times, to a threefold scrutiny. First came the work of the non-Euclideans, which showed that various axioms, long known to be sufficient for certain results, were also necessary, *i.e.* that results inconsistent with the usual results but consistent with each other followed from the denial of those axioms. Next came the work of Dedekind and Cantor on the nature of continuity, which showed the necessity of investigating carefully the prerequisites of analytical Geometry. Lastly, a great change has been introduced by the Italian work on closed series, mentioned in Part IV, in virtue of which we are able, given a certain type of relation between *four* points of a line, to introduce an order of all the points of a line. The work of the non-Euclideans has, by this time, produced probably almost all the modifications that it is likely to produce in the foundations, while the work of Dedekind and Cantor only becomes relevant at a fairly advanced stage of Geometry. The work on closed series, on the contrary, being very recent, has not yet been universally recognized, although, as we shall see in the present chapter, it has enormously increased the range of pure projective Geometry.
@@ -36,9 +31,6 @@ Pieri's Projective Postulates, Lines, and Involutions
 
 § 362. Projective, descriptive and metrical geometry
 ----------------------------------------------------
-
-.. folio:: §362
-   :page: p. 381
 
 .. _pom-p382:
 
@@ -50,9 +42,6 @@ All Geometries, as commonly developed, agree in starting with points as indefina
 
 § 363. Projective points and straight lines
 -------------------------------------------
-
-.. folio:: §363
-   :page: p. 382
 
 .. _pom-p383:
 
@@ -67,18 +56,12 @@ Before proceeding further, let us consider for a moment what is meant by saying 
 § 364. Definition of the plane
 ------------------------------
 
-.. folio:: §364
-   :page: p. 384
-
 **364.** The next point is the definition of the plane. It is one of the merits of projective space that, unlike other spaces, it allows a very simple and easy definition of the plane. For this purpose, we need a new axiom, namely: If *a*, *b* be two distinct points, there is at least one point not belonging to *ab*. Let this be *c*. Then the plane is the class of points lying on any line determined by *c* and any point *x* of *ab*. That is, if *x* be any point of *ab*, and *y* any point of *cx*, then *y* is a point of the plane *cab*; and if *y* be a point of the plane *cab*, then there is some point *x* in *ab* such that *y* is a point of *cx*. It is to be observed that this definition will not apply to the Euclidean or hyperbolic plane, since in these two lines may fail to intersect. The exclusion of Euclidean and hyperbolic space results from the following axiom [#pom_fn384_2]_: “If *a*, *b*, *c* be three non-collinear points, and :math:`a'` be a point of *bc* other than *b* and *c*, :math:`b'` a point of *ac* other than *a* and *c*, then there is a point common to :math:`aa'` and :math:`bb'`.” By means of this axiom we can prove that the plane *cab* is the same as the plane *abc* or *bac*, and generally that, if *d*, *e*, *f* be any three non-collinear points of *abc*, the plane *def* coincides with the plane *abc*; we can also show that any two lines in a plane intersect.
 
 .. _pom-365:
 
 § 365. Harmonic ranges
 ----------------------
-
-.. folio:: §365
-   :page: p. 384
 
 .. _pom-p385:
 
@@ -90,9 +73,6 @@ Having obtained the harmonic range, we may proceed in two different directions. 
 
 § 366. Involutions
 ------------------
-
-.. folio:: §366
-   :page: p. 385
 
 .. _pom-p386:
 
