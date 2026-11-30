@@ -10,7 +10,8 @@ Alfred North Whitehead & Bertrand Russell — Principia Mathematica, Vol. I (191
 ================================================================================
 
 **Citation Key:** ``whitehead-russell:1910``
-* **Publication / Locus:** Cambridge: At the University Press (``*2.01``, p. 100)
+**Publication / Locus:** Cambridge: At the University Press (``*2.01``, p. 100)
+
 * **Context:** Formal symbolic execution of the logicist program announced in PoM (1903); analyzed by Hoenen in Caput V, §4.2.B.
 
 .. citation-formats::

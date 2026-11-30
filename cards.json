@@ -651,12 +651,12 @@
         "cite-whitehead-russell-1910"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Cross-Corpus Concordance",
-      "url": "https://geometor.github.io/bertrand-russell/concordance.html",
+      "url": "https://geometor.github.io/bertrand-russell/concordance/",
       "kicker": "GEOMETOR • bertrand-russell",
       "description": "This master concordance maps the foundational geometric arguments of Bertrand Russell across his two Cambridge treatises—An Essay on the Foundations of Geometry (1897) and The Principles of Mathematics (1903)—directly to the classical and…",
       "description_source": "fallback",
@@ -5137,6 +5137,9 @@
           "English"
         ]
       },
+      "bib": {
+        "citation_key": "russell_1897_pg52091"
+      },
       "labels": [
         "source-russell-1897-pg52091"
       ]
@@ -5188,17 +5191,17 @@
     "cite-staudt-1847": "bibliography/staudt-1847",
     "cite-whitehead-1898": "bibliography/whitehead-1898",
     "cite-whitehead-russell-1910": "bibliography/whitehead-russell-1910",
-    "concordance": "concordance",
-    "conc-hoenen-cap4-s2-superposition": "concordance",
-    "conc-hoenen-cap4-s3-congruence-thermometer": "concordance",
-    "conc-hoenen-cap4-s7-euclid-i1-circles": "concordance",
-    "conc-hoenen-cap4-s4-direction-angle": "concordance",
-    "conc-hoenen-cap3-continuum-points": "concordance",
-    "conc-hoenen-cap5-logicism-kant": "concordance",
-    "conc-pappus-staudt-harmonic-projective": "concordance",
-    "conc-pasch-peano-descriptive-geometry": "concordance",
-    "conc-cayley-klein-absolute-metrics": "concordance",
-    "conc-russell-evolution-1897-to-1903": "concordance",
+    "concordance": "concordance/index",
+    "conc-hoenen-cap4-s2-superposition": "concordance/index",
+    "conc-hoenen-cap4-s3-congruence-thermometer": "concordance/index",
+    "conc-hoenen-cap4-s7-euclid-i1-circles": "concordance/index",
+    "conc-hoenen-cap4-s4-direction-angle": "concordance/index",
+    "conc-hoenen-cap3-continuum-points": "concordance/index",
+    "conc-hoenen-cap5-logicism-kant": "concordance/index",
+    "conc-pappus-staudt-harmonic-projective": "concordance/index",
+    "conc-pasch-peano-descriptive-geometry": "concordance/index",
+    "conc-cayley-klein-absolute-metrics": "concordance/index",
+    "conc-russell-evolution-1897-to-1903": "concordance/index",
     "efg-ch-01-chapter": "foundations_of_geometry/ch_01/index",
     "efg-ch-01-metageometry": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-ch-01-metageometry-en": "foundations_of_geometry/ch_01/sec_01/index",

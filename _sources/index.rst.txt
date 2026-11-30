@@ -40,7 +40,7 @@ Key Features
 
       **Hoenen, Heath & Pappus Concordance**
 
-      The :doc:`Cross-Corpus Concordance <concordance>` links Russell's arguments directly to Fr. Peter Hoenen's Thomistic critique (*De Noetica Geometriae*), T. L. Heath's commentary on Euclid, and Pappus's projective cross-ratio.
+      The :doc:`Cross-Corpus Concordance </concordance/index>` links Russell's arguments directly to Fr. Peter Hoenen's Thomistic critique (*De Noetica Geometriae*), T. L. Heath's commentary on Euclid, and Pappus's projective cross-ratio.
 
    .. container:: home-feature-card
 
@@ -57,7 +57,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Cross-Corpus Concordance <concordance>` — Bidirectional mapping across Russell, Hoenen, Heath's Euclid, and Pappus
+      * :doc:`Cross-Corpus Concordance </concordance/index>` — Bidirectional mapping across Russell, Hoenen, Heath's Euclid, and Pappus
       * :doc:`Glossary <glossary>` — 27 projective, descriptive, metrical, and logicist terms
       * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — 44 biographical profiles and 24 primary/secondary editions
 
@@ -78,7 +78,7 @@ Reference & Project
    principles_of_mathematics/index
    people/index
    bibliography/index
-   concordance
+   concordance/index
    glossary
    usage/index
    about/index
