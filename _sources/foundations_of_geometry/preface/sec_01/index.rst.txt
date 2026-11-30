@@ -3,15 +3,13 @@
 :order: 1
 :canonical_id: Preface
 :folio: Preface
+:folios: Preface
 :page: v
 :title: Preface & Dedication (1897)
 
 .. _efg-preface:
 .. _efg-preface-en:
 .. _efg-preface-sec_01-en:
-
-.. folio:: Preface
-   :page: v
 
 Preface & Dedication (1897)
 ===========================

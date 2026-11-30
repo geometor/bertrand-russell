@@ -3,13 +3,11 @@
 :order: 3
 :canonical_id: IV.3
 :folio: §201
+:folios: §201, §202, §203, §204, §205, §206, §207, §208
 :page: 193
 :title: Contradictions of Empty Space vs. Real Spatial Order
 
 .. _efg-ch_04-sec_03-en:
-
-.. folio:: §201
-   :page: 193
 
 Contradictions of Empty Space vs. Real Spatial Order
 ====================================================
@@ -21,18 +19,12 @@ Contradictions of Empty Space vs. Real Spatial Order
 § 201. (3) The antinomy that space is relational and yet more than relational,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §201
-   :page: p. 193
-
 **201.** (3) *Space is at once relational and more than relational.* We have already touched on the question how far space is other than relations, but as this question is quite fundamental, as *relation* is an ambiguous and dangerous word, as I have made constant use of the relativity of space without attempting to define a relation, it will be necessary to discuss this antinomy at length.
 
 .. _efg-202:
 
 § 202. Seems to depend on the confusion of empty space with spatial order
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §202
-   :page: p. 193
 
 .. _efg-p194:
 
@@ -47,9 +39,6 @@ But such an explanation, though I believe it to be a first step towards a soluti
 § 203. Kant regarded empty space as the subject-matter of Geometry,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §203
-   :page: p. 194
-
 **203.** Let us consider what this empty space is. (I speak of "empty" space without necessarily implying the absence of matter, but only to denote a space which is not a mere order of material things.) Stumpf regards it as given in sense; Kant, in the last two arguments of his metaphysical deduction, argues that it is an intuition, not a concept, and must be known before spatial order becomes possible. I wish to maintain, on the contrary, that it is wholly conceptual; that space is given only as spatial order; that spatial relations, being given, appear as more than mere relations, and so become hypostatized; that when hypostatized, the whole collection of them is regarded as contained in empty space; but that this empty space itself, if it means more than the logical possibility of space-relations, is an unnecessary and self-contradictory assumption. Let us begin by considering Kant's arguments on this point.
 
 .. _efg-p195:
@@ -60,9 +49,6 @@ Leibnitz had affirmed that space was only relations, while Newton had maintained
 
 § 204. But the arguments of the Aesthetic are inconclusive on this point,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §204
-   :page: p. 195
 
 **204.** But can we agree in regarding empty space, the "infinite given whole," as really given? Must we not, in spite of Kant's argument, regard it as wholly conceptual? It is not required, in the first place, by the argument of the first half of this chapter, which required only that every *This* of sense-perception should be resolvable into *Thises*, and thus involved only an order among *Thises*, not anything given originally without reference to them at all. In the second place, Kant's two arguments [#efg_fn198]_ designed to prove that empty space is not conceptual, are inadequate to their purpose. The argument that the parts of space are not contained *under* it, but *in* it, proves certainly that space is not a general conception, of which spatial figures are the instances; but it by no means follows that empty space is not a conception. Empty space is undifferentiated and homogeneous; parts of space, or spatial figures, arise only by reference to some differentiating matter, and thus belong rather to spatial order than to empty space. If empty space be the pre-condition of spatial order, we cannot expect it to be connected with spatial relations as genus with species. But empty space may nevertheless be a universal conception; it may be related to spatial order as the state to the citizens. These are not instances of the state, but are contained in it; they also, in a sense, presuppose it, for a man can only become a citizen by being related to other citizens in a state [#efg_fn199]_.
 
@@ -75,18 +61,12 @@ The uniqueness of space, again, seems hardly a valid argument for its intuitiona
 § 205. And are upset by the mathematical antinomies, which prove that spatial order should be the subject-matter of Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §205
-   :page: p. 196
-
 **205.** Another ground for condemning empty space is to be found in the mathematical antinomies. For it is no solution, as Lotze points out (Metaphysik, Bk. II. Chap. I., § 106), to regard empty space as purely subjective: contradictions in a necessary subjective intuition form as great a difficulty as in anything else. But these antinomies arise only in connection with empty space, not with spatial order as an aggregate of relations. For only when space is regarded as possessed of some thinghood, can a whole or a true element be demanded. This we have seen already in connection with the Point. When space is regarded, so far as it is valid, as only spatial order, unbounded extension and infinite divisibility both disappear. What is divided is not spatial relations, but matter; and if matter, as we have seen that Geometry requires, consists of unextended atoms with spatial relations, there is no reason to regard matter either as infinitely divisible, or as consisting of atoms of finite extension.
 
 .. _efg-206:
 
 § 206. The apparent thinghood of space is a psychological illusion, due to the fact that spatial relations are immediately given
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §206
-   :page: p. 196
 
 .. _efg-p197:
 
@@ -96,9 +76,6 @@ The uniqueness of space, again, seems hardly a valid argument for its intuitiona
 
 § 207. The apparent divisibility of spatial relations is either an illusion, arising out of empty space, or the expression of the possibility of quantitatively different spatial relations
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §207
-   :page: p. 197
 
 **207.** The apparent divisibility of the relations which constitute spatial order, then, may be explained in two ways, though these are at bottom equivalent. We may take the relation as considered in connection with empty space, in which case it becomes more than a relation; but being falsely hypostatized, it appears as a complex thing, necessarily composed of elements, which elements, however, nowhere emerge until we analyze the pseudo-thing down to nothing, and arrive at the point. In this sense, the divisibility of spatial relations is an unavoidable illusion. Or again, we may take the relation in connection with the material atoms it relates. In this case, other atoms may be imagined, differently localized by different spatial relations. If they are localized on the straight line joining two of the original atoms, this straight line appears as divided by them. But the original relation is not really divided: all that has happened is, that two or more equivalent relations have replaced it, as two compounded relations of father and son may replace the equivalent relation of grandfather and grandson. These two ways of viewing the apparent divisibility are equivalent: for empty space, in so far as it is not illusion, is a name for the aggregate of possible space-relations. To regard a figure in empty space as divided, therefore, means, if it means anything, to regard two or more other possible relations as substituted for it, which gives the second way of viewing the question.
 
@@ -110,9 +87,6 @@ The same reference to matter, then, by which the antinomy of the Point was solve
 
 § 208. Externality is not a relation, but an aspect of relations. Spatial order, owing to its reference to matter, is a real relation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §208
-   :page: p. 198
 
 **208.** But in what sense does spatial order consist of relations? We have hitherto spoken of externality as a relation, and in a sense such a manner of speaking is justified. Externality, when predicated of anything, is an adjective of that thing, and implies a reference to some other thing. To this extent, then, externality is analogous to other relations; and only to this extent, in our previous arguments, has it been regarded as a relation. But when we take account of further qualities of relations, externality begins to appear, not so much as a relation, but rather as a necessary aspect or element in every relation. And this is borne out by the necessity, for the existence of relations, of some given form of externality.
 

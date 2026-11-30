@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: L.1
 :folio: §416
+:folios: §416, §417, §418, §419, §420, §421, §422
 :page: 437
 :title: The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
 
@@ -11,9 +12,6 @@
 .. _pom-ch-50:
 .. _pom-ch-50-en:
 .. _pom-ch_50-sec_01-en:
-
-.. folio:: §416
-   :page: 437
 
 The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
 ============================================================
@@ -24,9 +22,6 @@ The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
 
 § 416. The continuity of a projective space
 -------------------------------------------
-
-.. folio:: §416
-   :page: p. 437
 
 .. _pom-p437:
 
@@ -42,9 +37,6 @@ It is to be observed that Geometries, as they are treated now-a-days, do not beg
 
 § 417. The continuity of a metrical space
 -----------------------------------------
-
-.. folio:: §417
-   :page: p. 438
 
 .. _pom-p439:
 
@@ -63,18 +55,12 @@ The axiom that the points on a line form a continuous series may be put in the f
 § 418. An axiom of continuity enables us to dispense with the postulate of the circle
 -------------------------------------------------------------------------------------
 
-.. folio:: §418
-   :page: p. 440
-
 **418.** The axiom of continuity enables us to dispense with the postulate of the circle, and to substitute for it the following pair. (1) On any straight line there is a point whose distance from a given point on the line is less than a given distance. (2) On any straight line there is a point whose distance from a given point on or off the line is greater than a given distance. From these two assumptions, together with continuity, the existence of the circle can be proved. Since it is not possible, conversely, to deduce continuity from the circle, and since much of analytic Geometry might be false in a discontinuous space, it seems a distinct advance to banish the circle from our initial assumptions, and substitute continuity with the above pair of axioms.
 
 .. _pom-419:
 
 § 419. Is space prior to points?
 --------------------------------
-
-.. folio:: §419
-   :page: p. 440
 
 **419.** There is thus no mystery in the continuity of space, and no need of any notions not definable in Arithmetic. There is, however, among most philosophers, a notion that, in space, the whole is prior to the parts [#pom_fn440_2]_; that although every length, area, or volume can be divided into lengths, areas, or volumes, yet there are no indivisibles of which such entities are composed. According to this view, points are mere fictions, and only volumes are genuine entities. Volumes are not to be regarded as classes of points, but as wholes containing parts which are never simple. Some such view as this is, indeed, often put forward as giving the very essence of what should be called continuity. This question is distinct from the question of absolute and relative position, which I shall discuss in the :ref:`following chapter <pom-ch-51-points-en>`; For, if we regard position as relative, our present question will arise again concerning continuous portions of matter. This present question is, in fact, essentially concerned with continuity, and may therefore be appropriately discussed here.
 
@@ -89,18 +75,12 @@ Those who deny indivisible points as constituents of space have had, in the past
 § 420. Empirical premisses and induction
 ----------------------------------------
 
-.. folio:: §420
-   :page: p. 441
-
 **420.** An empirical premiss is a proposition which, for some reason or for no reason, I believe, and which, we may add, is existential. Having agreed to accept this proposition, we shall usually find, on examination, that it is complex, and that there are one or more sets of simpler propositions from which it may be deduced. If *P* be the empirical premiss, let *A* be the class of sets of propositions (in their simplest form) from which *P* may be deduced; and let two members of the class *A* be considered equivalent when they imply one another. From the truth of *P* we infer the truth of one set of the class *A*. If *A* has only one member, that member must be true. But if there are many members of the class *A*, not all equivalent, we endeavour to find some other empirical premiss :math:`P'`, implied by all sets of simple propositions of the class :math:`A'`. If now it should happen that the classes *A* and :math:`A'` have only one common member, and the other members of *A* are inconsistent with the other members of :math:`A'`, the common member must be true. If not, we seek a new empirical premiss :math:`P''`, and so on. This is the essence of induction [#pom_fn441_1]_. The empirical premiss is not in any essential sense a premiss, but is a proposition which we wish our deduction to arrive at. In choosing the premisses of our deduction, we are only guided by logical simplicity and the deducibility of our empirical premiss.
 
 .. _pom-421:
 
 § 421. There is no reason to desire our premisses to be self-evident
 --------------------------------------------------------------------
-
-.. folio:: §421
-   :page: p. 441
 
 .. _pom-p442:
 
@@ -110,9 +90,6 @@ Those who deny indivisible points as constituents of space have had, in the past
 
 § 422. Space is an aggregate of points, not a unity
 ---------------------------------------------------
-
-.. folio:: §422
-   :page: p. 442
 
 .. _pom-p443:
 

@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: I.1
 :folio: pom-§1
+:folios: pom-§1, pom-§2, pom-§3, pom-§4, pom-§5
 :page: 3
 :title: Pure Mathematics as Formal Implication (p implies q)
 
@@ -11,9 +12,6 @@
 .. _pom-ch-01:
 .. _pom-ch-01-en:
 .. _pom-ch_01-sec_01-en:
-
-.. folio:: pom-§1
-   :page: 3
 
 Pure Mathematics as Formal Implication (p implies q)
 ====================================================
@@ -25,9 +23,6 @@ Pure Mathematics as Formal Implication (p implies q)
 § 1. Definition of pure mathematics
 -----------------------------------
 
-.. folio:: pom-§1
-   :page: p. 3
-
 .. _pom-p3:
 
 **1.** Pure Mathematics is the class of all propositions of the form “*p* implies *q*,” where *p* and *q* are propositions containing one or more variables, the same in the two propositions, and neither *p* nor *q* contains any constants except logical constants. And logical constants are all notions definable in terms of the following: Implication, the relation of a term to a class of which it is a member, the notion of *such that*, the notion of relation, and such further notions as may be involved in the general notion of propositions of the above form. In addition to these, mathematics *uses* a notion which is not a constituent of the propositions which it considers, namely the notion of truth.
@@ -36,9 +31,6 @@ Pure Mathematics as Formal Implication (p implies q)
 
 § 2. The principles of mathematics are no longer controversial
 --------------------------------------------------------------
-
-.. folio:: pom-§2
-   :page: p. 3
 
 .. _pom-p4:
 
@@ -49,18 +41,12 @@ Pure Mathematics as Formal Implication (p implies q)
 § 3. Pure mathematics uses only a few notions, and these are logical constants
 ------------------------------------------------------------------------------
 
-.. folio:: pom-§3
-   :page: p. 4
-
 **3.** The Philosophy of Mathematics has been hitherto as controversial, obscure and unprogressive as the other branches of philosophy. Although it was generally agreed that mathematics is in some sense true, philosophers disputed as to what mathematical propositions really meant: although something was true, no two people were agreed as to what it was that was true, and if something was known, no one knew what it was that was known. So long, however, as this was doubtful, it could hardly be said that any certain and exact knowledge was to be obtained in mathematics. We find, accordingly, that idealists have tended more and more to regard all mathematics as dealing with mere appearance, while empiricists have held everything mathematical to be approximation to some exact truth about which they had nothing to tell us. This state of things, it must be confessed, was thoroughly unsatisfactory. Philosophy asks of Mathematics: What does it mean? Mathematics in the past was unable to answer, and Philosophy answered by introducing the totally irrelevant notion of mind. But now Mathematics is able to answer, so far at least as to reduce the whole of its propositions to certain fundamental notions of logic. At this point, the discussion must be resumed by Philosophy. I shall endeavour to indicate what are the fundamental notions involved, to prove at length that no others occur in mathematics, and to point out briefly the philosophical difficulties involved in the analysis of these notions. A complete treatment of these difficulties would involve a treatise on Logic, which will not be found in the following pages.
 
 .. _pom-4:
 
 § 4. All pure mathematics follows formally from twenty premisses
 ----------------------------------------------------------------
-
-.. folio:: pom-§4
-   :page: p. 4
 
 .. _pom-p5:
 
@@ -70,9 +56,6 @@ Pure Mathematics as Formal Implication (p implies q)
 
 § 5. Asserts formal implications
 --------------------------------
-
-.. folio:: pom-§5
-   :page: p. 5
 
 **5.** The general doctrine that all mathematics is deduction by logical principles from logical principles was strongly advocated by Leibniz, who urged constantly that axioms ought to be proved and that all except a few fundamental notions ought to be defined. But owing partly to a faulty logic, partly to belief in the logical necessity of Euclidean Geometry, he was led into hopeless errors in the endeavour to carry out in detail a view which, in its general outline, is now known to be correct [#pom_fn5_1]_. The actual propositions of Euclid, for example, do not follow from the principles of logic alone; and the perception of this fact led Kant to his innovations in the theory of knowledge. But since the growth of non-Euclidean Geometry, it has appeared that pure mathematics has no concern with the question whether the axioms and propositions of Euclid hold of actual space or not: this is a question for applied mathematics, to be decided, so far as any decision is possible, by experiment and observation. What pure mathematics asserts is merely that the Euclidean propositions follow from the Euclidean axioms—*i.e.* it asserts an implication: any space which has such and such properties has also such and such other properties. Thus, as dealt with in pure mathematics, the Euclidean and non-Euclidean Geometries are equally true: in each nothing is affirmed except implications. All propositions as to what actually exists, like the space we live in, belong to experimental or empirical science, not to mathematics; when they belong to applied mathematics, they arise from giving to one or more of the variables in a proposition of pure mathematics some constant value satisfying the hypothesis, and thus enabling us, for that value of the variable, actually to assert both hypothesis and consequent instead of asserting merely the implication. We assert always in mathematics that if a certain assertion *p* is true of any entity *x*, or of any set of entities *x*, *y*, *z*, … , then some other assertion *q* is true of those entities; but we do not assert either *p* or *q* separately of our entities. We assert a relation between the assertions *p* and *q*, which I shall call *formal implication*.
 

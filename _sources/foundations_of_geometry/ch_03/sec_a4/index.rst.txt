@@ -3,13 +3,11 @@
 :order: 4
 :canonical_id: III.A.4
 :folio: §123
+:folios: §123, §124, §125, §126, §127, §128, §129, §130, §131, §132, §133, §134, §135, §136, §137, §138, §139, §140
 :page: 132
 :title: Transcendental Deduction of the Projective Axioms
 
 .. _efg-ch_03-sec_a4-en:
-
-.. folio:: §123
-   :page: 132
 
 Transcendental Deduction of the Projective Axioms
 =================================================
@@ -21,9 +19,6 @@ Transcendental Deduction of the Projective Axioms
 § 123. And are required for qualitative spatial comparison,
 -----------------------------------------------------------
 
-.. folio:: §123
-   :page: p. 132
-
 .. _efg-p133:
 
 **123.** From the exclusively mathematical standpoint, as we have seen, projective Geometry discusses only what figures can be obtained from each other by projective transformations, *i.e.* by the operations of projection and section. These operations, in all their forms, presuppose the point, straight line, and plane [#efg_fn131]_, whose necessity for projective Geometry, from the purely mathematical point of view, is thus self-evident from the start. But philosophically, projective Geometry has, as we saw, a wider aim. This wider aim, which gives, to the investigation of projectively equivalent figures, its chief importance, consists in the determination of qualitative spatial similarity, in the determination, that is, of all the figures which, when any one figure is given, can be distinguished from the given figure, so long as quantity is excluded, only by the mere fact that they are external to it.
@@ -32,9 +27,6 @@ Transcendental Deduction of the Projective Axioms
 
 § 124. Which involves the homogeneity, relativity and passivity of space
 ------------------------------------------------------------------------
-
-.. folio:: §124
-   :page: p. 133
 
 **124.** Now when we consider what is involved in such absolute qualitative equivalence, we find at once, as its most obvious prerequisite, the perfect homogeneity of space. For it is assumed that a figure can be completely defined by its internal relations, and that the external relations, which constitute its position, though they suffice to distinguish it from other figures, in no way affect its internal properties, which are regarded as qualitatively identical with those of figures with quite different external relations. If this were not the case, anything analogous to projective transformation would be impossible. For such transformation always alters the position, *i.e.* the external relations, of a figure, and could not, therefore, if figures were dependent on their relations to other figures or to empty space, be studied without reference to other figures, or to the absolute position of the original figure. We require for our principle, in short, what may be called the mutual passivity and reciprocal independence of two parts or figures of space.
 
@@ -47,9 +39,6 @@ This passivity and this independence involve the homogeneity of space, or its eq
 § 125. The conception of a form of externality,
 -----------------------------------------------
 
-.. folio:: §125
-   :page: p. 134
-
 **125.** The homogeneity of space and the relativity of position, therefore, are presupposed in the qualitative spatial comparison with which projective Geometry deals. The latter, as we saw, is also the basis of the principle of duality. But these properties, as I shall now endeavour to prove, belong of necessity to any form of externality, and are thus *à priori* properties of all possible spaces. To prove this, however, we must first define the notion of a form of externality in general.
 
 Let us observe, to begin with, that the distinction between Euclidean and non-Euclidean Geometries, so important in metrical investigations, disappears in projective Geometry proper. This suggests that projective Geometry, though originally invented as the science of Euclidean space, and subsequently of non-Euclidean spaces also, deals really with a wider conception, a conception which includes both, and neglects the attributes in which they differ. This conception I shall speak of as a form of externality.
@@ -58,9 +47,6 @@ Let us observe, to begin with, that the distinction between Euclidean and non-Eu
 
 § 126. Being a creature of the intellect, can be dealt with by pure mathematics
 -------------------------------------------------------------------------------
-
-.. folio:: §126
-   :page: p. 134
 
 **126.** In Grassmann's profound philosophical introduction to his *Ausdehnungslehre* of 1844, he suggested that Geometry, though improperly regarded as pure, was really a branch of applied mathematics, since it dealt with a subject-matter not created, like number, by the intellect, but given to it, and therefore not wholly subject to its laws alone. But it must be possible—so he contended—to construct a branch of pure mathematics, a science, that is, in which our object should be wholly a creature of the intellect, which should yet deal, as Geometry does, with extension—extension as conceived, however, not as empirically perceived in sensation or intuition.
 
@@ -73,9 +59,6 @@ From this point of view, the controversy between Kantians and anti-Kantians beco
 § 127. The resulting doctrine of extension will be, for the moment, hypothetical
 --------------------------------------------------------------------------------
 
-.. folio:: §127
-   :page: p. 135
-
 .. _efg-p136:
 
 **127.** The pure doctrine of extension, as constructed by Grassmann, need not be discussed—it included much empirical material, and was philosophically a failure. But his principles, I think, will enable us to prove that projective Geometry, abstractly interpreted, is the science which he foresaw, and deals with a matter which can be constructed by the pure intellect alone. If this be so, however, it must be observed that projective Geometry, for the moment, is rendered purely hypothetical [#efg_fn132]_. All necessary truth, as Bradley has shown, is hypothetical [#efg_fn133]_, and asserts, *primâ facie*, only the ground on which rests the necessary connection of premisses and conclusion. If we construct a mere conception of externality, and thus abandon our actually given space, the result of our construction, until we return to something actually given, remains without existential import—if there *be* experienced externality, it asserts, then there must be a form of externality with such and such properties. That there must be experienced externality, Kant's first argument about space proves, I think, to those who admit experience of a world of diverse but interrelated things. But this is a question which belongs to the next Chapter.
@@ -87,18 +70,12 @@ What we have to do here is, not to discuss whether there is a form of externalit
 § 128. But is rendered assertorical by the necessity, for experience, of some form of externality
 -------------------------------------------------------------------------------------------------
 
-.. folio:: §128
-   :page: p. 136
-
 **128.** In any world in which perception presents us with various things, with discriminated and differentiated contents, there must be, in perception, at least one "principle of differentiation [#efg_fn134]_," an element, that is, by which the things presented are distinguished as various. This element, taken in isolation, and abstracted from the content which it differentiates, we may call a form of externality. That it must, when taken in isolation, appear as a form, and not as a mere diversity of material content, is, I think, fairly obvious. For a diversity of material content cannot be studied apart from that material content; what we wish to study here, on the contrary, is the bare possibility of such diversity, which forms the residuum, as I shall try to prove hereafter [#efg_fn135]_, when we abstract from any sense-perception all that is distinctive of its particular matter. This possibility, then, this principle of bare diversity, is our form of externality. How far it is necessary to assume such a form, as distinct from interrelated things, I shall consider later on [#efg_fn136]_. For the present, since space, as dealt with by Geometry, is certainly a form of this kind, we have only to ask: What properties must such a form, when studied in abstraction, necessarily possess?
 
 .. _efg-129:
 
 § 129. Any such form must be relational
 ---------------------------------------
-
-.. folio:: §129
-   :page: p. 136
 
 .. _efg-p137:
 
@@ -111,9 +88,6 @@ The same argument may also be stated as follows: If we abstract the conception o
 § 130. And homogeneous
 ----------------------
 
-.. folio:: §130
-   :page: p. 137
-
 **130.** In like manner we can deduce the homogeneity of our form. The diversity of content, which was possible only within the form of externality, has been abstracted from, leaving nothing but the bare possibility of diversity, the bare principle of differentiation, itself uniform and undifferentiated. For if diversity presupposes such a form, the form cannot, unless it were contained in a fresh form, be itself diverse or differentiated.
 
 Or we may deduce the same property from the relativity of position. For any quality in one position, by which it was marked out from another, would be necessarily more or less intrinsic, and would contradict the pure relativity. Hence all positions are qualitatively alike, *i.e.* the form is homogeneous throughout.
@@ -122,9 +96,6 @@ Or we may deduce the same property from the relativity of position. For any qual
 
 § 131. And the relations constituting it must appear infinitely divisible
 -------------------------------------------------------------------------
-
-.. folio:: §131
-   :page: p. 137
 
 .. _efg-p138:
 
@@ -139,9 +110,6 @@ As this point is difficult and important, I will repeat, in somewhat greater det
 § 132. It must have a finite integral number of dimensions,
 -----------------------------------------------------------
 
-.. folio:: §132
-   :page: p. 139
-
 .. _efg-p140:
 
 **132.** The next step, in defining a form of externality, is obtained from the idea of *dimensions*. Positions, we have seen, are defined solely by their relations to other positions. But in order that such definition may be possible, a finite number of relations must suffice, since infinite numbers are philosophically inadmissible. A position must be definable, therefore, if knowledge of our form is to be possible at all, by some finite integral number of relations to other positions. Every relation thus necessary for definition we call a dimension. Hence we obtain the proposition: *Any form of externality must have a finite integral number of dimensions*.
@@ -151,18 +119,12 @@ As this point is difficult and important, I will repeat, in somewhat greater det
 § 133. Owing to its passivity and homogeneity
 ---------------------------------------------
 
-.. folio:: §133
-   :page: p. 140
-
 **133.** The above argument, it may be urged, has overlooked a possibility. It has used a transcendental argument, so an opponent may contend, without sufficiently proving that knowledge about externality must be possible without reference to the matters external to each other. The definition of a position may be impossible, so long as we neglect the matter which fills the form, but may become possible when this matter is taken into account. Such an objection can, I think, be successfully met, by a reference to the passivity and homogeneity of our form. For any dependence of the definition of a position on the particular matter filling that position, would involve some kind of interaction between the matter and its position, some effect of the diverse content on the homogeneous form. But since the form is totally destitute of thinghood, perfectly impassive, and perfectly void of differences between its parts, any such effect is inconceivable. An effect on a position would have to alter it in some way, but how could it be altered? It has no qualities except those which make it the position it is, as opposed to other positions; it cannot change, therefore, without becoming a different position. But such a change contradicts the law of identity. Hence it is not the position which has changed, but the content which has moved in the form. Thus it must be possible, if knowledge of our form can be obtained at all, to obtain this knowledge in logical independence of the particular matter which fills it. The above argument, therefore, granted the possibility of knowledge in the department in question, shows the necessity of a finite integral number of dimensions.
 
 .. _efg-134:
 
 § 134. And to the systematic unity of the world
 -----------------------------------------------
-
-.. folio:: §134
-   :page: p. 140
 
 .. _efg-p141:
 
@@ -173,9 +135,6 @@ As this point is difficult and important, I will repeat, in somewhat greater det
 § 135. A one-dimensional form alone would not suffice for experience
 --------------------------------------------------------------------
 
-.. folio:: §135
-   :page: p. 141
-
 .. _efg-p142:
 
 **135.** Before proceeding further, it is necessary to discuss the important special case where a form of externality has only one dimension. Of the two such forms, given in experience, one, namely time, presents an instance of this special case. But it may be shown, I think, that the function, in constituting the possibility of experience, which we demand of such forms, could not be accomplished by a one-dimensional form alone. For in a one-dimensional form, the various contents may be arranged in a series, and cannot, without interpenetration, change the order of contents in the series. But interpenetration is impossible, since a form of externality is the mere expression of diversity among things, from which it follows that things cannot occupy the same position in a form, unless there is another form by which to differentiate them. For without externality, there is no diversity [#efg_fn142]_. Thus two bodies may occupy the same space, but only at different times: two things may exist simultaneously, but only at different places. A form of one dimension, therefore, could not, by itself, allow that change of the relations of externality, by which alone a varied world of interrelated things can be brought into consciousness. In a one-dimensional space, for example, only a single object, which must appear as a point, or two objects at most, one in front and one behind, could ever be perceived. Thus two or more dimensions seem an essential condition of anything worth calling an experience of interrelated things.
@@ -184,9 +143,6 @@ As this point is difficult and important, I will repeat, in somewhat greater det
 
 § 136. Since its elements would be immovably fixed in a series
 --------------------------------------------------------------
-
-.. folio:: §136
-   :page: p. 142
 
 **136.** It may be objected, to this argument, that its validity depends upon the assumption that the change of a relation of externality must be continuous. Both to make and to meet this objection, in a manner which shall not imply time, seems almost impossible. For we cannot speak of change, whether continuous or discrete, without imagining time. Let us, therefore, allow time to be known, and discuss whether the temporal change, in any other form of externality, is necessarily continuous [#efg_fn143]_. We must reply, I think, that continuity is necessary. The change of relation, in our non-temporal form, may be safely described as motion, and the law of Causality—since we have already assumed time—may be applied to this motion. It then follows that discrete motion would involve a finite effect from an infinitesimal cause, for a cause acting only for a moment of time would be infinitesimal. It involves, also, a validity in the point of time, whereas what is valid in any form of externality is not, as we have already seen, the infinitesimal and self-contradictory element resulting from infinite division, but the finite relation which mathematics analyzes into vanishing elements. Hence change must be continuous, and the possibility of serial arrangement holds good.
 
@@ -199,9 +155,6 @@ In a one-dimensional form other than time, the same argument must hold. For some
 § 137. Two positions have a relation independent of other positions,
 --------------------------------------------------------------------
 
-.. folio:: §137
-   :page: p. 143
-
 **137.** The next step in the argument, which assumes two or more dimensions, is concerned with the general analogues of straight lines and planes, *i.e.* with figures—which may be regarded either as relations between positions or as series of positions—uniquely determined by two or by three positions. If this step can be successfully taken, our deduction of the above projective axioms will be complete, and descriptive Geometry will be established as the abstract *à priori* doctrine of forms of externality.
 
 To prove this contention, consider of what nature the relations can be by which positions are defined. We have seen already that our form is purely relational and infinitely divisible, and that positions (points) are the self-contradictory outcome of the search for something other than relations. What we really mean, therefore, by the relations defining a position, is, when we undo our previous abstraction, the relations of externality by which some thing is related to other things. But how, when we remain in the abstract form, must such relations appear?
@@ -210,9 +163,6 @@ To prove this contention, consider of what nature the relations can be by which 
 
 § 138. Since positions are wholly defined by mutually independent relations
 ---------------------------------------------------------------------------
-
-.. folio:: §138
-   :page: p. 143
 
 .. _efg-p144:
 
@@ -233,18 +183,12 @@ To sum up: Since position is relative, two positions must have *some* relation t
 § 139. Hence projective Geometry is wholly à priori,
 ----------------------------------------------------
 
-.. folio:: §139
-   :page: p. 146
-
 **139.** With this, our deduction of projective Geometry from the *à priori* conceptual properties of a form of externality is completed. That such a form, when regarded as an independent thing, is self-contradictory, has been abundantly evident throughout the discussion. But the science of the form has been founded on the opposite way of regarding it: we have held it throughout to be a mere complex of relations, and have deduced its properties exclusively from this view of it. The many difficulties, in applying such an *à priori* deduction to intuitive space, and in explaining, as logical necessities, properties which appear as sensuous or intuitional data, must be postponed to Chapter IV. For the present, I wish to point out that projective Geometry is wholly *à priori*; that it deals with an object whose properties are logically deduced from its definition, not empirically discovered from data; that its definition, again, is founded on the possibility of experiencing diversity in relation, or multiplicity in unity; and that our whole science, therefore, is logically implied in, and deducible from, the possibility of such experience.
 
 .. _efg-140:
 
 § 140. Though metrical Geometry contains an empirical element
 -------------------------------------------------------------
-
-.. folio:: §140
-   :page: p. 146
 
 .. _efg-p147:
 

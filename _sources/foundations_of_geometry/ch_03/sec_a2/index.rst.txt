@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: III.A.2
 :folio: §111
+:folios: §111, §112, §113, §114
 :page: 122
 :title: Projective Coordinates and the Complete Quadrilateral
 
 .. _efg-ch_03-sec_a2-en:
-
-.. folio:: §111
-   :page: 122
 
 Projective Coordinates and the Complete Quadrilateral
 =====================================================
@@ -20,9 +18,6 @@ Projective Coordinates and the Complete Quadrilateral
 
 § 111. Anharmonic ratio may and must be descriptively defined
 -------------------------------------------------------------
-
-.. folio:: §111
-   :page: p. 122
 
 **111.** The two mathematically fundamental things in projective Geometry are anharmonic ratio, and the quadrilateral construction. Everything else follows mathematically from these two. Now what is meant, in projective Geometry, by anharmonic ratio?
 
@@ -45,9 +40,6 @@ Two sets of points or of lines, which have the same anharmonic ratio, are treate
 § 112. The quadrilateral construction is essential to the projective definition of points,
 ------------------------------------------------------------------------------------------
 
-.. folio:: §112
-   :page: p. 123
-
 .. _efg-p124:
 
 **112.** We have next to consider the quadrilateral construction [#efg_fn124]_. This has a double purpose: first, to define the important special case known as a harmonic range; and secondly, to afford an unambiguous and exhaustive method of assigning different numbers to different points. This last method has, again, a double purpose: first, the purpose of giving a convenient symbolism for describing and distinguishing different points, and of thus affording a means for the introduction of analysis; and secondly, of so assigning these numbers that, if they had the ordinary metrical significance, as distances from some point on the numbered straight line, they would yield –1 as the anharmonic ratio of a harmonic range, and that, if four points have the same anharmonic ratio as four others, so have the corresponding numbers. This last purpose is due to purely technical motives: it avoids the confusion with our preconceptions which would result from any other value for a harmonic range; it allows us, when metrical interpretations of projective results are desired, to make these interpretations without tedious numerical transformations, and it enables us to perform projective transformations by algebraical methods. At the same time, from the strictly projective point of view, as observed above, the numbers introduced have a purely conventional meaning; and until we pass to metrical Geometry, no reason can be shown for assigning the value –1 to a harmonic range. With this preliminary, let us see in what the quadrilateral construction consists.
@@ -62,9 +54,6 @@ Two sets of points or of lines, which have the same anharmonic ratio, are treate
 
 § 113. And can be projectively defined,
 ---------------------------------------
-
-.. folio:: §113
-   :page: p. 124
 
 **113.** A harmonic range, in elementary Geometry, is one whose anharmonic ratio is –1, or one in which the three segments formed by the four points are in harmonic progression, or again, one in which the ratio of the two internal segments is equal to the ratio of the two external segments. If *a*, *b*, *c*, *d* be the four points, it is easily seen that these definitions are equivalent to one another: they give respectively:
 
@@ -92,9 +81,6 @@ The introduction of numbers, by this construction, offers no difficulties of pri
 
 § 114. By the general principle of projective transformation
 ------------------------------------------------------------
-
-.. folio:: §114
-   :page: p. 126
 
 **114.** The point of importance in the above construction, however, and the reason why I have reproduced it in detail, is that it proceeds entirely by means of the general principles of transformation enunciated above. From this stage onwards, everything is effected by means of the two fundamental ideas we have just discussed, and everything, therefore, depends on our general principle of projective equivalence. This principle, as regards two dimensions, may be stated more simply than in the passage quoted from Cremona. It starts, in two dimensions, from the following definitions:
 

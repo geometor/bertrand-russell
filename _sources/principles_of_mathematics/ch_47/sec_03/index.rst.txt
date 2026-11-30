@@ -3,13 +3,11 @@
 :order: 3
 :canonical_id: XLVII.3
 :folio: §400
+:folios: §400, §401, §402, §403, §404
 :page: 414
 :title: Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
 
 .. _pom-ch_47-sec_03-en:
-
-.. folio:: §400
-   :page: 414
 
 Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
 ==============================================================
@@ -21,9 +19,6 @@ Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
 § 400. Definition of angle
 --------------------------
 
-.. folio:: §400
-   :page: p. 414
-
 .. _pom-p415:
 
 **400.** I come now to a more difficult question than distance, namely the question as to the definition of *angle*. Here, to begin with, we must deal with rays, not with whole straight lines. The ray may be taken either as an asymmetrical relation, or as the half-line on one side of a given point on a line. The latter usage is very convenient, and I shall frequently employ it. Elementary Geometry assumes that two rays starting from the same point determine a certain magnitude, called the angle between them. This magnitude may, however, be defined in various ways. In the first place, we must observe that, since the rays in a plane through a point form a closed series, every pair of rays through a point defines *two* stretches of rays. Of these, however, one stretch contains the opposites of both rays, while the other stretch contains the opposites of neither—except, indeed, in the one case where the two rays are each other’s opposites. This case is met by Euclid’s postulate that all right angles are equal—a postulate, however, which is now known to be demonstrable [#pom_fn415_1]_. Omitting this case, the angle between two rays may be defined as that stretch of rays through their intersection which is bounded by the two rays and does not contain the opposite of either, *i.e.* if *A*, *B* be the rays, and :math:`\breve{A}`, :math:`\breve{B}` their opposites, the angle is the class of rays *C* which are separated from :math:`\breve{A}` or :math:`\breve{B}` by *A* and *B*. We might also, but for an objection to be mentioned shortly, define the angle as all the points on such rays. A definition equivalent to this last, but simpler in form, and avoiding the mention of the opposite rays, is the following [#pom_fn415_2]_. Let *a*, *b* be any two points of the rays *A*, *B*, and let *c* be any point of the stretch *ab*. Then the class of points *c*, for all possible positions of *a* and *b* on their respective rays, is the angle between *A* and *B*. That is, every pair of intersecting rays divides the plane of the rays into two parts: the part defined as above is the angle. Or rather, the part so defined is the angle as a quantity: the angle as a magnitude is the divisibility of this part. But to these latter definitions we shall find fatal objections, and we shall find it necessary to adhere to the definition as a stretch of rays.
@@ -32,9 +27,6 @@ Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
 
 § 401. Axioms concerning angles
 -------------------------------
-
-.. folio:: §401
-   :page: p. 415
 
 .. _pom-p416:
 
@@ -46,9 +38,6 @@ But now we need axioms analogous to those which, in the case of distance, were n
 
 § 402. An angle is a stretch of rays, not a class of points
 -----------------------------------------------------------
-
-.. folio:: §402
-   :page: p. 416
 
 **402.** With regard to the definition of an angle as a portion of a plane, it is necessary (as in many other cases), if we retain this definition, somewhat to restrict the axiom that the whole is greater than the part. If a whole *A* has two parts *B*, *C*, which together constitute *A*, and if *C* be infinitesimal with respect to *A*, then *B* will be equal to *A*. This case occurs in a plane under the following circumstances. Let *O*, :math:`O'` be any two points, *OP*, :math:`O'P'` lines in one plane and making equal angles with the ray :math:`OO'` [#pom_fn416_1]_. Then in Euclidean or hyperbolic space these lines *OP*, :math:`O'P'` will not intersect; thus the angle between :math:`OO'` and :math:`O'P'` will be part of the angle :math:`O'`\ \ \ *OP*. Hence the above restriction is necessary as regards the axiom that the whole is greater than the part.
 
@@ -63,9 +52,6 @@ As showing, in a curious manner, the increased power of deduction which results 
 § 403. Areas and volumes
 ------------------------
 
-.. folio:: §403
-   :page: p. 417
-
 **403.** As regards figures of three dimensions, angles between planes and solid angles can be defined exactly as rectilinear angles were defined. Moreover fresh axioms will not be required, for the measurement of such angles can be deduced from the data we already possess.
 
 With regard to areas and volumes some remarks seem necessary. Areas and volumes, like angles, are classes of points when taken as quantities, and divisibilities when taken as magnitudes. For areas and volumes we do not require afresh the axioms of Archimedes and of linearity, but we require one axiom apiece to give a criterion of equal areas and volumes, *i.e.* to connect their equality with that of distances and angles. Such an axiom is supplied, as regards areas, by the axiom that two congruent triangles have the same area, and as regards volumes, by the corresponding axiom concerning tetrahedra. But the existence of congruent tetrahedra, like that of congruent triangles, demands an axiom. For this purpose, Pasch [#pom_fn417_1]_ gives the following general axiom: If two figures are congruent, and a new point be added to one of them, a new point can be added to the other so that the two new figures are congruent. This axiom allows us to infer congruent tetrahedra from congruent triangles; and hence the measurement of volumes proceeds smoothly.
@@ -74,9 +60,6 @@ With regard to areas and volumes some remarks seem necessary. Areas and volumes,
 
 § 404. Right and left
 ---------------------
-
-.. folio:: §404
-   :page: p. 417
 
 .. _pom-p418:
 

@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: III.A.1
 :folio: §102
+:folios: §102, §103, §104, §105, §106, §107, §108, §109, §110
 :page: 117
 :title: The Nature and Qualitative Postulates of Projective Geometry
 
@@ -10,9 +11,6 @@
 .. _efg-ch-03a-projective-en:
 .. _efg-ch-03a:
 .. _efg-ch_03-sec_a1-en:
-
-.. folio:: §102
-   :page: 117
 
 The Nature and Qualitative Postulates of Projective Geometry
 ============================================================
@@ -24,18 +22,12 @@ The Nature and Qualitative Postulates of Projective Geometry
 § 102. Projective Geometry does not deal with magnitude, and applies to all spaces alike
 ----------------------------------------------------------------------------------------
 
-.. folio:: §102
-   :page: p. 117
-
 **102.** Projective Geometry proper, as we saw in Chapter I., does not employ the conception of magnitude, and does not, therefore, require those axioms which, in the systems of the second or metrical period, were required solely to render possible the application of magnitude to space. But we saw, also, that Cayley's reduction of metrical to projective properties was purely technical and philosophically irrelevant. Now it is in metrical properties alone—apart from the exception to the axiom of the straight line, which itself, however, presupposes metrical properties [#efg_fn116]_—that non-Euclidean and Euclidean spaces differ. The properties dealt with by projective Geometry, therefore, in so far as these are obtained without the use of imaginaries, are properties common to all spaces. Finally, the differences which appear between the Geometries of different spaces of the same curvature—*e.g.* between the Geometries of the plane and the cylinder—are differences in projective properties [#efg_fn117]_. Thus the necessity which arises, in metrical Geometry, for further qualifications besides those of constant curvature, disappears when our general space is defined by purely projective properties.
 
 .. _efg-103:
 
 § 103. It will be found wholly à priori
 ---------------------------------------
-
-.. folio:: §103
-   :page: p. 117
 
 .. _efg-p118:
 
@@ -46,18 +38,12 @@ The Nature and Qualitative Postulates of Projective Geometry
 § 104. Its axioms have not yet been formulated philosophically
 --------------------------------------------------------------
 
-.. folio:: §104
-   :page: p. 118
-
 **104.** But unfortunately, the task of discovering the axioms of projective Geometry is far from easy. They have, as yet, found no Riemann or Helmholtz to formulate them philosophically. Many geometers have constructed systems, which they intended to be, and which, with sufficient care in interpretation, really are, free from metrical presuppositions. But these presuppositions are so rooted in all the very elements of Geometry, that the task of eliminating them demands a reconstruction of the whole geometrical edifice. Thus Euclid, for example, deals, from the start, with spatial equality—he employs the circle, which is necessarily defined by means of equality, and he bases all his later propositions on the congruence of triangles as discussed in Book I. [#efg_fn118]_ Before we can use any elementary proposition of Euclid, therefore, even if this expresses a projective property, we have to prove that the property in question can be deduced by projective methods. This has not, in general, been done by projective geometers, who have too often assumed, for example, that the quadrilateral construction—by which, as we saw in Chap. I., they introduce projective coordinates—or anharmonic ratio, which is *primâ facie* metrical, could be satisfactorily established on their principles. Both these assumptions, however, can be justified, and we may admit, therefore, that the claims of projective Geometry to logical independence of measurement or congruence are valid. Let us see, then, how it proceeds.
 
 .. _efg-105:
 
 § 105. Coordinates, in projective Geometry, are not spatial magnitudes, but convenient names for points
 -------------------------------------------------------------------------------------------------------
-
-.. folio:: §105
-   :page: p. 118
 
 .. _efg-p119:
 
@@ -68,18 +54,12 @@ The Nature and Qualitative Postulates of Projective Geometry
 § 106. The possibility of distinguishing various points is an axiom
 -------------------------------------------------------------------
 
-.. folio:: §106
-   :page: p. 119
-
 **106.** The distinction between various points, then, is not a result, but a condition, of the projective coordinate system. The coordinate system is a wholly extraneous, and merely convenient, set of marks, which in no way touches the essence of projective Geometry. What we must begin with, in this domain, is the possibility of distinguishing various points from one another. This may be designated, with Veronese, as the first axiom of Geometry [#efg_fn119]_. How we are to define a point, and how we distinguish it from other points, is for the moment irrelevant; for here we only wish to discover the nature of projective Geometry, and the kind of properties which it uses and demonstrates. How, and with what justification, it uses and demonstrates them, we will discuss later.
 
 .. _efg-107:
 
 § 107. The qualitative relations between points, dealt with by projective Geometry, are presupposed by the quantitative treatment
 ---------------------------------------------------------------------------------------------------------------------------------
-
-.. folio:: §107
-   :page: p. 119
 
 **107.** Now it is obvious that a mere collection of points, distinguished one from another, cannot found a Geometry: we must have some idea of the manner in which the points are interrelated, in order to have an adequate subject-matter for discussion. But since all ideas of quantity are excluded, the relations of points cannot be relations of distance in the ordinary sense, nor even, in the sense of ordinary Geometry, anharmonic ratios, for anharmonic ratios are usually defined as the ratios of four distances, or of four sines, and are thus quantitative. But since all quantitative comparison presupposes an identity of quality, we may expect to find, in projective Geometry, the qualitative substrata of the metrical superstructure.
 
@@ -92,9 +72,6 @@ And this, we shall see, is actually the case. We have not distance, but we *have
 § 108. The only qualitative relation between two points is the straight line, and all straight lines are qualitatively similar
 ------------------------------------------------------------------------------------------------------------------------------
 
-.. folio:: §108
-   :page: p. 120
-
 .. _efg-p121:
 
 **108.** All geometrical reasoning is, in the last resort, circular: if we start by assuming points, they can only be defined by the lines or planes which relate them; and if we start by assuming lines or planes, they can only be defined by the points through which they pass. This is an inevitable circle, whose ground of necessity will appear as we proceed. It is, therefore, somewhat arbitrary to start either with points or with lines, as the eminently projective principle of duality mathematically illustrates; nevertheless we will elect, with most geometers, to start with points [#efg_fn120]_. We suppose, therefore, as our datum, a set of discrete points, for the moment without regard to their interconnections. But since connections are essential to any reasoning about them as a system, we introduce, to begin with, the axiom of the straight line. Any two of our points, we say, lie on a line which those two points completely define. This line, being determined by the two points, may be regarded as a relation of the two points, or an adjective of the system formed by both together. This is the only purely qualitative adjective—as will be proved later—of a system of two points. Now projective Geometry can only take account of qualitative adjectives, and can distinguish between different points only by their relations to other points, since all points, *per se*, are qualitatively similar. Hence it comes that, for projective Geometry, when two points only are given, they are qualitatively indistinguishable from any two other points on the same straight line, since any two such other points have the same qualitative relation. Reciprocally, since one straight line is a figure determined by any two of its points, and all points are qualitatively similar, it follows that all straight lines are qualitatively similar. We may regard a point, therefore, as determined by two straight lines which meet in it, and the point, on this view, becomes the only qualitative relation between the two straight lines. Hence, if the point only be regarded as given, the two straight lines are qualitatively indistinguishable from any other pair through the point.
@@ -103,9 +80,6 @@ And this, we shall see, is actually the case. We have not distance, but we *have
 
 § 109. Hence follows, by extension, the principle of projective transformation
 ------------------------------------------------------------------------------
-
-.. folio:: §109
-   :page: p. 121
 
 **109.** The extension of these two reciprocal principles is the essence of all projective transformations, and indeed of all projective Geometry. The fundamental operations, by which figures are projectively transformed, are called projection and section. The various forms of projection and section are defined in Cremona's "Projective Geometry," Chapter I., from which I quote the following account.
 
@@ -127,9 +101,6 @@ And this, we shall see, is actually the case. We have not distance, but we *have
 
 § 110. By which figures qualitatively indistinguishable from a given figure are obtained
 ----------------------------------------------------------------------------------------
-
-.. folio:: §110
-   :page: p. 122
 
 **110.** The successive application, to any figure, of two reciprocal operations of projection and section, is regarded as producing a figure protectively indistinguishable from the first, provided only that the dimensions of the original figure were the same as those of the resulting figure, that, for example, if the second operation be section by a plane, the original figure shall have been a plane figure. The figures obtained from a given figure, by projection or section alone, are related to that figure by the principle of duality, of which we shall have to speak later on.
 

@@ -48,19 +48,3 @@ Chapters
 .. collection::
    :type: chapter
    :sort: order
-
-.. toctree::
-   :maxdepth: 2
-   :hidden:
-
-   preface/index
-   ch_01/index
-   ch_44/index
-   ch_45/index
-   ch_46/index
-   ch_47/index
-   ch_48/index
-   ch_49/index
-   ch_50/index
-   ch_51/index
-   ch_52/index

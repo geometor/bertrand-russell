@@ -3,15 +3,13 @@
 :order: 1
 :canonical_id: Preface
 :folio: p. v
+:folios: p. v
 :page: v
 :title: Preface (1903)
 
 .. _pom-preface:
 .. _pom-preface-en:
 .. _pom-preface-sec_01-en:
-
-.. folio:: p. v
-   :page: v
 
 Preface (1903)
 ==============

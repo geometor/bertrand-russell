@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: XLIV.2
 :folio: §356
+:folios: §356, §357, §358, §359, §360
 :page: 375
 :title: Complex Numbers and Spatial Coordinate Systems
 
 .. _pom-ch_44-sec_02-en:
-
-.. folio:: §356
-   :page: 375
 
 Complex Numbers and Spatial Coordinate Systems
 ==============================================
@@ -21,18 +19,12 @@ Complex Numbers and Spatial Coordinate Systems
 § 356. The definition of dimensions is purely logical
 -----------------------------------------------------
 
-.. folio:: §356
-   :page: p. 376
-
 **356.** There are very many ways of generating multiple series, as there are of generating simple series. The discussion of these various ways is not, however, of great importance, since it would follow closely the discussion of Part IV, Chapter xxiv. Instances will meet us in the course of our examination of the various Geometries; and this examination will give opportunities of testing our definition of dimensions. For the present, it is only important to observe that dimensions, like order and continuity, are defined in purely abstract terms, without any reference to actual space. Thus when we say that space has three dimensions, we are not merely attributing to it an idea which can only be obtained from space, but we are effecting part of the actual logical analysis of space. This will appear more clearly from the applicability of dimensions to complex numbers, to which we must now turn our attention.
 
 .. _pom-357:
 
 § 357. Complex numbers and universal algebra
 --------------------------------------------
-
-.. folio:: §357
-   :page: p. 376
 
 .. _pom-p377:
 
@@ -43,9 +35,6 @@ Complex Numbers and Spatial Coordinate Systems
 § 358. Algebraical generalization of number
 -------------------------------------------
 
-.. folio:: §358
-   :page: p. 377
-
 .. _pom-p378:
 
 **358.** Complex numbers first appeared in mathematics through the algebraical generalization of number. The principle of this generalization is the following: Given some class of numbers, it is required that numbers should be discovered or invented which will render soluble any equation in one variable, whose coefficients are chosen from the said class of numbers. Starting with positive integers, this method leads at once, by means of simple equations alone, to all rational numbers positive and negative. Equations of finite degrees will give all the so-called algebraic numbers, but to obtain transcendent numbers, such as *e* and *π*, we need equations which are not of any finite degree. In this respect the algebraical generalization is very inferior to the arithmetical, since the latter gives all irrationals by a uniform method, whereas the former, strictly speaking, will give only the algebraic numbers. But with regard to complex numbers, the matter is otherwise. No arithmetical problem leads to these, and they are wholly incapable of arithmetical definition. But the attempt to solve such equations as of :math:`x^{2}` + 1 = 0, or :math:`x^{2}` + *x* + 1 = 0, at once demands a new class of numbers, since, in the whole domain of real numbers, none can be found to satisfy these equations. To meet such cases, the algebraical generalization defined new numbers by means of the equations whose roots they were. It showed that, assuming these new numbers to obey the usual laws of multiplication, each of them fell into two parts, one real, the other the product of some real number and a fixed number of the new kind. This fixed number could be chosen arbitrarily, and was always taken to be one of the square roots of −1. Numbers thus composed of two parts were called complex numbers, and it was shown that no algebraic operation upon them could lead to any new class of numbers. What is still more remarkable, it was proved that any further generalization must lead to numbers disobeying some of the formal laws of Arithmetic [#pom_fn378_1]_. But the algebraical generalization was wholly unable (as it was, in truth, at every previous stage) to prove that there are such entities as those which it postulated. *If* the said equations have roots, then the roots have such and such properties; this is all that the algebraical method allows us to infer. There is, however, no law of nature to the effect that every equation *must* have a root; on the contrary, it is quite essential to be able to point out actual entities which do have the properties demanded by the algebraical generalization.
@@ -54,9 +43,6 @@ Complex Numbers and Spatial Coordinate Systems
 
 § 359. Definition of complex numbers
 ------------------------------------
-
-.. folio:: §359
-   :page: p. 378
 
 **359.** The discovery of such entities is only to be obtained by means of the theory of dimensions. Ordinary complex numbers form a series of two dimensions of a certain type, which happen to occur as roots of equations in which the coefficients are real. Complex numbers of a higher order represent a certain type of *n*-dimensional series, but here there is no algebraical problem concerning real numbers which they are required to solve. As a matter of fact, however, the algebraical generalization, as we have seen, does not tell us what our new entities are, nor whether they are entities at all: moreover it encourages the erroneous view that complex numbers whose imaginary part vanishes are real numbers. This error is analogous to that of supposing that some real numbers are rational, some rationals integral, and positive integers identical with signless integers. All the above errors having been exposed at length, the reader will probably be willing to admit the corresponding error in the present case. No complex number, then, is a real number, but each is a term in some multiple series. It is not worth while to examine specially the usual two-dimensional complex numbers, whose claims, as we have seen, are purely technical. I shall therefore proceed at once to systems with *n* units. I shall give first the usual purely formal definition [#pom_fn378_2]_, then the logical objections to this definition, and then the definition which I propose to substitute.
 
@@ -72,9 +58,6 @@ is a complex number of the *n*\ th order. The arrangement of the component terms
 
 § 360. Remarks on the definition
 --------------------------------
-
-.. folio:: §360
-   :page: p. 379
 
 **360.** The above definition suffers from the defect that it does not point out any one entity which is *the* complex number defined by a set of real numbers. Given two real numbers, *a*, *b*, the two complex numbers *a* + *ib*, *b* + *ia* are determinate; and it is desirable that such determinateness should appear in the general definition of complex numbers of any order. But the *e*\ ’s in the above definition are variables, and the suggested complex number is only determinate when the *e*\ ’s are specified as well as the *α*\ ’s. Where, as in metrical Geometry or in the Dynamics of a finite system of particles, there are important meanings for the *e*\ ’s, we may find that complex numbers in the above sense are important. But no special interpretation can give us *the* complex number associated with a given set of real numbers. We might take as *the* complex number the class of all such entities as the above for all possible values of the *e*\ ’s; but such a class would be too general to serve our purposes. A better method seems to be the following.
 

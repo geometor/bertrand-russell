@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: XLVI.2
 :folio: §381
+:folios: §381, §382, §383, §384, §385, §386, §387
 :page: 399
 :title: Ideal Points, Lines, Planes, and Projective Completion
 
 .. _pom-ch_46-sec_02-en:
-
-.. folio:: §381
-   :page: 399
 
 Ideal Points, Lines, Planes, and Projective Completion
 ======================================================
@@ -21,18 +19,12 @@ Ideal Points, Lines, Planes, and Projective Completion
 § 381. Solid geometry
 ---------------------
 
-.. folio:: §381
-   :page: p. 399
-
 **381.** Having successfully defined the plane, we can now advance to solid Geometry. For this we need, to begin with, the axiom: Given any plane, there is at least one point outside the plane. We can then define a tetrahedron exactly as we defined a triangle. But in order to know that two planes, which have a point in common, have a line in common, we need a new axiom, which shows that the space we are dealing with has three dimensions. In projective space, this axiom was simply that a line and a plane always have at least one point in common. But here, no such simple axiom holds. The following is given by Peano (*loc. cit.* p. 74): If *p* be a plane, and *a* a point not on *p*, and *b* a point of :math:`a'`\ \ \ *p* (*i.e.* a point such that the segment *ab* contains a point of *p*, or, in common language, a point on the other side of the plane from *a*), then if *x* be any point, either *x* lies on the plane, or the segment *ax* contains a point of the plane, or else the segment *bx* contains a point of the plane. By adding to this, finally, an axiom of continuity, we have all the apparatus of three-dimensional descriptive Geometry [#pom_fn399_2]_.
 
 .. _pom-382:
 
 § 382. Descriptive geometry applies to Euclidean and hyperbolic, but not elliptic space
 ---------------------------------------------------------------------------------------
-
-.. folio:: §382
-   :page: p. 399
 
 .. _pom-p400:
 
@@ -43,18 +35,12 @@ Ideal Points, Lines, Planes, and Projective Completion
 § 383. Ideal elements
 ---------------------
 
-.. folio:: §383
-   :page: p. 400
-
 **383.** When we try to apply projective Geometry to descriptive space, we are met by the difficulty that some of the points required in a construction may not exist. Thus in the quadrilateral construction, given three points *a*, *b*, *c*, the fourth point *d* may not exist at all. We can prove as before that, if it exists, it is unique, and so with other projective propositions: they become hypothetical, since the construction indicated is not always possible. This has led to the introduction of what are called *ideal* elements (points, lines and planes), by means of which it becomes possible to state our projective theorems generally. These ideal elements have a certain analogy to complex numbers in Algebra—an analogy which in analytical Geometry becomes very close. Before explaining in detail how these elements are introduced, it may be well to state the logical nature of the process. By means of the points, lines and planes of descriptive Geometry, we define a new set of entities, some of which correspond (*i.e.* have a one-one relation) to our points, lines and planes respectively, while others do not. These new entities we call ideal points, lines and planes; and we find that they have all the properties of projective points, lines and planes. Hence they constitute a projective space, and all projective propositions apply to them. Since our ideal elements are defined by means of the elements of descriptive space, projective propositions concerning these ideal elements are theorems concerning descriptive space, though not concerning its actual points, lines and planes. Pasch, who has given the best account of the way in which ideal elements are to be defined [#pom_fn400_1]_, has not perceived (or, at any rate, does not state) that no ideal point is an actual point, even where it has a one-one relation to an actual point, and that the same holds of lines and planes. This is exactly the same remark as we have had to make concerning rationals, positive numbers, real numbers, and complex numbers, all of which are supposed, by the mathematician, to contain the cardinals or the ordinals, whereas no one of them can ever be one of the cardinals or ordinals. So here, an ideal element is never identical with an actual point, line or plane. If this be borne in mind, the air of magic which surrounds the usual expositions disappears.
 
 .. _pom-384:
 
 § 384. Ideal points
 -------------------
-
-.. folio:: §384
-   :page: p. 400
 
 .. _pom-p401:
 
@@ -67,9 +53,6 @@ Concerning sheaves of lines we may observe the following points. Any two straigh
 § 385. Ideal lines
 ------------------
 
-.. folio:: §385
-   :page: p. 401
-
 .. _pom-p402:
 
 **385.** Thus sheaves of lines have some projective properties, in relation to lines and planes, which are lacking to points. In order to obtain entities with further projective properties, we must, to begin with, replace our lines by ideal lines. For this purpose we must first define pencils of planes (axial pencils, *Ebenenbüschel*). An axial pencil consists, in the first instance, of all the planes through a given straight line, called the axis. But as in the case of sheaves, it is found that such a figure has many properties independent of the axis, and that these properties all belong to certain other classes of planes, to which the name of pencil is therefore extended. These figures are defined as follows [#pom_fn401_2]_. Let *A*, *B* be two sheaves of lines. Let *D* be a point not on the line (if there be one) common to the two sheaves *A*, *B*. Then *A*, *B*, *D* determine uniquely a plane, which we may call *ABD*, or *P* (say). This will be the plane containing those lines of *A* and *B* that pass through *D*. Any other point *E*, not in the plane *P*, will determine a different plane *ABE*, or *Q*. The class of planes so obtained, by varying *D* or *E*, is a pencil of planes, and has all the properties of a pencil having a real axis, except those in which the axis is explicitly mentioned. Any two planes *P* and *Q* belonging to the pencil completely determine it. Moreover, in place of *A* and *B* above, we may substitute any other sheaves of lines :math:`A'`, :math:`B'`, belonging to both *P* and *Q*. (A sheaf belongs to a plane when one of its lines lies in the plane.) Any two sheaves belonging to both *P* and *Q* will serve to define the pencil of planes, and will belong to every plane of the pencil. Hence if, in place of actual points, we substitute ideal points, *i.e.* sheaves of lines, every pencil of planes has an axis, consisting of a certain collection of sheaves of lines, any two of which define the pencil. This collection of sheaves is called an *ideal line* [#pom_fn402_1]_.
@@ -78,9 +61,6 @@ Concerning sheaves of lines we may observe the following points. Any two straigh
 
 § 386. Ideal planes
 -------------------
-
-.. folio:: §386
-   :page: p. 402
 
 **386.** Substituting ideal points and lines for actual ones, we find that we have now made a further advance towards projective space. Two ideal points determine one and only one ideal line; a given plane is determined by any three of its ideal points which do not belong to one ideal line, but three ideal points do not always determine a plane. Two ideal lines in a plane always have a common ideal point, and so have a plane and an ideal line. Also two planes always have a common ideal line, and three planes always have either a common ideal point or a common ideal line. The only point where our space is not strictly projective is in regard to planes. There is a plane through any two ideal points and one actual point, or through an ideal point and an actual line. If there is a plane at all through three non-collinear ideal points, or through an ideal line and an ideal point not on the line, then there is only one such plane; but in some cases there is no such plane. To remedy this, we must introduce one more new class of entities, namely ideal planes.
 
@@ -96,9 +76,6 @@ The usual properties of planes are easily proved concerning our new ideal planes
 
 § 387. The removal of a suitable selection of points renders a projective space descriptive
 -------------------------------------------------------------------------------------------
-
-.. folio:: §387
-   :page: p. 403
 
 **387.** I have explained this development at length, partly because it shows the very wide applicability of projective Geometry, partly because it affords a good instance of the emphasis which mathematics lays upon relations. To the mathematician, it is wholly irrelevant what his entities are, so long as they have relations of a specified type. It is plain, for example, that an instant is a very different thing from a point; but to the mathematician as such there is no relevant distinction between the instants of time and the points on a line. So in our present instance, the highly complex notion of a sheaf of lines—an infinite class of infinite classes—is philosophically very widely dissimilar to the simple notion of a point. But since classes of sheaves can be formed, having the same relations to their constituent sheaves that projective lines and planes have to projective points, a sheaf of lines in descriptive space *is*, for mathematical purposes, a projective point. It is not, however, even for mathematical purposes, a point of descriptive space, and the above transformation clearly shows that descriptive space is not a species of projective space, but a radically distinct entity. And this is, for philosophy, the principal result of the present chapter.
 

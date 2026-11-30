@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: II.2
 :folio: §65
+:folios: §65, §66, §67, §68, §69, §70
 :page: 69
 :title: Riemann's Conception of Space as a Manifold
 
 .. _efg-ch_02-sec_02_riemann-en:
-
-.. folio:: §65
-   :page: 69
 
 Riemann's Conception of Space as a Manifold
 ===========================================
@@ -20,9 +18,6 @@ Riemann's Conception of Space as a Manifold
 
 § 65. Though mathematically invaluable, his view of space as a manifold is philosophically misleading
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §65
-   :page: p. 69
 
 .. _efg-p69:
 
@@ -40,9 +35,6 @@ Helmholtz.
 § 66. Helmholtz attacked Kant both on the mathematical and on the psychological side;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §66
-   :page: p. 70
-
 **66.** Helmholtz, like Riemann, was important both in the mathematics and in the philosophy of Geometry. From the mathematical point of view, his work has been already considered in Chapter I.; the consideration of his philosophy, which must occupy us here, will be a more serious task. Like Riemann, he endeavoured to prove that all the axioms are empirical, and like Riemann, he based his proof chiefly on Metageometry. He had an additional resource, however, in the physiology of the senses, which first led him to reject the Transcendental Aesthetic, and enabled him to attack Kant from the psychological as well as the mathematical side [#efg_fn83]_.
 
 .. _efg-p71:
@@ -54,9 +46,6 @@ The principal topics, for a criticism of Helmholtz, are three: First, his criter
 § 67. But his criterion of apriority is changeable and often invalid;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §67
-   :page: p. 71
-
 .. _efg-p72:
 
 **67.** Helmholtz's criterion of apriority is difficult to discover, as he never, to my knowledge, gives a precise statement of it. From his discussion of physical and transcendental Geometry [#efg_fn84]_, however, it would appear that he regards as empirical whatever applies to empirical matter. For he there maintains, that even if space were an *à priori* form, yet any Geometry, which aimed at an application to Physics, would, since the actual places of bodies are not known *à priori*, be necessarily empirical [#efg_fn85]_. It seems the more probable that he regards this as a possible criterion, as it is adopted, in several passages, by his disciple Erdmann [#efg_fn86]_, and so strange a test could hardly be accepted by a philosopher, unless he had found it in his master. I have called this a strange test, because it seems to me completely to ignore the work of the Critical Philosophy. For if there is one thing which, one might have hoped, had been made sufficiently clear by Kant's Critique, it is this, that knowledge which is *à priori*, being itself the condition of possible experience, applies—and in Kant's view, applies only—to empirical matter. Helmholtz and Erdmann, therefore, in setting up this test without discussion, simply ignore the existence of Kant and the possibility of a transcendental argument. Helmholtz assumes always that empirical knowledge must be wholly empirical, that there can be no *à priori* conditions of the experience in question, that experience will always be possible, and may give any kind of result. Thus in discussing "physical" Geometry, he assumes that the possibility of empirical measurement involves no *à priori* axioms, and that no *à priori* element can be contained in the process. This assumption, as we shall see in Chapter III., is quite unwarrantable: certain properties of *space*, in fact, are involved in the possibility of measuring *matter*. In spite of the fact, therefore, that we apply measurement to empirical matter, and that our results are therefore empirical, there may well be an *à priori* element in measurement, which is presupposed in its possibility. Such a criterion, therefore, must pronounce everything empirical, but must itself be pronounced worthless.
@@ -67,9 +56,6 @@ Another and a better criterion, it is true, is also to be found in Helmholtz, an
 
 § 68. His proof that non-Euclidean spaces are imaginable is inconclusive;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §68
-   :page: p. 72
 
 .. _efg-p73:
 
@@ -83,9 +69,6 @@ Although I agree with Helmholtz in thinking the distinction between Euclidean an
 
 § 69. And his assertion of the dependence of measurement on rigid bodies, which may be taken in three senses,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §69
-   :page: p. 74
 
 **69.** We come now to the third and most important question, the relation of Geometry to Mechanics. There are three senses in which Helmholtz's appeal to rigid bodies may be taken: the first, I think, is the sense in which he originally intended it; the second seems to be the sense which he adopted in his defence against Land; while the third is admitted by Land, and will be admitted in the following argument. These three senses are as follows:
 
@@ -103,9 +86,6 @@ In discussing these three meanings, I shall not confine myself strictly to the t
 
 § 70. Is wholly false if it means that the axiom of Congruence actually asserts the existence of rigid bodies,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §70
-   :page: p. 75
 
 .. _efg-p76:
 
