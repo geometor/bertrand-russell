@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: I.2
 :folio: §16
+:folios: §16, §17, §18, §19, §20, §21, §22, §23, §24, §25, §26, §27, §28, §29
 :page: 13
 :title: Second Period: The Metrical Period
 
 .. _efg-ch_01-sec_02-en:
-
-.. folio:: §16
-   :page: 13
 
 Second Period: The Metrical Period
 ==================================
@@ -21,9 +19,6 @@ Second Period: The Metrical Period
 § 16. The second period had a more philosophical aim, and was inspired chiefly by Gauss and Herbart
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §16
-   :page: p. 13
-
 .. _efg-p14:
 
 **16.** The work of Lobatchewsky and Bolyai remained, for nearly a quarter of a century, without issue—indeed, the investigations of Riemann and Helmholtz, when they came, appear to have been inspired, not by these men, but rather by Gauss [#efg_fn15]_ and Herbart. We find, accordingly, very great difference, both of aim and method, between the first period and the second. The former, beginning with a criticism of one point in Euclid's system, preserved his synthetic method, while it threw over one of his axioms. The latter, on the contrary, being guided by a philosophical rather than a mathematical spirit, endeavoured to classify the conception of space as a species of a more general conception: it treated space algebraically, and the properties it gave to space were expressed in terms, not of intuition, but of algebra. The aim of Riemann and Helmholtz was to show, by the exhibition of logically possible alternatives, the empirical nature of the received axioms. For this purpose, they conceived space as a particular case of a manifold, and showed that various relations of magnitude (*Massverhältnisse*) were mathematically possible in an extended manifold. Their philosophy, which seems to me not always irreproachable, will be discussed in Chapter II.; here, while it is important to remember the philosophical motive of Riemann and Helmholtz, we shall confine our attention to the mathematical side of their work. In so doing, while we shall, I fear, somewhat maim the system of their thoughts, we shall secure a closer unity of subject, and  a more compact account of the purely mathematical development. But there is, in my opinion, a further reason for separating their philosophy from their mathematics. While their philosophical purpose was, to prove that all the axioms of Geometry are empirical, and that a different content of our experience might have changed them all, the unintended result of their mathematical work was, if I am not mistaken, to afford material for an *à priori* proof of certain axioms. These axioms, though they believed them to be unnecessary, were always introduced in their mathematical works, before laying the foundations of non-Euclidean systems. I shall contend, in Chapter III., that this retention was logically inevitable, and was not merely due, as they supposed, to a desire for conformity with experience. If I am right in this, there is a divergence between Riemann and Helmholtz the philosophers, and Riemann and Helmholtz the mathematicians. This divergence makes it the more desirable to trace the mathematical development apart from the accompanying philosophy.
@@ -33,18 +28,12 @@ Second Period: The Metrical Period
 § 17. The first work of this period, that of Riemann, invented two new conceptions:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §17
-   :page: p. 14
-
 **17.** *Riemann's* epoch-making work, "*Ueber die Hypothesen, welche der Geometrie zu Grande liegen* [#efg_fn16]_", was written, and read to a small circle, in 1854; owing, however, to some changes which he desired to make in it, it remained unpublished till 1867, when it was published by his executors. The two fundamental conceptions, on whose invention rests the historic importance of this dissertation, are that of a *manifold*, and that of the *measure of curvature* of a manifold. The former conception serves a mainly philosophical purpose, and is designed, principally, to exhibit space as an instance of a more general conception. On this aspect of the manifold, I shall have much to say in Chapter II.; its mathematical aspect, which alone concerns us here, is less complicated and less fruitful of controversy. The latter conception also serves a double purpose, but its mathematical use is the more prominent. We will consider these two conceptions successively.
 
 .. _efg-18:
 
 § 18. The first, that of a manifold, is a class-conception, containing space as a species,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §18
-   :page: p. 14
 
 .. _efg-p15:
 
@@ -54,9 +43,6 @@ Second Period: The Metrical Period
 
 § 19. And defined as such that its determinations form a collection of magnitudes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §19
-   :page: p. 15
 
 .. _efg-p16:
 
@@ -68,9 +54,6 @@ But to proceed with the mathematical development of Riemann's ideas. We have see
 
 § 20. The second, the measure of curvature of a manifold, grew out of curvature in curves and surfaces
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §20
-   :page: p. 16
 
 .. _efg-p17:
 
@@ -91,9 +74,6 @@ Gauss, the inventor of this conception [#efg_fn23]_, proved that, in order that 
 § 21. By means of Gauss's analytical formula for the curvature of surfaces,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §21
-   :page: p. 19
-
 **21.** So far, all has been plain sailing—we have been dealing with purely geometrical ideas in a purely geometrical manner—but we have not, as yet, found any sense of the measure of curvature, in which it can be extended to space, still less to an *n*-dimensional manifold. For this purpose, we must examine Gauss's method, which enables us to determine the measure of curvature of a surface at any point as an inherent property, quite independent of any reference to the third dimension.
 
 The method of determining the measure of curvature from within is, briefly, as follows: If any point on the surface be determined by two coordinates, *u*, *v*, then small arcs of the surface are given by the formula
@@ -108,9 +88,6 @@ where *E*, *F*, *G* are, in general, functions of *u*, *v*. [#efg_fn27]_ From th
 
 § 22. Which enables us to define a constant measure of curvature of a three-dimensional space without reference to a fourth dimension
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §22
-   :page: p. 20
 
 **22.** Such a meaning is supplied by Riemann's dissertation, to which, after this long digression, we can now return. We may define a continuous manifold as any continuum of elements, such that a single element is defined by *n* continuously variable magnitudes. This definition does not really include space, for coordinates in space do not define a point, but its relations to the origin, which is itself arbitrary. It includes, however, the analytical conception of space with which Riemann deals, and may, therefore, be allowed to stand for the moment. Riemann then assumes that the difference—or distance, as it may be loosely called—between any two elements is comparable, as regards magnitude, to the difference between any other two. He assumes further, what it is Helmholtz's merit to have proved, that the difference *ds* between two consecutive elements can be expressed as the square root of a quadratic function of the differences of the coordinates: *i.e.*
 
@@ -139,9 +116,6 @@ In this case only, as I pointed out above, can the term "measure of curvature" b
 § 23. The main result of Riemann's mathematical work was to show that, if magnitudes are independent of place, the measure of curvature of space must be constant
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §23
-   :page: p. 21
-
 .. _efg-p22:
 
 **23.** The mathematical result of Riemann's dissertation may be summed up as follows. Assuming it possible to apply magnitude to space, *i.e.* to determine its elements and figures by means of algebraical quantities, it follows that space can be brought under the conception of a manifold, as a system of quantitatively determinable elements. Owing, however, to the peculiar nature of spatial measurement, the quantitative determination of space demands that magnitudes shall be independent of place—in so far as this is not the case, our measurement will be necessarily inaccurate. If we now assume, as the quantitative relation of distance between two elements, the square root of a quadratic function of the coordinates—a formula subsequently proved by Helmholtz and Lie—then it follows, since magnitudes are to be independent of place, that space must, within the limits of observation, have a constant measure of curvature, or must, in other words, be homogeneous in all its parts. In the infinitesimal, Riemann says (p. 267), observation could not detect a departure from constancy on the part of the measure of curvature; but he makes no attempt to show how Geometry could remain possible under such circumstances, and the only Geometry he has constructed is based entirely on Free Mobility. I shall endeavour to prove, in Chapter III., that any metrical Geometry, which should endeavour to dispense with this axiom, would be logically impossible. At present I will only point out that Riemann, in spite of his desire to prove that all the axioms can be dispensed with, has nevertheless, in his mathematical work, retained three fundamental axioms, namely, Free Mobility, the finite integral number of dimensions, and the axiom that two points have a unique relation, namely distance. These, as we shall see hereafter, are retained, in actual mathematical work, by all metrical Metageometers, even when they believe, like Riemann and Helmholtz, that no axioms are philosophically indispensable.
@@ -151,9 +125,6 @@ In this case only, as I pointed out above, can the term "measure of curvature" b
 § 24. Helmholtz, who was more of a philosopher than a mathematician,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §24
-   :page: p. 22
-
 .. _efg-p23:
 
 **24.** *Helmholtz*, the historically nearest follower of Riemann, was guided by a similar empirical philosophy, and arrived independently at a very similar method of formulating the axioms. Although Helmholtz published nothing on the subject until after Riemann's death, he had then only just seen Riemann's dissertation (which was published posthumously), and had worked out his results, so far as they were then completed, in entire independence both of Riemann and of Lobatchewsky. Helmholtz is by far the most widely read of all writers on Metageometry, and his writings, almost alone, represent to philosophers the modern mathematical standpoint on this subject. But his importance is much greater, in this domain, as a philosopher than as a mathematician; almost his only original mathematical result, as regards Geometry, is his proof of Riemann's formula for the infinitesimal arc, and even this proof was far from rigid, until Lie reformed it by his method of continuous groups. In this chapter, therefore, only two of his writings need occupy us, namely the two articles in the *Wissenschaftliche Abhandlungen*, Vol. II., entitled respectively "Ueber die thatsächlichen Grundlagen der Geometrie," 1866 (p. 610 ff.), and "Ueber die Thatsachen, die der Geometrie zum Grunde liegen," 1868 (p. 618 ff.).
@@ -162,9 +133,6 @@ In this case only, as I pointed out above, can the term "measure of curvature" b
 
 § 25. Gave a new but incorrect formulation of the essential axioms,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §25
-   :page: p. 23
 
 **25.** In the first of these, which is chiefly philosophical, Helmholtz gives hints of his then uncompleted mathematical work, but in the main contents himself with a statement of results. He announces that he will prove Riemann's quadratic formula for the infinitesimal arc; but for this purpose, he says, we have to *start* with Congruence, since without it spatial measurement is impossible. Nevertheless, he maintains that Congruence is proved by experience. How we could, without the help of measurement, discover lapses from Congruence, is a point which he leaves undiscussed. He then enunciates the four axioms which he considers essential to Geometry, as follows:
 
@@ -185,9 +153,6 @@ These axioms, says Helmholtz, suffice to give, with the axiom of three dimension
 § 26. And deduced the quadratic formula for the infinitesimal arc, which Riemann had assumed
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §26
-   :page: p. 24
-
 .. _efg-p25:
 
 **26.** The second article, which is mainly mathematical, supplies the promised proof of the arc-formula, which is Helmholtz's most important contribution to Geometry. Riemann had *assumed* this formula, as the simplest of a number of alternatives: Helmholtz proved it to be a necessary consequence of his axioms. The present paper begins with a short repetition of the first, including the statement of the axioms, to which, at the end of the paper, two more are added, (5) that space has three dimensions, and (6) that space is infinite. It is supposed in the text, as also in the first paper, that the measure of curvature cannot be negative, and, consequently, that an infinite space must be Euclidean. This error in both papers is corrected in notes, added after the appearance of Beltrami's paper on negative curvature. It is a sample of the slightly unprofessional nature of Helmholtz's mathematical work on this subject, which elicits from Klein the following remarks [#efg_fn31]_: "Helmholtz is not a mathematician by profession, but a physicist and physiologist.... From this non-mathematical quality of Helmholtz, it follows naturally that he does not treat the mathematical portion of his work with the thoroughness which one would demand of a mathematician by trade (*von Fach*)." He tells us himself that it was the physiological study of vision which led him to the question of the axioms, and it is as a physicist that he makes his axioms refer to actual rigid bodies. Accordingly, we find errors in his mathematics, such as the axiom of Monodromy, and the assumption that the measure of curvature must be positive. Nevertheless, the proof of Riemann's arc-formula is extremely able, and has, on the whole, been substantiated by Lie's more thorough investigations.
@@ -196,9 +161,6 @@ These axioms, says Helmholtz, suffice to give, with the axiom of three dimension
 
 § 27. Beltrami gave Lobatchewsky's planimetry a Euclidean interpretation,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §27
-   :page: p. 25
 
 **27.** Helmholtz's other writings on Geometry are almost wholly philosophical, and will be discussed at length in Chapter II. For the present, we may pass to the only other important writer of the second period, *Beltrami*. As his work is purely mathematical, and contains few controverted points, it need not, despite its great importance, detain us long.
 
@@ -211,9 +173,6 @@ The "*Saggio di Interpretazione della Geometria non-Euclidea* [#efg_fn32]_," whi
 § 28. Which is analogous to Cayley's theory of distance;
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §28
-   :page: p. 26
-
 .. _efg-p27:
 
 **28.** In Beltrami's Saggio, straight lines are, of course, replaced by geodesics; his coordinates are obtained through a point-by-point correspondence with an auxiliary plane, in which straight lines correspond to geodesics on the surface. Thus geodesics have linear equations, and are always uniquely determined by two points. Distances on the surface, however, are not equal to distances on the plane; thus while the surface is infinite, the corresponding portion of the plane is contained within a certain finite circle. The distance of two points on the surface is a certain function of the coordinates, not the ordinary function of elementary Geometry. These relations of plane and surface are important in connection with Cayley's theory of distance, which we shall have to consider next. If we were to define distance on the plane as that function of the coordinates which gives the corresponding distance on the surface, we should obtain what Klein calls "a plane with a hyperbolic system of measurement (*Massbestimmung*)" in which Cayley's theory of distance would hold. It is evident, however, that the ordinary notion of distance has been presupposed in setting up the coordinate system, so that we do not really get alternative Geometries on one and the same plane. The bearing of these remarks will appear more fully when we come to consider Cayley and Klein.
@@ -222,9 +181,6 @@ The "*Saggio di Interpretazione della Geometria non-Euclidea* [#efg_fn32]_," whi
 
 § 29. And dealt with n-dimensional spaces of constant negative curvature
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §29
-   :page: p. 27
 
 **29.** The value of Beltrami's Saggio, in his own eyes, lies in the intelligible Euclidean sense which it gives to Lobatchewsky's planimetry: the corresponding system of Solid Geometry, since it has no meaning for Euclidean space, is barely mentioned in this work. In a second paper [#efg_fn37]_, however, almost contemporaneous with the first, he proceeds to consider the general theory of *n*-dimensional manifolds of constant negative curvature. This paper is greatly influenced by Riemann's dissertation; it begins with the formula for the linear element, and proves from this first, that Congruence holds for such spaces, and next, that they have, according to Riemann's definition, a constant negative measure of curvature. (It is instructive to observe, that both in this and in the former Essay, great stress is laid on the necessity of the Axiom of Congruence.)
 

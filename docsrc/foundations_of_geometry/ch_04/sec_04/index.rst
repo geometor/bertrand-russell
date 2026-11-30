@@ -3,13 +3,11 @@
 :order: 4
 :canonical_id: IV.4
 :folio: §209
+:folios: §209
 :page: 199
 :title: Conclusion: The Epistemological Outcome
 
 .. _efg-ch_04-sec_04-en:
-
-.. folio:: §209
-   :page: 199
 
 Conclusion: The Epistemological Outcome
 =======================================
@@ -20,9 +18,6 @@ Conclusion: The Epistemological Outcome
 
 § 209. Conclusion
 ~~~~~~~~~~~~~~~~~
-
-.. folio:: §209
-   :page: p. 199
 
 **209.** We have now completed our review of the foundations of Geometry. It will be well, before we take leave of the subject, briefly to review and recapitulate the results we have won.
 

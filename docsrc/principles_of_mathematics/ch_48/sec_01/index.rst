@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: XLVIII.1
 :folio: §405
+:folios: §405, §406, §407, §408, §409, §410, §411
 :page: 419
 :title: Projective and Descriptive Metric and the Absolute Quadric
 
@@ -11,9 +12,6 @@
 .. _pom-ch-48:
 .. _pom-ch-48-en:
 .. _pom-ch_48-sec_01-en:
-
-.. folio:: §405
-   :page: 419
 
 Projective and Descriptive Metric and the Absolute Quadric
 ==========================================================
@@ -24,9 +22,6 @@ Projective and Descriptive Metric and the Absolute Quadric
 
 § 405. Non-quantitative geometry has no metrical presuppositions
 ----------------------------------------------------------------
-
-.. folio:: §405
-   :page: p. 419
 
 .. _pom-p419:
 
@@ -43,9 +38,6 @@ The logical independence of non-quantitative Geometry is now scarcely open to qu
 § 406. Historical development of non-quantitative geometry
 ----------------------------------------------------------
 
-.. folio:: §406
-   :page: p. 420
-
 **406.** But although non-quantitative Geometry, as it now exists, is plainly independent of everything metrical, the historical development of the subject has tended greatly to obscure this independence. A brief historical review of the subject may be useful in showing the relation of the more modern to the more traditional methods.
 
 .. _pom-p421:
@@ -58,9 +50,6 @@ The true founder of non-quantitative Geometry is von Staudt [#pom_fn421_1]_. It 
 
 § 407. Non-quantitative theory of distance
 ------------------------------------------
-
-.. folio:: §407
-   :page: p. 421
 
 .. _pom-p422:
 
@@ -86,9 +75,6 @@ We have also log (*ξξ*) = 0 and log (*ξη*) = −log (*ηξ*), which are two 
 § 408. In descriptive geometry
 ------------------------------
 
-.. folio:: §408
-   :page: p. 423
-
 **408.** Let us consider first the case where our projective points are the ideal points of a descriptive space. Let *x* be considered fixed, and distinct from *a* and *b*. Let *y* be moved so that *η* becomes more and more nearly equal to *β*. Then as *η* approaches *β*, log (*ξη*) will be always finite, but will assume values exceeding any that may be assigned. This is mathematically expressed by saying that, if *ξ* be any number other than *α* and *β*, then log (*ξβ*) is infinite. (If *ξ* be equal to *α* or *β*, log (*ξα*) and log (*ξβ*) are indeterminate; this case will therefore be supposed excluded in what follows.) Hence *a* and *b* must be at an infinite distance from every point except each other; and their distance from each other is indeterminate. Again *x* and *y* must not be separated by *a* and *b*, *i.e.* *y* must belong to the segment *axb*, if we wish the distance to be real; for if *ξ* − *α* and *ξ* − *β* have the same sign, *η* − *α* and *η* − *β* must also have the same sign, but if *ξ* − *α* and *ξ* − *β* have different signs, *η* − *α* and *η* − *β* must also have different signs; and these conditions amount to the same as the condition that *y* must belong to the segment *axb*. Hence if we insist that any two real points (*i.e.* points which are not merely ideal) are to have a real distance (*i.e.* a distance measured by a number which is not complex or purely imaginary), we shall require *a* and *b* to fulfil the following conditions: (1) they must be ideal points to which no real ones correspond; (2) they must be the two limits of the series of those ideal points to which real points do correspond. These two conditions include all that has been said. For, in the first place, there is no real distance of any point from *α* or *β*; hence *α* and *β* must not be coordinates of real points. In the second place, on one of the two segments defined by *a* and *b*, there is a real distance *xy* however near *ξ* or *η* may approach to *α* or *β*; hence *a* and *b* are the limits of the ideal points to which real ones correspond. In the third place, it follows from the last proposition that all ideal points to which real ones correspond belong to one of the two segments *ab*, and all ideal points to which no real ones correspond (except *a* and *b* themselves) belong to the other of the two segments *ab*. When these conditions are satisfied, the function log (*ξη*) will have all the properties which are required for a measure of distance.
 
 The above theory is only applicable to descriptive space, for it is only there that we have a distinction between ideal and actual points. And in descriptive space we begin with an asymmetrical transitive relation by which order is generated on the straight line. Before developing a theory which is applicable to pure projective space, let us examine a little further the above theory, which may be called the *descriptive* theory of distance.
@@ -112,9 +98,6 @@ It is important to realize that the reference to two fixed ideal points, introdu
 § 409. And in projective geometry
 ---------------------------------
 
-.. folio:: §409
-   :page: p. 425
-
 .. _pom-p426:
 
 **409.** It remains to examine the projective theory of distance in projective space. The theory we have hitherto examined, since it used the distinction of real and ideal elements, was descriptive, not projective; we have now to examine the corresponding theory for pure projective Geometry. Here there are no ideal elements of the above sort associated with our line; if, therefore, *α* and *β* be real and distinct numbers, they will be the coordinates of real and distinct points. Hence there will he real points *x*, *y* which will be separated by *a* and *b*, and will have an imaginary measure of distance. To this there could be no objection, but for the fact that we wish our measure to be the measure of a stretch. This is the reason why it is desired that any two real points should have a real measure of distance. In order to insure this result in a pure projective space, it is necessary that *α* and *β* should not be the coordinates of points at all, but should be conjugate complex numbers. It is further necessary that the constant multiple of the logarithm should be a pure imaginary. We then find that the distance of two real points always has a real measure, which is an inverse cosine [#pom_fn426_1]_. In a projective space, the condition (2) of p. 424 introduces complications, since *between* has not, as in descriptive space, a simple meaning. The definition of *between* in this case is dealt with fully by Mr Whitehead in his *Universal Algebra* (§206).
@@ -124,9 +107,6 @@ It is important to realize that the reference to two fixed ideal points, introdu
 § 410. Geometrical theory of imaginary point-pairs
 --------------------------------------------------
 
-.. folio:: §410
-   :page: p. 426
-
 .. _pom-p427:
 
 **410.** But if such a function is to be properly geometrical, and to give a truly projective theory of distance, it will be necessary to find some geometrical entity to which our conjugate complex numbers *α* and *β* correspond. This can be done by means of involutions. Although, in a projective space, there are no ideal points, yet there are what may be called ideal point-pairs. In :ref:`Chapter xlv <pom-ch-45-projective-en>` we considered involutions with real double points: if *a*, *b* be two points on a line, all point-pairs *x*, :math:`x'` such that *x*, :math:`x'` are harmonic conjugates with respect to *a*, *b* form an involution. In this case, *x* and :math:`x'` are said to be conjugate; *a* and *b* are each self-conjugate, and are called the double points of the involution. But there are also involutions without real double points. The general definition of an involution may be given as follows (substituting the relation of *x* to :math:`x'` for the pair *x*, :math:`x'`): An involution of points is a symmetrical one-one relation, other than identity, whose domain and converse domain are the same straight line, and which is such that any class of referents is projectively similar to the corresponding class of relata. Such a relation is either strictly an aliorelative, or is a self-relative as regards two and only two points, namely the double points of the involution. For every pair of distinct points on the line as double points there will be one and only one involution: *all* point-pairs (using this expression so as to exclude the identity of the two points of the pair) have a one-one correlation with *some* involutions. Thus involutions may be called ideal point-pairs: those that correspond to an actual point-pair are called *hyperbolic*, the others *elliptic*. Thus an ideal point-pair is one and indivisible, being in fact a one-one relation. Two proper ideal point-pairs have an anharmonic ratio defined by their respective double points: two improper ideal point-pairs, or a proper and an improper ideal point-pair, have an analogous projective relation, which is measured by the function obtained as above from the supposition that *α* and *β* are conjugate complex numbers. This function may be called the anharmonic ratio of the two ideal point-pairs. If one be fixed and improper, the other variable and proper, an imaginary multiple of the logarithm of the resulting anharmonic ratio has the properties required for a measure of the distance of the actual point-pair corresponding to the proper ideal point-pair. This gives the pure projective theory of distance. But to this theory, as anything more than a technical development, there are the same objections as in the case of descriptive space; *i.e.* unless there be some magnitude determined by every actual point-pair, there is no reason for the process by which we obtain the above measure of distance; and if there is such a magnitude, then the above process gives merely the measure, not the definition, of the magnitude in question. Thus stretch or distance remains a fundamental entity, of which the properties are such that the above method gives a measure of it, but not a definition [#pom_fn427_1]_.
@@ -135,9 +115,6 @@ It is important to realize that the reference to two fixed ideal points, introdu
 
 § 411. New projective theory of distance
 ----------------------------------------
-
-.. folio:: §411
-   :page: p. 427
 
 .. _pom-p428:
 

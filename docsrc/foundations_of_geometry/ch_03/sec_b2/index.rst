@@ -3,13 +3,11 @@
 :order: 6
 :canonical_id: III.B.2
 :folio: §144
+:folios: §144, §145, §146, §147, §148, §149, §150, §151, §152, §153, §154, §155, §156, §157
 :page: 150
 :title: I. The Axiom of Free Mobility
 
 .. _efg-ch_03-sec_b2-en:
-
-.. folio:: §144
-   :page: 150
 
 I. The Axiom of Free Mobility
 =============================
@@ -20,9 +18,6 @@ I. The Axiom of Free Mobility
 
 § 144. Which is given by superposition, and involves the axiom of Free Mobility
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §144
-   :page: p. 150
 
 **144.** We require, then, at the very outset, some criterion of spatial equality: without such a criterion metrical Geometry would become wholly impossible. It might appear, at first sight, as though this need not be an axiom, but might be a mere definition. In part this is true, but not wholly. The part which is merely a definition is given in Euclid's eighth axiom: "Magnitudes which exactly coincide are equal." But this gives a sufficient criterion only when the magnitudes to be compared already occupy the same position. When, as will normally be the case, the two spatial magnitudes are external to one another—as, indeed, must be the case, if they are distinct, and not whole and part—the two magnitudes can only be made to coincide by a motion of one or both of them. In order, therefore, that our definition of spatial magnitude may give unambiguous results, coincidence when superposed, if it can ever occur, must occur always, whatever path be pursued in bringing it about. Hence, if mere motion could alter shapes, our criterion of equality would break down. It follows that the application of the conception of magnitude to figures in space involves the following axiom [#efg_fn150]_: *Spatial magnitudes can be moved from place to place without distortion*; or, as it may be put, *Shapes do not in any way depend upon absolute position in space*.
 
@@ -35,9 +30,6 @@ The above axiom is the axiom of Free Mobility [#efg_fn151]_. I propose to prove 
 § 145. The denial of this axiom involves an action of empty space on things
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §145
-   :page: p. 151
-
 .. _efg-p152:
 
 **145.** A. *Philosophical Argument.* The denial of the axiom involves absolute position, and an action of mere space, *per se*, on things. For the axiom does not assert that real bodies, as a matter of empirical fact, never change their shape in any way during their passage from place to place: on the contrary, we know that such changes do occur, sometimes in a very noticeable degree, and always to some extent. But such changes are attributed, not to the change of place as such, but to physical causes: changes of temperature, pressure, etc. What our axiom has to deal with is not actual material bodies, but geometrical figures [#efg_fn152]_, and it asserts that a figure which is possible in any one position in space is possible in every other. Its meaning will become clearer by reference to a case where it does not hold, say the space formed by the surface of an egg. Here, a triangle drawn near the equator cannot be moved without distortion to the point, as it would no longer fit the greater curvature of the new position: a triangle drawn near the point cannot be fitted on to the flatter end, and so on. Thus the method of superposition, such as Euclid employs in Book I. Prop. IV., becomes impossible; figures cannot be freely moved about, indeed, given any figure, we can determine a certain series of possible positions for it on the egg, outside which it becomes impossible. What I assert is, then, that there is a philosophic absurdity in supposing space in general to be of this nature. On the egg we have marked points, such as the two ends; the space formed by its surface is not homogeneous, and if things are moved about in it, it must of itself exercise a distorting effect upon them, quite independently of physical causes; if it did not exercise such an effect, the things could not be moved. Thus such a space would not be homogeneous, but would have marked points, by reference to which bodies would have absolute position, quite independently of any other bodies. Space would no longer be passive, but would exercise a definite effect upon things, and we should have to accommodate ourselves to the notion of marked points in empty space; these points being marked, not by the bodies which occupied them, but by their effects on any bodies which might from time to time occupy them. This want of homogeneity and passivity is, however, absurd; space must, since it is a form of externality, allow only of relative, not of absolute, position, and must be completely homogeneous throughout. To suppose it otherwise, is to give it a thinghood which no form of externality can possibly possess. We must, then, on purely philosophical grounds, admit that a geometrical figure which is possible anywhere is possible everywhere, which is the axiom of Free Mobility.
@@ -46,9 +38,6 @@ The above axiom is the axiom of Free Mobility [#efg_fn151]_. I propose to prove 
 
 § 146. There is a mathematically possible alternative to the axiom,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §146
-   :page: p. 152
 
 .. _efg-p153:
 
@@ -61,9 +50,6 @@ Nevertheless, such an arbitrarily assumed law *does*, at first sight, give a mat
 § 147. Which, however, is logically and philosophically untenable
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §147
-   :page: p. 153
-
 .. _efg-p154:
 
 **147.** There is, however, in such a view, as I remarked above, a logical error as to the nature of magnitude. This error has been already pointed out in dealing with Erdmann [#efg_fn155]_, and need only be briefly repeated here. A judgment of magnitude is essentially a judgment of comparison: in unmeasured quantity, comparison as to the mere more or less, but in measured magnitude, comparison as to the precise how many times. To speak of differences of magnitude, therefore, in a case where comparison cannot reveal them, is logically absurd. Now in the case contemplated above, two magnitudes, which appear equal in one position, appear equal also when compared in another position. There is no sense, therefore, in supposing the two magnitudes unequal when separated, nor in supposing, consequently, that they have changed their magnitudes in motion. This senselessness of our hypothesis is the logical ground of the mathematical indeterminateness as to the law of variation. Since, then, there is no means of comparing two spatial figures, as regards magnitude, except superposition, the only logically possible axiom, if spatial magnitude is to be self-consistent, is the axiom of Free Mobility in the form first given above.
@@ -73,9 +59,6 @@ Nevertheless, such an arbitrarily assumed law *does*, at first sight, give a mat
 § 148. Though Free Mobility is à priori, actual measurement is empirical
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §148
-   :page: p. 154
-
 **148.** Although this axiom is *à priori*, its application to the measurement of actual bodies, as we found in discussing Helmholtz's views, always involves an empirical element [#efg_fn156]_. Our axiom, then, only supplies the *à priori* condition for carrying out an operation which, in the concrete, is empirical—just as arithmetic supplies the *à priori* condition for a census. As this topic has been discussed at length in Chapter II., I shall say no more about it here.
 
 .. _efg-149:
@@ -83,18 +66,12 @@ Nevertheless, such an arbitrarily assumed law *does*, at first sight, give a mat
 § 149. Some objections remain to be answered, concerning—
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §149
-   :page: p. 154
-
 **149.** There remain, however, a few objections and difficulties to be discussed. First, how do we obtain equality in solids, and in Kant's cases of right and left hands, or of right and left-handed screws, where actual superposition is impossible? Secondly, how can we take congruence as the only possible basis of spatial measurement, when we have before us the case of time, where no such thing as congruence is conceivable? Thirdly, it might be urged that we can immediately estimate spatial equality by the eye, with more or less accuracy, and thus have a measure independent of congruence. Fourthly, how is metrical Geometry possible on non-congruent surfaces, if congruence be the basis of spatial measurement? I will discuss these objections successively.
 
 .. _efg-150:
 
 § 150. (1) The comparison of volumes and of Kant's symmetrical objects
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §150
-   :page: p. 154
 
 .. _efg-p155:
 
@@ -109,9 +86,6 @@ Thus congruence *helps* to establish three-dimensional equality, though it canno
 § 151. (2) The measurement of time, where congruence is impossible
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §151
-   :page: p. 156
-
 .. _efg-p157:
 
 **151.** (2) As regards time, no congruence is here conceivable, for to effect congruence requires always—as we saw in the case of solids—one more dimension than belongs to the magnitudes compared. No day can be brought into temporal coincidence with any other day, to show that the two exactly cover each other; we are therefore reduced to the arbitrary assumption that some motion or set of motions, given us in experience, is uniform. Fortunately, we have a large set of motions which all roughly agree; the swing of the pendulum, the rotation and revolution of the earth and the planets, etc. These do not exactly agree, but they lead us to the laws of motion, by which we are able, on our arbitrary hypothesis, to estimate their small departures from uniformity; just as the assumption of Free Mobility enabled us to measure the departures of actual bodies from rigidity. But here, as there, another possibility is mathematically open to us, and can only be excluded by its philosophic absurdity; we might have assumed that the above set of approximately agreeing motions all had velocities which varied approximately as some arbitrarily assumed function of the time, *f(t)* say, measured from some arbitrary origin. Such an assumption would still keep them as nearly synchronous as before, and would give an equally possible, though more complex, system of Mechanics; instead of the first law of motion, we should have the following: A particle perseveres in its state of rest, or of rectilinear motion with velocity varying as *f(t)*, except in so far as it is compelled to alter that state by the action of external forces. Such a hypothesis *is* mathematically possible, but, like the similar one for space, it is excluded logically by the comparative nature of the judgment of quantity, and philosophically by the fact that it involves absolute time, as a determining agent in change, whereas time can never, philosophically, be anything but a passive form, abstracted from change. I have introduced this parallel from time, not as directly bearing on the argument, but as a simpler case which may serve to illustrate my reasoning in the more complex case of space. For since time, in mathematics, is one-dimensional, the mathematical difficulties are simpler than in Geometry; and although nothing accurately corresponds to congruence, there is a very similar mixture of mathematical and philosophical necessity, giving, finally, a thoroughly definite axiom as the basis of time-measurement, corresponding to congruence as the basis of space-measurement [#efg_fn159]_.
@@ -120,9 +94,6 @@ Thus congruence *helps* to establish three-dimensional equality, though it canno
 
 § 152. (3) The immediate perception of spatial magnitude; and
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §152
-   :page: p. 157
 
 .. _efg-p158:
 
@@ -135,9 +106,6 @@ Even if we waive this fundamental objection, however, others remain. To begin wi
 § 153. (4) The Geometry of non-congruent surfaces
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §153
-   :page: p. 158
-
 .. _efg-p159:
 
 **153.** (4) One last elucidatory remark is necessary before our proof of this axiom can be considered complete. We spoke above of the Geometry on an egg, where Free Mobility does not hold. What, I may be asked, is there about a thoroughly non-congruent Geometry, more impossible than this Geometry on the egg? The answer is obvious. The Geometry of non-congruent surfaces is *only* possible by the use of infinitesimals, and in the infinitesimal all surfaces become plane. The fundamental formula, that for the length of an infinitesimal arc, is only obtained on the assumption that such an arc may be treated as a straight line, and that Euclidean Plane Geometry may be applied in the immediate neighbourhood of any point. If we had not our Euclidean measure, which could be moved without distortion, we should have no method of comparing small arcs in different places, and the Geometry of non-congruent surfaces would break down. Thus the axiom of Free Mobility, as regards three-dimensional space, is necessarily implied and presupposed in the Geometry of non-congruent surfaces; the possibility of the latter, therefore, is a dependent and derivative possibility, and can form no argument against the *à priori* necessity of congruence as the test of equality.
@@ -147,18 +115,12 @@ Even if we waive this fundamental objection, however, others remain. To begin wi
 § 154. Free Mobility includes Helmholtz's Monodromy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §154
-   :page: p. 159
-
 **154.** It is to be observed that the axiom of Free Mobility, as I have enunciated it, includes also the axiom to which Helmholtz gives the name of Monodromy. This asserts that a body does not alter its dimensions in consequence of a complete revolution through four right angles, but occupies at the end the same position as at the beginning. The supposed mathematical necessity of making a separate axiom of this property of space has been disproved by Sophus Lie (v. :ref:`Chap. I. § 45 <efg-45>`); philosophically, it is plainly a particular case of Free Mobility [#efg_fn161]_, and indeed a particularly obvious case, for a translation really does make some change in a body, namely, a change in position, but a rotation through four right angles may be supposed to have been performed any number of times without appearing in the result, and the absurdity of ascribing to space the power of making bodies grow in the process is palpable; everything that was said above on congruence in general applies with even greater evidence to this special case.
 
 .. _efg-155:
 
 § 155. Free Mobility involves the relativity of space
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §155
-   :page: p. 159
 
 .. _efg-p160:
 
@@ -169,18 +131,12 @@ Even if we waive this fundamental objection, however, others remain. To begin wi
 § 156. From which, reciprocally, it can be deduced
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §156
-   :page: p. 160
-
 **156.** This converse deduction, as regards Free Mobility, is not very difficult, and follows from the argument of Section A [#efg_fn162]_, which I will briefly recapitulate. In the first place, externality is an essentially relative conception—nothing can be external to itself. To be external to something is to be an other with some relation to that thing. Hence, when we abstract a form of externality from all material content, and study it in isolation, position will appear of necessity as purely relative—it can have no intrinsic quality, for our form consists of pure externality, and externality contains no shadow or trace of an intrinsic quality. Hence we derive our fundamental postulate, the relativity of position. From this follows the homogeneity of our form, for any quality in one position, which marked out that position from another, would be necessarily more or less intrinsic, and would contradict the pure relativity. Finally Free Mobility follows from homogeneity, for our form would not be homogeneous unless it allowed, in every part, shapes or systems of relations, which it allowed in any other part. Free Mobility, therefore, is a necessary property of every possible form of externality.
 
 .. _efg-157:
 
 § 157. Our axiom is therefore à priori in a double sense
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §157
-   :page: p. 160
 
 .. _efg-p161:
 

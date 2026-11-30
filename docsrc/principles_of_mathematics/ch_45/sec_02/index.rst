@@ -3,13 +3,11 @@
 :order: 2
 :canonical_id: XLV.2
 :folio: §367
+:folios: §367, §368, §369, §370, §371, §372, §373
 :page: 386
 :title: Möbius Nets, Projective Order, and Duality
 
 .. _pom-ch_45-sec_02-en:
-
-.. folio:: §367
-   :page: 386
 
 Möbius Nets, Projective Order, and Duality
 ==========================================
@@ -20,9 +18,6 @@ Möbius Nets, Projective Order, and Duality
 
 § 367. Projective generation of order
 -------------------------------------
-
-.. folio:: §367
-   :page: p. 386
 
 **367.** Given any three different points *a*, *b*, *c* on a line, consider the class of points *x* such that *a* and *c*, *b* and *x* are each harmonic conjugates with respect to some pair of points *y*, :math:`y'`—in other words, *a* and *c*, *b* and *x* are pairs in an involution whose double points are *y*, :math:`y'`. Here *y*, :math:`y'` are supposed variable: that is, if any such points can be found, *x* is to belong to the class considered. This class contains the point *b*, but not *a* or *c*. Let us call it the segment (*abc*). Let us denote the relation of *b* to *x* (*a* and *c* being fixed) by *bQ*\ \ :math:`_{ac}`\ \ \ *x*. Then :math:`Q_{ac}` is symmetrical, and also *bQ*\ \ :math:`_{ac}`\ \ \ *x* implies *aQ*\ \ :math:`_{bx}`\ \ \ *c*. We have here a relation of four points, from which, as we saw in Part IV, Chapter xxiv, an order will result if certain further axioms are fulfilled. Three such axioms are required, and are given by Pieri as follows.
 
@@ -45,9 +40,6 @@ By means of the projective segment, it is easy to define triangles and tetrahedr
 § 368. Möbius nets
 ------------------
 
-.. folio:: §368
-   :page: p. 388
-
 **368.** Let us now resume the other direction in which projective Geometry may be developed, in which we start from three fixed points on a line, and examine all the points obtainable from these three by successive quadrilateral constructions. We do not here, as in the development we have been examining, require any new axiom; but there is a corresponding restriction in the results obtainable. In order to give projective Geometry its fullest possible development we must combine the results of both directions.
 
 .. _pom-p389:
@@ -59,9 +51,6 @@ Confining ourselves, to begin with, to one straight line, let us see how to cons
 § 369. Projective order presupposed in assigning irrational coordinates
 -----------------------------------------------------------------------
 
-.. folio:: §369
-   :page: p. 389
-
 .. _pom-p390:
 
 **369.** Before proceeding further, it may be well to point out a logical error, which is very apt to be committed, and has been committed, I think, even by Klein [#pom_fn389_2]_. So long as Pieri’s three axioms above enumerated are not assumed, our points have no order but that which results from the net, whose construction has just been explained. Hence only rational points (*i.e.* such as, starting from three given points, have rational coordinates) can have an order at all. If there be any other points, there can be no sense in which these can be limits of series of rational points, nor any reason for assigning irrational coordinates to them. For a limit and the series which it limits must both belong to some one series; but in this case, the rational points form the whole of the series. Hence other points (if there be any) cannot be assigned as limits of series of rational points. The notion that this can be done springs merely from the habit of assuming that all the points of a line form a series, without explicitly stating this or its equivalent as an axiom. Indeed, just as we found that series of rationals properly have no limit except when they happen to have a rational limit, so series of points obtainable by the quadrilateral construction will not have limits, *quâ* terms of the series obtained from the quadrilateral construction, except where they happen to have a limit within this series, *i.e.* when their coordinates have a rational limit. At this point, therefore, it is highly desirable to introduce Pieri’s three axioms, in virtue of which *all* the points of a line have an order. We shall find that, in the natural order *cab*, the order of the rational points, resulting from Pieri’s axioms, is the same as that of their coordinates assigned on the above principle [#pom_fn390_1]_. Thus we have only to assume that all infinite series of rational points have limits, as parts of Pieri’s series, and that all points are either rational or limits of rational series, in order to show that our straight line has continuity in Cantor’s sense. In this case we shall assign to non-rational points the irrational numbers corresponding to the series which such points limit.
@@ -70,9 +59,6 @@ Confining ourselves, to begin with, to one straight line, let us see how to cons
 
 § 370. Anharmonic ratio
 -----------------------
-
-.. folio:: §370
-   :page: p. 390
 
 **370.** Returning now to the quadrilateral construction, we define as the *anharmonic ratio* of four points whose coordinates are *p*, *q*, *r*, *s* the number :math:`\frac{p - q}{r - q} / \frac{p - s}{r - s}`. It can be shown that this number is independent of the choice of our three original points *a*, *b*, *c*. It expresses the series of quadrilateral constructions required to obtain *s* when *p*, *q*, *r* are given, and thus expresses a purely projective relation of the four points. By the introduction of irrational points, in the manner just explained, it follows that *any* four points on a line have an anharmonic ratio. (This cannot possibly be proved without Pieri’s three axioms or some equivalent to them.) The anharmonic ratio is unaltered by any linear transformation, *i.e.* by substituting for every point *x* the point whose coordinate is (*αx* + *β*)/(*γx* + *δ*), where *α*, *β*, *γ*, *δ* are any fixed numbers such that *αδ* − *βγ* is not zero. From this point we can at last advance to what was formerly the beginning of projective Geometry, namely the operation of projection, to which it owes its name.
 
@@ -83,9 +69,6 @@ It can be shown that, if *p*, *r* be harmonic conjugates with respect to *q*, *s
 § 371. Assignment of coordinates to any point in space
 ------------------------------------------------------
 
-.. folio:: §371
-   :page: p. 390
-
 .. _pom-p391:
 
 **371.** To begin with a plane, take three points *a*, *b*, *c* not in one straight line, and assign coordinates in the above manner to the points of *ab*, *ac*. Let *p* be any point of the plane *abc*, but not on the line *bc*. Then if *cp* meets *ab* in :math:`p_{1}`, and *bp* meets *ac* in :math:`p_{2}`, and *x*, *y* are the coordinates of :math:`p_{1}`, :math:`p_{2}` respectively, let (*x*, *y*) be the two coordinates of *p*. In this way all points of the plane not on *bc* acquire coordinates. To avoid this restriction, let us introduce three homogeneous coordinates, as follows. Take any four points *a*, *b*, *c*, *e* in a plane, no three of which are collinear; let *ae* meet *bc* in :math:`e_{1}`, *b*\ e meet *ca* in :math:`e_{2}`, *ce* meet *ab* in :math:`e_{3}`. Assign coordinates to the points of *bc*, *ca*, *ab* as before, giving the coordinate 1 to :math:`e_{1}`, :math:`e_{2}`, :math:`e_{3}`, and in *ab* giving 0 to *a*, and ∞ to *b*, and similarly for the other sides. In place of the single coordinate *x* of any point of *bc*, let us introduce the homogeneous coordinates :math:`x_{2}`, :math:`x_{3}`, where *x* = :math:`x_{2}`/:math:`x_{3}`. If now *p* be any point of the plane *abc*, let *ap* meet *bc* in :math:`p_{1}`, *bp* meet *ca* in :math:`p_{2}`, and *cp* meet *ab* in :math:`p_{3}`. Let :math:`x_{2}`, :math:`x_{3}` be the homogeneous coordinates of :math:`p_{1}`, :math:`x_{3}`, :math:`x_{1}` those of :math:`p_{2}`; then :math:`x_{1}`, :math:`x_{2}` will be those of :math:`p_{3}` [#pom_fn391_1]_. Hence we may assign :math:`x_{1}`, :math:`x_{2}`, :math:`x_{3}` as homogeneous coordinates of *p*. In like manner we can assign four homogeneous coordinates to any point of space. We can also assign coordinates to the lines through a point, or the planes through a line, or all the planes of space, by means of the anharmonic ratios of lines and planes [#pom_fn391_2]_. It is easy to show that, in point-coordinates, a plane has a linear equation, and a linear equation represents a plane; and that, in plane-coordinates, a point has a linear equation, and a linear equation represents a point. Thus we secure all the advantages of analytical Geometry. From this point onwards, the subject is purely technical, and ceases to have philosophic interest.
@@ -94,9 +77,6 @@ It can be shown that, if *p*, *r* be harmonic conjugates with respect to *q*, *s
 
 § 372. Comparison of projective and Euclidean geometry
 ------------------------------------------------------
-
-.. folio:: §372
-   :page: p. 391
 
 **372.** It is now time to ask ourselves what portions of the Geometry to which we are accustomed are not included in projective Geometry. In the first place, the series of points on a line, being obtained from a four-term relation, is closed in the sense of Part IV. That is, the order of points requires three fixed points to be given before it can be defined. The practical effect of this is, that given only three points on a line, no one of them is between the other two. This is a definite difference between projective space and Euclidean or hyperbolic space. But it is easy to exaggerate this difference. We saw in Part IV that, wherever a series is generated by a two-term relation, there is also the four-term relation of separation of couples, by which we can generate a closed series consisting of the same terms. Hence in this respect the difference does not amount to an inconsistency. Euclidean and hyperbolic spaces contain what projective space contains, and something more besides. We saw that the relation by which the projective straight line is defined has the formal properties of “*P* or :math:`\breve{P}`,” where *P* is transitive and asymmetrical. If the said relation be actually of this form, we shall have an open series with respect to *P*, and of three collinear points one will be between the other two. It is to be observed that, where the straight line is taken to be essentially closed, as in elliptic space, *between* must be excluded where three points only are given. Hence elliptic space, in this respect, is not only consistent with the projective axioms, but contains nothing more than they do.
 
@@ -110,9 +90,6 @@ Finally, in metrical Geometry it is assumed either that two points have a quanti
 
 § 373. The principle of duality
 -------------------------------
-
-.. folio:: §373
-   :page: p. 392
 
 **373.** A few words may be added concerning the principle of duality. This principle states, in three dimensions, that the class of planes is also a projective space, the intersection of two planes being, as before, the straight line, and the intersection of three non-collinear planes taking the place of the point. In *n* dimensions, similarly, a projective space results from all sub-classes of (*n* − 1) dimensions. Such a duality, as we saw in :ref:`Chapter xliv <pom-ch-44-dimensions-en>`, belongs always to *n*-dimensional series as such. It would seem (though this is only a conjecture) that projective Geometry employs the smallest number of axioms from which it is possible to generate a series of more than two dimensions, and that projective duality therefore flows from that of dimensions in general. Other spaces have properties additional to those required to make them *n*-dimensional series, and in other spaces, accordingly, duality is liable to various limitations.
 

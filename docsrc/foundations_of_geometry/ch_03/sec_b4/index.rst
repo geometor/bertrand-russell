@@ -3,13 +3,11 @@
 :order: 8
 :canonical_id: III.B.4
 :folio: §162
+:folios: §162, §163, §164, §165, §166, §167, §168, §169, §170, §171, §172, §173, §174, §175, §176, §177, §178, §179
 :page: 164
 :title: III. The Axiom of Distance
 
 .. _efg-ch_03-sec_b4-en:
-
-.. folio:: §162
-   :page: 164
 
 III. The Axiom of Distance
 ==========================
@@ -21,18 +19,12 @@ III. The Axiom of Distance
 § 162. The axiom of distance corresponds, here, to that of the straight line in projective Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §162
-   :page: p. 164
-
 **162.** We have already seen, in discussing projective Geometry, that two points must determine a unique curve, the straight line. In metrical Geometry, the corresponding axiom is, that two points must determine a unique spatial quantity, distance. I propose to prove, in what follows, (1) that if distance, as a quantity completely determined by two points, did not exist, spatial magnitude would not be measurable; (2) that distance can only be determined by two points, if there is an actual curve in space determined by those two points; (3) that the existence of such a curve can be deduced from the conception of a form of externality, and (4) that the application of quantity to such a curve necessarily leads to a certain magnitude, namely distance, uniquely determined by any two points which determine the curve. The conclusion will be, if these propositions can be successfully maintained, that the axiom of distance is *à priori* in the same double sense as the axiom of Free Mobility, *i.e.* it is presupposed in the possibility of measurement, and it is necessarily true of any possible form of externality.
 
 .. _efg-163:
 
 § 163. The possibility of spatial measurement involves a magnitude uniquely determined by two points,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §163
-   :page: p. 164
 
 **163.** (1) The possibility of spatial measurement allows us to infer the existence of a magnitude uniquely determined by any two points. The proof of this depends on the axiom of Free Mobility, or its equivalent, the homogeneity of space. We have seen that these are involved in the possibility of spatial measurement; we may employ them, therefore, in any argument as to the conditions of this possibility.
 
@@ -45,9 +37,6 @@ Now to begin with, two points must, if Geometry is to be possible, have *some* r
 § 164. Since two points must have some relation, and the passivity of space proves this to be independent of external reference
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §164
-   :page: p. 165
-
 **164.** It might be objected, to the above argument, that it involves a *petitio principii*. For it has been assumed that the two points and their relation form a figure, to which other figures can be congruent. Now if two points have no intrinsic relation, it would seem that they cannot form such a figure. The argument, therefore, apparently assumes what it had to prove. Why, it may be asked, should not three points be required, before we obtain any relation, which Free Mobility allows us to construct afresh in other parts of space?
 
 .. _efg-p166:
@@ -59,18 +48,12 @@ The answer to this, as to the corresponding question in the first section of thi
 § 165. There can be only one such relation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §165
-   :page: p. 166
-
 **165.** But why, it may be asked, should there be only one such relation between two points? Why not several? The answer to this lies in the fact that points are wholly constituted by relations, and have no intrinsic nature of their own [#efg_fn172]_. A point is defined by its relations to other points, and when once the relations necessary for definition have been given, no fresh relations to the points used in definition are possible, since the point defined has no qualities from which such relations could flow. Now one relation to any one other point is as good for definition as more would be, since however many we had, they would all remain unaltered in a combined motion of both points. Hence there can only be one relation determined by any two points.
 
 .. _efg-166:
 
 § 166. This must be measured by a curve joining the two points,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §166
-   :page: p. 166
 
 **166.** (2) We have thus established our first proposition—two points have one and only one relation uniquely determined by those two points. This relation we call their distance apart. It remains to consider the conditions of the measurement of distance, *i.e.*, how far a unique value for distance involves a curve uniquely determined by the two points.
 
@@ -83,9 +66,6 @@ In the first place, some curve joining the two points is involved in the above n
 § 167. And the curve must be uniquely determined by the two points
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §167
-   :page: p. 167
-
 .. _efg-p168:
 
 **167.** We are accustomed to the definition of the straight line as the *shortest* distance between two points, which implies that distance might equally well be measured by curved lines. This implication I believe to be false, for the following reasons. When we speak of the length of a curve, we can give a meaning to our words only by supposing the curve divided into infinitesimal rectilinear arcs, whose sum gives the length of an equivalent straight line; thus unless we presuppose the straight line, we have no means of comparing the lengths of different curves, and can therefore never discover the applicability of our definition. It might be thought, perhaps, that some other line, say a circle, might be used as the basis of measurement. But in order to estimate in this way the length of any curve other than a circle, we should have to divide the curve into infinitesimal circular arcs. Now two successive points do not determine a circle, so that an arc of two points would have an indeterminate length. It is true that, if we exclude infinitesimal radii for the measuring circles, the lengths of the infinitesimal arcs would be determinate, even if the circles varied, but that is only because all the small circular arcs through two consecutive points coincide with the straight line through those two points. Thus, even with the help of the arbitrary restriction to a finite radius, all that happens is that we are brought back to the straight line. If, to mend matters, we take three consecutive points of our curve, and reckon distance by the arc of the circle of curvature, the notion of distance loses its fundamental property of being a relation between *two* points. For two consecutive points of the arc could not then be said to have any corresponding distance apart—three points would be necessary before the notion of distance became applicable. Thus the circle is not a possible basis for measurement, and similar objections apply, of course, with increased force, to any other curve. All this argument is designed to show, in detail, the logical impossibility of measuring distance by any curve not completely defined by the two points whose distance apart is required. If in the above we had taken distance as measured by circles of *given radius*, we should have introduced into its definition a relation to other points besides the two whose distance was to be measured, which we saw to be a logical fallacy. Moreover, how are we to know that all the circles have equal radii, until we have an independent measure of distance?
@@ -95,18 +75,12 @@ In the first place, some curve joining the two points is involved in the above n
 § 168. Spherical Geometry contains an exception to this axiom,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §168
-   :page: p. 168
-
 **168.** A straight line, then, is not the *shortest* distance, but is simply *the* distance between two points—so far, this conclusion has stood firm. But suppose we had two or more curves through two points, and that all these curves were congruent *inter se*. We should then say, in accordance with the definition of spatial equality, that the lengths of all these curves were equal. Now it might happen that, although no one of the curves was uniquely determined by the two end-points, yet the common length of all the curves was so determined. In this case, what would hinder us from calling this common length the distance apart, although no unique figure in space corresponded to it? This is the case contemplated by spherical Geometry, where, as on a sphere, antipodes can be joined by an infinite number of geodesics, all of which are of equal length. The difficulty supposed is, therefore, not a purely imaginary one, but one which modern Geometry forces us to face. I shall consequently discuss it at some length.
 
 .. _efg-169:
 
 § 169. Which, however, is not quite equivalent to Euclid's
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §169
-   :page: p. 168
 
 .. _efg-p169:
 
@@ -119,9 +93,6 @@ Thus even in spherical space, we are greatly assisted by the axiom of the straig
 § 170. The exception is due to the fact that two points, in spherical space, may have an external relation unaltered by motion,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §170
-   :page: p. 169
-
 .. _efg-p170:
 
 **170.** It will be remembered that, in our *à priori* proof that two points must have one definite relation, we held it impossible for those two points to have, to the rest of space, any relation which would be unaltered by motion. Now in spherical space, in the particular case where the two points are antipodes, they *have* a relation, unaltered by motion, to the rest of space—the relation, namely, that their distance is half the circumference of the universe. In our former discussion, we assumed that any relation to outside space must be a relation of position—and a relation of position must be altered by motion. But with a finite space, in which we have absolute magnitude, another relation becomes possible, namely, a relation of magnitude. Antipodal points, accordingly, like coincident points, no longer determine a unique straight line. And it is instructive to observe that there is, in consequence, an ambiguity in the expression for distance, like the ordinary ambiguity in angular measurement. If 1/:math:`k^{2}` be the space constant, and *d* be one value for the distance between two points, 2\ *πkn* ± *d*, where *n* is any integer, is an equally good value. Distance is, in short, a periodic function like angle. Thus such a state of things rather confirms than destroys my contention, that distance depends on a curve uniquely determined by two points. For as soon as we drop this unique determination, we see ambiguities creeping into our expression for distance. Distance still has a set of *discrete* values, corresponding to the fact that, given one point, the straight line is uniquely determined for all other points but one, the antipodal point. It is tempting to go on, and say: If through *every* pair of points there were an infinite number of the curves used in measuring distance, distance would be able, for the same pair of points, to take, not only a discrete series, but an infinite *continuous* series of values.
@@ -131,18 +102,12 @@ Thus even in spherical space, we are greatly assisted by the axiom of the straig
 § 171. Which, however, being a relation of linear magnitude, presupposes the possibility of linear magnitude
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §171
-   :page: p. 170
-
 **171.** This, however, is mere speculation. I come now to the *pièce de résistance* of my argument. The ambiguity in spherical space arose, as we saw, from a relation of *magnitude* to the rest of space—such a relation being unaltered by a motion of the two points, and therefore falling outside our introductory reasoning. But what is this relation of magnitude? Simply a relation of the *distance* between the two points to a *distance* given in the nature of the space in question. It follows that such a relation *presupposes* a measure of distance, and need not, therefore, be contemplated in any argument which deals with the *à priori* requisites for the possibility of definite distances [#efg_fn174]_.
 
 .. _efg-172:
 
 § 172. A relation between two points must be a line joining them
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §172
-   :page: p. 170
 
 **172.** I have now shown, I hope conclusively, that spherical space affords no objection to the apriority of my axiom. Any two points have one relation, their distance, which is independent of the rest of space, and this relation requires, as its measure, a curve uniquely determined by those two points. I might have taken the bull by the horns, and said: Two points *can* have no relation but what is given by lines which join them, and therefore, if they have a relation independent of the rest of space, there must be one line joining them which they completely determine. Thus James says [#efg_fn175]_:
 
@@ -157,9 +122,6 @@ If I had been willing to use this doctrine at the beginning, I might have avoide
 § 173. Conversely, the existence of a unique line between two points can be deduced from the nature of a form of externality,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §173
-   :page: p. 171
-
 .. _efg-p172:
 
 **173.** (3) But farther, the existence of curves uniquely determined by two points can be deduced from the nature of any form of externality [#efg_fn176]_. For we saw, in discussing Free Mobility, that this axiom, together with homogeneity and the relativity of position, can be so deduced, and we saw in the beginning of our discussion on distance, that the existence of a unique relation between two points could be deduced from the homogeneity of space. Since position is relative, we may say, any two points must have *some* relation to each other: since our form of externality is homogeneous, this relation can be kept unchanged while the two points move in the form, *i.e.*, change their relations to other points; hence their relation to each other is an intrinsic relation, independent of their relations to other points. But since our form *is* merely a complex of relations, a relation of externality must appear in the form, with the same evidence as anything else in the form; thus if the form be intuitive or sensational, the relation must be immediately presented, and not a mere inference. Hence the intrinsic relation between two points must be a unique figure in our form, *i.e.* in spatial terms, the straight line joining the two points.
@@ -169,9 +131,6 @@ If I had been willing to use this doctrine at the beginning, I might have avoide
 § 174. And necessarily leads to distance, when quantity is applied to it
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §174
-   :page: p. 172
-
 **174.** (4) Finally, we have to prove that the existence of such a curve necessarily leads, when quantity is applied to the relation between two points, to a unique magnitude, which those two points completely determine. With this, we shall be brought back to distance, from which we started, and shall complete the circle of our argument.
 
 We saw, in :ref:`section A § 119 <efg-119>`, that the figure formed by two points is projectively indistinguishable from that formed by any two other points in the same straight line; the figure, in both cases, is, from the projective standpoint, simply the straight line on which the two points lie. The difference of relation, in the two cases, is not qualitative, since projective Geometry cannot deal with it; nevertheless, there is some difference of relation. For instance, if one point be kept fixed, while the other moves, there is obviously some change of relation. This change, since all parts of the straight line are qualitatively alike, must be a change of quantity. If two points, therefore, determine a unique figure, there must exist, for the distinction between the various other points of this figure, a unique quantitative relation between the two determining points, and therefore, since these points are arbitrary, between only two points. This relation is *distance*, with which our argument began, and to which it at least returns.
@@ -180,9 +139,6 @@ We saw, in :ref:`section A § 119 <efg-119>`, that the figure formed by two poin
 
 § 175. Hence the axiom of distance, also, is à priori in a double sense
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §175
-   :page: p. 172
 
 .. _efg-p173:
 
@@ -196,9 +152,6 @@ Distance and the straight line, as relations uniquely determined by two points, 
 
 § 176. No metrical coordinate system can be set up without the straight line
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §176
-   :page: p. 174
 
 **176.** In connection with the straight line, it will be convenient to discuss the conditions of a metrical coordinate system. The projective coordinate system, as we have seen, aims only at a convenient nomenclature for different points, and can be set up without introducing the notion of spatial quantity. But a metrical coordinate system does much more than this. It defines every point quantitatively, by its quantitative spatial relations to a certain coordinate figure. Only when the system of coordinates is thus metrical, *i.e.*, when every coordinate represents some spatial magnitude, which is itself a relation of the point defined to some other point or figure—can operations with coordinates lead to a metrical result. When, as in projective Geometry, the coordinates are not spatial magnitudes, no amount of transformation can give a metrical result. I wish to prove, here, that a metrical coordinate system necessarily involves the straight line, and cannot, without a logical fallacy, be set up on any other basis. The projective system of coordinates, as we saw, is entirely based on the straight line; but the metrical system is more important, since its quantities embody actual information as to spatial magnitudes, which, in projective Geometry, is not the case.
 
@@ -215,9 +168,6 @@ We have already seen that the notion of distance is impossible without the strai
 § 177. No axioms besides the above three are necessary to metrical Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §177
-   :page: p. 175
-
 .. _efg-p176:
 
 **177.** The above three axioms, we have seen, are *à priori* necessary to metrical Geometry. No others can be necessary, since metrical systems, logically as unassailable as Euclid's, and dealing with spaces equally homogeneous and equally relational, have been constructed by the metageometers, without the help of any other axioms. The remaining axioms of Euclidean Geometry—the axiom of parallels, the axiom that the number of dimensions is three, and Euclid's form of the axiom of the straight line (two straight lines cannot enclose a space)—are not essential to the possibility of metrical Geometry, *i.e.*, are not deducible from the fact that a science of spatial magnitudes is possible. They are rather to be regarded as empirical laws, obtained, like the empirical laws of other sciences, by actual investigation of the given subject-matter—in this instance, experienced space.
@@ -226,9 +176,6 @@ We have already seen that the notion of distance is impossible without the strai
 
 § 178. But these three are necessary to the direct measurement of any continuum
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §178
-   :page: p. 176
 
 **178.** In summing up the distinctive argument of this Section, we may give it a more general form, and discuss the conditions of measurement in any continuous manifold, *i.e.*, the qualities necessary to the manifold, in order that quantities in it may be determinable, not only as to the more or less, but as to the precise *how much*.
 
@@ -242,9 +189,6 @@ Now a number, to begin with, is a whole consisting of smaller units, all of thes
 
 § 179. Two philosophical questions remain for a final chapter
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §179
-   :page: p. 177
 
 **179.** We have now seen in what the *à priori* element of Geometry consists. This *à priori* element may be defined as the axioms common to Euclidean and non-Euclidean spaces, as the axioms deducible from the conception of a form of externality, or—in metrical Geometry—as the axioms required for the possibility of measurement. It remains to discuss, in a final chapter, some questions of a more general philosophic nature, in which we shall have to desert the firm ground of mathematics and enter on speculations which I put forward very tentatively, and with little faith in their ultimate validity. The chief questions for this final chapter will be two: (1) How is such *à priori* and purely logical necessity possible, as applied to an actually given subject-matter like space? (2) How can we remove the contradictions which have haunted us in this chapter, arising out of the relativity, infinite divisibility, and unbounded extension of space? These two questions are forced upon us by the present chapter, but as they open some of the fundamental problems of philosophy, it would be rash to expect a conclusive or wholly satisfactory answer. A few hints and suggestions may be hoped for, but a complete solution could only be obtained from a complete philosophy, of which the prospects are far too slender to encourage a confident frame of mind.
 

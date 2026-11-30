@@ -36,7 +36,7 @@ def _strip_rst_inline_markup(text: str) -> str:
 
 def test_package_version_and_source_checksums() -> None:
     """All archived 1897 and 1903 primary source files match SHA-256 checksums and byte counts."""
-    assert __version__ == "0.1.3"
+    assert __version__ == "0.1.4"
     manifest = load_sources_manifest(REPO_ROOT)
     assert len(manifest.get("works", [])) == 2
     verification = verify_source_checksums(REPO_ROOT)
@@ -48,6 +48,7 @@ def test_pom_1903_codex_completeness_and_public_domain_scope() -> None:
     """Codex I covers all 11 canonical chapters, all 96 sections, and omits the 1937 introduction."""
     pom_dir = DOCSRC / "principles_of_mathematics"
     assert (pom_dir / "index.rst").is_file()
+    assert (pom_dir / "summary.rst").is_file()
     assert len(POM_CHAPTER_SPECS) == 11
     assert len(POM_APPARATUS) >= 11
 
@@ -55,14 +56,14 @@ def test_pom_1903_codex_completeness_and_public_domain_scope() -> None:
     for spec in POM_CHAPTER_SPECS:
         stem = spec["stem"]
         unit_dir = pom_dir / stem
-        sec_en_files = sorted(unit_dir.glob("*-en.rst"))
-        assert len(sec_en_files) >= 1, f"No section files in {unit_dir}"
-        for sec_en in sec_en_files:
-            sec_stem = sec_en.stem[:-3]
-            for track in ("en", "summary", "notes"):
-                track_path = unit_dir / f"{sec_stem}-{track}.rst"
+        assert (unit_dir / "summary.rst").is_file(), f"Missing PoM chapter summary: {unit_dir}"
+        sec_dirs = sorted(d for d in unit_dir.iterdir() if d.is_dir() and (d / "index.rst").is_file())
+        assert len(sec_dirs) >= 1, f"No section directories in {unit_dir}"
+        for sec_dir in sec_dirs:
+            for track_file in ("index.rst", "summary.rst", "notes.rst"):
+                track_path = sec_dir / track_file
                 assert track_path.is_file(), f"Missing PoM track file: {track_path}"
-            content = sec_en.read_text(encoding="utf-8")
+            content = (sec_dir / "index.rst").read_text(encoding="utf-8")
             assert ".. code-block:: python" not in content
             assert "Introduction to the Second Edition" not in content
             assert "1937" not in content
@@ -76,7 +77,8 @@ def test_pom_1903_codex_completeness_and_public_domain_scope() -> None:
         assert len(matches) == 1, f"Expected unique anchor .. _pom-{sec}:, got {len(matches)}"
 
     ch47_en = "\n".join(
-        p.read_text(encoding="utf-8") for p in sorted((pom_dir / "ch_47").glob("*-en.rst"))
+        p.read_text(encoding="utf-8")
+        for p in sorted((pom_dir / "ch_47").glob("*/index.rst"))
     )
     for page_num in (404, 405, 406, 407):
         assert f".. _pom-p{page_num}:" in ch47_en
@@ -86,6 +88,7 @@ def test_efg_1897_codex_completeness_and_footnotes() -> None:
     """Codex II covers all 6 canonical chapters, all 209 sections, and balanced footnotes."""
     efg_dir = DOCSRC / "foundations_of_geometry"
     assert (efg_dir / "index.rst").is_file()
+    assert (efg_dir / "summary.rst").is_file()
     assert len(EFG_CHAPTER_SPECS) == 6
     assert len(EFG_APPARATUS) >= 6
 
@@ -94,13 +97,14 @@ def test_efg_1897_codex_completeness_and_footnotes() -> None:
     for spec in EFG_CHAPTER_SPECS:
         stem = spec["stem"]
         unit_dir = efg_dir / stem
-        sec_en_files = sorted(unit_dir.glob("*-en.rst"))
-        assert len(sec_en_files) >= 1, f"No section files in {unit_dir}"
-        for sec_en in sec_en_files:
-            sec_stem = sec_en.stem[:-3]
-            for track in ("en", "summary", "notes"):
-                track_path = unit_dir / f"{sec_stem}-{track}.rst"
+        assert (unit_dir / "summary.rst").is_file(), f"Missing EFG chapter summary: {unit_dir}"
+        sec_dirs = sorted(d for d in unit_dir.iterdir() if d.is_dir() and (d / "index.rst").is_file())
+        assert len(sec_dirs) >= 1, f"No section directories in {unit_dir}"
+        for sec_dir in sec_dirs:
+            for track_file in ("index.rst", "summary.rst", "notes.rst"):
+                track_path = sec_dir / track_file
                 assert track_path.is_file(), f"Missing EFG track file: {track_path}"
+            sec_en = sec_dir / "index.rst"
             en_content = sec_en.read_text(encoding="utf-8")
             assert ".. code-block:: python" not in en_content
             en_texts.append(en_content)
@@ -123,7 +127,7 @@ def test_verbatim_passages_and_concordance_excerpts() -> None:
     pom_ch1 = _strip_rst_inline_markup(
         "\n".join(
             p.read_text(encoding="utf-8")
-            for p in sorted((DOCSRC / "principles_of_mathematics" / "ch_01").glob("*-en.rst"))
+            for p in sorted((DOCSRC / "principles_of_mathematics" / "ch_01").glob("*/index.rst"))
         )
     )
     assert "Pure Mathematics is the class of all propositions of the form" in pom_ch1
@@ -131,7 +135,7 @@ def test_verbatim_passages_and_concordance_excerpts() -> None:
     pom_ch47 = _strip_rst_inline_markup(
         "\n".join(
             p.read_text(encoding="utf-8")
-            for p in sorted((DOCSRC / "principles_of_mathematics" / "ch_47").glob("*-en.rst"))
+            for p in sorted((DOCSRC / "principles_of_mathematics" / "ch_47").glob("*/index.rst"))
         )
     )
     for phrase in (
@@ -145,14 +149,14 @@ def test_verbatim_passages_and_concordance_excerpts() -> None:
         assert phrase in pom_ch47, f"Missing canonical PoM Ch. XLVII phrase: {phrase}"
 
     efg_ch3a = _strip_rst_inline_markup(
-        (DOCSRC / "foundations_of_geometry" / "ch_03" / "sec_a2-en.rst").read_text(
+        (DOCSRC / "foundations_of_geometry" / "ch_03" / "sec_a2" / "index.rst").read_text(
             encoding="utf-8"
         )
     )
     assert "Given any three points A, B, D in one straight line, the quadrilateral construction" in efg_ch3a
 
     efg_ch3b = _strip_rst_inline_markup(
-        (DOCSRC / "foundations_of_geometry" / "ch_03" / "sec_b2-en.rst").read_text(
+        (DOCSRC / "foundations_of_geometry" / "ch_03" / "sec_b2" / "index.rst").read_text(
             encoding="utf-8"
         )
     )
@@ -164,7 +168,7 @@ def test_verbatim_passages_and_concordance_excerpts() -> None:
         stem = entry.russell_1903.chapter
         chapter_rst = "\n".join(
             p.read_text(encoding="utf-8")
-            for p in sorted((DOCSRC / "principles_of_mathematics" / stem).glob("*-en.rst"))
+            for p in sorted((DOCSRC / "principles_of_mathematics" / stem).glob("*/index.rst"))
         )
         normalized_chapter = _strip_rst_inline_markup(chapter_rst)
         normalized_excerpt = re.sub(r"\s+", " ", entry.russell_1903.verbatim_excerpt).strip()
@@ -180,7 +184,7 @@ def test_svg_diagrams_well_formed_and_embedded() -> None:
 
     efg_all_rst = "\n".join(
         p.read_text(encoding="utf-8")
-        for p in sorted((DOCSRC / "foundations_of_geometry").rglob("*-en.rst"))
+        for p in sorted((DOCSRC / "foundations_of_geometry").rglob("*/index.rst"))
     )
 
     for svg_name, _builder_fn in DIAGRAM_SPECS.values():

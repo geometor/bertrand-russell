@@ -3,13 +3,11 @@
 :order: 4
 :canonical_id: I.4
 :folio: §46
+:folios: §46, §47, §48, §49, §50
 :page: 50
 :title: Philosophical Outcome: The Indispensable Axioms of Geometry
 
 .. _efg-ch_01-sec_04-en:
-
-.. folio:: §46
-   :page: 50
 
 Philosophical Outcome: The Indispensable Axioms of Geometry
 ===========================================================
@@ -21,18 +19,12 @@ Philosophical Outcome: The Indispensable Axioms of Geometry
 § 46. Metageometry has gradually grown independent of philosophy, but has grown continually more interesting to philosophy
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §46
-   :page: p. 50
-
 **46.** I have now come to the end of my history of Metageometry. It has not been my aim to give an exhaustive account of even the important works on the subject—in the third period, especially, the names of Poincaré, Pasch, Cremona, Veronese, and others who might be mentioned, would have cried shame upon me, had I had any such object. But I have tried to set forth, as clearly as I could, the principles at work in the various periods, the motives and results of successive theories. We have seen how the philosophical motive, at first predominant, has been gradually extruded by the purely mathematical and technical spirit of most recent Geometers. At first, to discredit the Transcendental Aesthetic seemed, to Metageometers, as important as to advance their science; but from the works of Cayley, Klein or Lie, no reader could gather that Kant had ever lived. We have also seen, however, that as the interest *in* philosophy waned, the interest *for* philosophy increased: as the mathematical results shook themselves free from philosophical controversies, they assumed gradually a stable form, from which further development, we may reasonably hope, will take the form of growth, rather than transformation. The same gradual development out of philosophy might, I believe, be traced in the infancy of most branches of mathematics; when philosophical motives cease to operate, this is, in general, a sign that the stage of uncertainty as to premisses is past, so that the future belongs entirely to mathematical technique. When this stable stage has been attained, it is time for Philosophy to borrow of Science, accepting its final premisses as those imposed by a real necessity of fact or logic.
 
 .. _efg-47:
 
 § 47. Metrical Geometry has three indispensable axioms,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §47
-   :page: p. 50
 
 .. _efg-p51:
 
@@ -49,9 +41,6 @@ The above statement of the three essential axioms of metrical Geometry is taken 
 § 48. Which we shall find to be not results, but conditions, of measurement,
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. folio:: §48
-   :page: p. 51
-
 .. _efg-p52:
 
 **48.** But metrical Geometry, though it is historically prior, is logically subsequent to projective Geometry. For projective Geometry deals directly with that qualitative likeness, which the judgment of quantitative comparison requires as its basis. Now the above three axioms of metrical Geometry, as we shall see in Chapter III. Section B, do not presuppose measurement, but are, on the contrary, the conditions presupposed by measurement. Without these axioms, which are common to all three spaces, measurement would be impossible; with them, so I shall contend, measurement is able, though only empirically, to decide approximately which of the three spaces is valid of our actual world. But if these three axioms themselves express, not results, but conditions, of measurement, must they not be equivalent to the statement of that qualitative likeness on which quantitative comparison depends? And if so, must we not expect to find the same axioms, though perhaps under a different form, in projective Geometry?
@@ -60,9 +49,6 @@ The above statement of the three essential axioms of metrical Geometry is taken 
 
 § 49. And which are nearly equivalent to the three axioms of projective Geometry
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §49
-   :page: p. 52
 
 **49.** This expectation will not be disappointed. The above three axioms, as we shall see hereafter, are one and all philosophically equivalent to the homogeneity of space, and this in turn is equivalent to the axioms of projective Geometry. The axioms of projective Geometry, in fact, may be roughly stated thus:
 
@@ -78,9 +64,6 @@ These three axioms, it will be seen, are the equivalents of the three axioms of 
 
 § 50. Both sets of axioms are necessitated, not by facts, but by logic
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. folio:: §50
-   :page: p. 52
 
 .. _efg-p53:
 

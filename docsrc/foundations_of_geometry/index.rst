@@ -45,14 +45,3 @@ Chapters
 .. collection::
    :type: chapter
    :sort: order
-
-.. toctree::
-   :maxdepth: 2
-   :hidden:
-
-   preface/index
-   introduction/index
-   ch_01/index
-   ch_02/index
-   ch_03/index
-   ch_04/index

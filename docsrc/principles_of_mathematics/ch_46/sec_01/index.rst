@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: XLVI.1
 :folio: §374
+:folios: §374, §375, §376, §377, §378, §379, §380
 :page: 393
 :title: Pasch, Peano, and the Serial Definition of Betweenness
 
@@ -11,9 +12,6 @@
 .. _pom-ch-46:
 .. _pom-ch-46-en:
 .. _pom-ch_46-sec_01-en:
-
-.. folio:: §374
-   :page: 393
 
 Pasch, Peano, and the Serial Definition of Betweenness
 ======================================================
@@ -24,9 +22,6 @@ Pasch, Peano, and the Serial Definition of Betweenness
 
 § 374. Distinction between projective and descriptive geometry
 --------------------------------------------------------------
-
-.. folio:: §374
-   :page: p. 393
 
 .. _pom-p393:
 
@@ -41,9 +36,6 @@ In descriptive Geometry, we start, as before, with points, and as before, any tw
 § 375. Method of Pasch and Peano
 --------------------------------
 
-.. folio:: §375
-   :page: p. 394
-
 **375.** We start, in the former method, with two indefinables, *point*, and *between*. If *a*, *b*, *c* be three points, and *c* is between *a* and *b*, we say that *c* is an *ab*, or belongs to the class of points *ab*. Professor Peano has enumerated, with his usual care, the postulates required as regards the class *ab* [#pom_fn394_2]_. In the first place, the points *a* and *b* must be distinct, and when they are so, there always is a point between them. If *c* is between *a* and *b*, it is also between *b* and *a*: *a* itself (and therefore *b*) is not between *a* and *b*. We now introduce a new definition. If *a*, *b* be any two distinct points, then :math:`a'`\ \ \ *b* is the class of all points *c* such that *b* is between *a* and *c*. Similarly :math:`b'`\ \ \ *a* will be the class of points *d* such that *a* is between *b* and *d*. We then proceed to new postulates. If *a* and *b* be distinct points, :math:`a'`\ \ \ *b* must contain at least one point. If *a*, *b*, *c*, *d* be points, and *c* is between *a* and *d*, *b* between *a* and *c*, then *b* is between *a* and *d*. If *b* and *c* be between *a* and *d*, *b* is between *a* and *c*, or identical with *c*, or between *c* and *d*. If *c*, *d* belong to :math:`a'`\ \ \ *b*, then either *c* and *d* are identical, or *c* is between *b* and *d*, or *d* is between *b* and *c*. If *b* is between *a* and *c*, and *c* is between *b* and *d*, then *c* is between *a* and *d*. This makes in all nine postulates with regard to *between*. Peano confesses [#pom_fn394_3]_ that he is unable to prove that all of them are independent: hence they are only shown to be sufficient, not necessary. The complete straight line (*ab*) is defined as :math:`b'`\ \ \ *a* and *a* and *ab* and *b* and :math:`a'`\ \ \ *b*; that is, (1) points between which and *b* the point *a* lies; (2) the point *a*; (3) points between *a* and *b*; (4) the point *b*; (5) points between which and *a* the point *b* lies.
 
 .. _pom-p395:
@@ -54,9 +46,6 @@ Concerning this method, we may observe to begin with that it is very complicated
 
 § 376. Method employing serial relations
 ----------------------------------------
-
-.. folio:: §376
-   :page: p. 395
 
 **376.** Passing now to what I have called Vailati’s theory, we find a very great simplification. We may state the present theory (which is not in every detail identical with that of Vailati) as follows. There is a certain class, which we will call *K*, of transitive asymmetrical relations. Between any two points there is one and only one relation of the class *K*. If *R* be a relation of the class *K*, :math:`\breve{R}` is also a relation of this class. Every such relation *R* defines a straight line; that is, if *a*, *b* be two points such that *aRb*, then *a* belongs to the straight line *ρ*. (I use the corresponding Greek letter to denote the domain of a relation; thus if *S* be a relation, *σ* is the class of terms having the relation *S* to some term or other.) If *aRb*, then there is some point *c* such that *aRc* and *cRb*; also there is a point *d* such that *bRd*. Further, if *a*, *b* be any two distinct points belonging to *ρ*, then either *aRb* or *bRa*. With this apparatus we have all that we require.
 
@@ -89,9 +78,6 @@ The mutual independence of these axioms is easy to see. But let us first briefly
 § 377. Mutual independence of axioms
 ------------------------------------
 
-.. folio:: §377
-   :page: p. 396
-
 .. _pom-p397:
 
 **377.** With regard to the mutual independence of the axioms, it is to be observed that (1) is not properly an axiom, but the assumption of our indefinable *K*. (2) may obviously be denied while all the others are maintained. If (3) be denied, and *R* be taken to be the symmetrical relation of projective Geometry, together with identity with some term of *ρ*, we obtain projective Geometry, which is different from the present system, but self-consistent. If (4) be denied, all the rest can be maintained; the only difficulty is as regards (7), for if *aRb*, and :math:`\breve{R}` is not a term of *K*, *b* will not have to *a* any relation of the class *K*, unless indeed it has one which is not :math:`\breve{R}`, which seems to be not contradictory. As regards (5), we may deny either that *R* is contained in :math:`R^{2}`, or that :math:`R^{2}` is contained in *R*. To deny the former makes our series not compact, to which there is no logical objection. The latter, but not the former, is false as regards angles [#pom_fn397_1]_, which can be made to satisfy all the other axioms here laid down. (6) will become false if our lines have last terms: thus the space on the left of a plane, together with this plane, will satisfy all the axioms except (6). As regards (7), it is plainly independent of all the rest; it consists of two parts, (*a*) the assertion that between any two points there is at least one relation of the class *K*, (*b*) the assertion that there is not more than one such relation between two given points. If we consider a Euclidean and a hyperbolic space together, all the axioms will be true except (*a*). If we combine two different classes :math:`K_{1}`, :math:`K_{2}` of relations of the above kind, such that :math:`k_{1}` = :math:`k_{2}`, (*b*) alone will be false. Nevertheless it seems plain that (*b*) cannot be deduced from the other axioms. As regards (8), it alone is false if we take for *K* the class of directions in Euclidean space, in which a set of parallel lines all have the same direction. Thus the necessity of all except one of our axioms is strictly proved, and that of this one is highly probable.
@@ -101,18 +87,12 @@ The mutual independence of these axioms is easy to see. But let us first briefly
 § 378. Logical definition of the class of descriptive spaces
 ------------------------------------------------------------
 
-.. folio:: §378
-   :page: p. 397
-
 **378.** We saw that the above method enabled us to content ourselves with one indefinable, namely the class of relations *K*. But we may go further, and dispense altogether with indefinables. The axioms concerning the class *K* were all capable of statement in terms of the logic of relations. Hence we can define a class *C* of classes of relations, such that every member of *C* is a class of relations satisfying our axioms. The axioms then become parts of a definition, and we have neither indefinables nor axioms. If *K* be any member of the class *C*, and *k* be the field of *K*, then *k* is a descriptive space, and every term of *k* is a descriptive point. Here every concept is defined in terms of general logical concepts. The same method can be applied to projective space, or to any other mathematical entity except the indefinables of logic. This is, indeed, though grammatically inconvenient, the true way, philosophically speaking, to define mathematical notions. Outside logic, indefinables and primitive propositions are not required by pure mathematics, and should therefore, strictly speaking, not be introduced. This subject will be resumed in :ref:`Chapter xlix <pom-ch-49-spaces-en>`.
 
 .. _pom-379:
 
 § 379. Parts of straight lines
 ------------------------------
-
-.. folio:: §379
-   :page: p. 397
 
 .. _pom-p398:
 
@@ -124,9 +104,6 @@ The straight line may be regarded either as the class of points forming the fiel
 
 § 380. Definition of the plane
 ------------------------------
-
-.. folio:: §380
-   :page: p. 398
 
 **380.** I come now to the *plane*. Easy as it is to define the plane in projective space, its definition when the line is not a closed series, or rather, when we wish to call coplanar some pairs of lines which do not intersect, is a matter of some difficulty. Pasch [#pom_fn398_1]_ takes the plane, or rather a finite portion of the plane, as a new indefinable. It is, however, capable of definition, as, following Peano, I shall now show.
 

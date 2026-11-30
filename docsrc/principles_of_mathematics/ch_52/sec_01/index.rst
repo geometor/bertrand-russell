@@ -3,6 +3,7 @@
 :order: 1
 :canonical_id: LII.1
 :folio: §432
+:folios: §432, §433, §434, §435, §436
 :page: 454
 :title: Refutation of Kant's Theory of Space and Spatial Intuition
 
@@ -11,9 +12,6 @@
 .. _pom-ch-52:
 .. _pom-ch-52-en:
 .. _pom-ch_52-sec_01-en:
-
-.. folio:: §432
-   :page: 454
 
 Refutation of Kant's Theory of Space and Spatial Intuition
 ==========================================================
@@ -25,9 +23,6 @@ Refutation of Kant's Theory of Space and Spatial Intuition
 § 432. The present work is diametrically opposed to Kant
 --------------------------------------------------------
 
-.. folio:: §432
-   :page: p. 456
-
 .. _pom-p456:
 
 **432.** In the present chapter I do not propose to undertake a minute or textual examination of Kant’s opinions; this has been done elsewhere, and notably in Vaihinger’s monumental commentary, so well that it need not be done over again here. It is only the broad outlines of the Kantian doctrine that I wish to discuss. This doctrine, more or less modified, has held the field for over a century, and has won a nearly universal acceptance. As my views are, on almost every point of mathematical theory, diametrically opposed to those of Kant, it becomes necessary explicitly to defend the opinions in which I differ from him [#pom_fn456_1]_. In this I shall pay special attention to what Kant calls the transcendental arguments, *i.e.* those derived from the nature of mathematics.
@@ -36,9 +31,6 @@ Refutation of Kant's Theory of Space and Spatial Intuition
 
 § 433. Summary of Kant’s theory
 -------------------------------
-
-.. folio:: §433
-   :page: p. 456
 
 .. _pom-p457:
 
@@ -50,9 +42,6 @@ In the above outline I have omitted everything not relevant to the philosophy of
 
 § 434. Mathematical reasoning requires no extra-logical element
 ---------------------------------------------------------------
-
-.. folio:: §434
-   :page: p. 457
 
 .. _pom-p458:
 
@@ -66,9 +55,6 @@ But admitting the *reasonings* of Geometry to be purely formal, a Kantian may st
 
 § 435. Kant’s mathematical antinomies
 -------------------------------------
-
-.. folio:: §435
-   :page: p. 458
 
 .. _pom-p459:
 
@@ -94,9 +80,6 @@ Thus Kant’s antinomies do not specially involve space and time: any other cont
 
 § 436. Summary of Part VI
 -------------------------
-
-.. folio:: §436
-   :page: p. 461
 
 **436.** Before proceeding to matter and motion, let us briefly recapitulate the results of this Part. Geometry, we said, is the study of series having more than one dimension; and such series arise wherever we have a series whose terms are series. This subject is important in pure mathematics, because it gives us new kinds of order and new methods of generating order. It is important in applied mathematics, because at least one series of several dimensions exists, namely, space. We found that the abstract logical method, based upon the logic of relations, which had served hitherto, was still adequate, and enabled us to define all the classes of entities which mathematicians call spaces, and to deduce from the definitions all the propositions of the corresponding Geometries. We found that the continuity and infinity of a space can always be arithmetically defined, and that no new indefinables occur in Geometry. We saw that the philosophical objections to points raised by most philosophers are all capable of being answered by an amended logic, and that Kant’s belief in the peculiarity of geometrical reasoning, and in the existence of certain antinomies peculiar to space and time, has been disproved by the modern realization of Leibniz’s universal characteristic. Thus, although we discussed no problems specially concerned with what actually exists, we incidentally answered all the arguments usually alleged against the existence of an absolute space. Since common sense affirms this existence, there seems therefore no longer any reason for denying it; and this conclusion, we shall find, will give us the greatest assistance in the philosophy of Dynamics.
 
