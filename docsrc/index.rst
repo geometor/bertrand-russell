@@ -59,7 +59,7 @@ Reference & Project
 
       * :doc:`Cross-Corpus Concordance <concordance>` — Bidirectional mapping across Russell, Hoenen, Heath's Euclid, and Pappus
       * :doc:`Glossary <glossary>` — 27 projective, descriptive, metrical, and logicist terms
-      * :doc:`People <people/index>` & :doc:`Bibliography <bibliography>` — 44 biographical profiles and 24 primary/secondary editions
+      * :doc:`People <people/index>` & :doc:`Bibliography </bibliography/index>` — 44 biographical profiles and 24 primary/secondary editions
 
    .. container:: home-col
 
@@ -77,7 +77,7 @@ Reference & Project
    foundations_of_geometry/index
    principles_of_mathematics/index
    people/index
-   bibliography
+   bibliography/index
    concordance
    glossary
    usage/index
