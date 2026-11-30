@@ -12,6 +12,8 @@
 :location: Cambridge
 :year: 1903
 :excerpt: Russell's landmark 1903 logicist investigation of pure mathematics and the relational foundations of projective, descriptive, and metrical geometry.
+:kicker: First Edition · 1903 (Cambridge) · Part I & Part VI: Space · §§ 351–436 · 3 Tracks
+:description: The landmark 1903 logicist manifesto (Preface, Part I Ch. I, and all nine chapters of Part VI Space): formalizing projective, descriptive.
 
 .. _pom-index:
 .. _principles-of-mathematics-index:

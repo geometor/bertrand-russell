@@ -17,39 +17,13 @@ Bertrand Russell
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: foundations_of_geometry/index
+   :layout: hero
+   :highlights: Ch. I: History of Metageometry <foundations_of_geometry/ch_01/index>, Ch. III: Projective & Metrical Axioms <foundations_of_geometry/ch_03/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/diagrams/efg-fig-01-p021.svg
-         :alt: Geometrical Figure from Bertrand Russell's An Essay on the Foundations of Geometry (1897)
-         :target: foundations_of_geometry/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: First Edition · 1897 (Cambridge) · §§ 1–209 · 9 Diagrams · 3 Tracks
-
-      **An Essay on the Foundations of Geometry** — Russell's expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley) and deducing the projective and metrical axioms from the form of externality, complete with **171 author's footnotes** and **9 vector diagrams**.
-
-      .. container:: home-actions
-
-         * :doc:`Open Foundations of Geometry → <foundations_of_geometry/index>`
-         * :doc:`Ch. I: History of Metageometry → <foundations_of_geometry/ch_01/index>`
-         * :doc:`Ch. III: Projective & Metrical Axioms → <foundations_of_geometry/ch_03/index>`
-
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: First Edition · 1903 (Cambridge) · Part I & Part VI: Space · §§ 351–436 · 3 Tracks
-
-      **The Principles of Mathematics** — The landmark 1903 logicist manifesto (Preface, Part I Ch. I, and all nine chapters of Part VI *Space*): formalizing projective, descriptive, and metrical geometry after Peano, Cantor, and Pieri, and articulating Russell's celebrated critique of Euclid I.1 and superposition in I.4 (`§§ 389–391`).
-
-      .. container:: home-actions
-
-         * :doc:`Open Principles of Mathematics → <principles_of_mathematics/index>`
-         * :doc:`Part VI, Ch. XLIV: Dimensions → <principles_of_mathematics/ch_44/index>`
-         * :doc:`Ch. XLVII: Critique of Euclid → <principles_of_mathematics/ch_47/index>`
+.. card:: principles_of_mathematics/index
+   :layout: hero
+   :highlights: Part VI · Ch. XLIV: Dimensions <principles_of_mathematics/ch_44/index>, Ch. XLVII: Critique of Euclid <principles_of_mathematics/ch_47/index>
 
 Key Features
 ------------

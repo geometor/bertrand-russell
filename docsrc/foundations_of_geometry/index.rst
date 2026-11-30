@@ -12,6 +12,9 @@
 :location: Cambridge
 :year: 1897
 :excerpt: Russell's 1897 Cambridge Fellowship dissertation deducing the a priori axioms of projective and metrical geometry from the form of externality and nineteenth-century metageometry.
+:kicker: First Edition · 1897 (Cambridge) · §§ 1–209 · 9 Diagrams · 3 Tracks
+:description: Russell's expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley).
+:card_image: _static/diagrams/efg-fig-01-p021.svg
 
 .. _efg-index:
 .. _foundations-of-geometry-index:
