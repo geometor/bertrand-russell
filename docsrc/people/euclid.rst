@@ -13,7 +13,7 @@ Euclid of Alexandria
 
 *Greek Geometer, Author of the Elements*
 
-Author of the Stoicheia (Elements), whose synthetic architecture of definitions, postulates, common notions, and propositions (especially I.1, I.4, I.8, I.16, I.26, and Postulate 5) forms the classical benchmark examined throughout Russell's 1897 and 1903 treatises.
+Author of the Stoicheia (Elements), whose synthetic architecture of definitions, postulates, common notions, and propositions (especially :ref:`I.1 <euclid:i.1>`, :ref:`I.4 <euclid:i.4>`, :ref:`I.8 <euclid:i.8>`, :ref:`I.16 <euclid:i.16>`, :ref:`I.26 <euclid:i.26>`, and :ref:`Postulate 5 <euclid:i.post.5>`) forms the classical benchmark examined throughout Russell's 1897 and 1903 treatises.
 
 * **GEOMETOR Website**: `Euclid of Alexandria <https://geometor.github.io/euclid/>`_
 * **GitHub Repository**: `https://github.com/geometor/euclid <https://github.com/geometor/euclid>`_

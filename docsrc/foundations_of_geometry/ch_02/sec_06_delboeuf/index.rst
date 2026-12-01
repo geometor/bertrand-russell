@@ -6,6 +6,7 @@
 :folios: §98, §99, §100, §101
 :page: 110
 :title: Delbœuf and Recent French Geometrical Speculation
+:excerpt: Evaluates Joseph Delboeuf's attempt to ground Euclidean similarity on homogeneous isogenous spaces alongside recent French geometrical philosophy.
 
 .. _efg-ch_02-sec_06_delboeuf-en:
 

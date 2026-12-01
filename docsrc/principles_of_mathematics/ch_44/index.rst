@@ -3,6 +3,7 @@
 :order: 3
 :canonical_id: Ch. XLIV
 :title: Chapter XLIV: Dimensions and Complex Numbers
+:excerpt: Opens Part VI (Space) by defining geometry as the theory of multiple series of two or more dimensions and applying relational order to complex numbers.
 
 .. _pom-ch_44-chapter:
 

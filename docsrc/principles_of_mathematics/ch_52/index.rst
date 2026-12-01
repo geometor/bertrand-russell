@@ -3,6 +3,7 @@
 :order: 11
 :canonical_id: Ch. LII
 :title: Chapter LII: Kant's Theory of Space
+:excerpt: Concludes Part VI with Russell's definitive logicist refutation of Kant's theory of space, arguing that pure geometry requires no synthetic a priori intuition.
 
 .. _pom-ch_52-chapter:
 

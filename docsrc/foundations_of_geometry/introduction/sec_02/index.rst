@@ -6,6 +6,7 @@
 :folios: §5, §6, §7, §8
 :page: 3
 :title: The Logical Criterion of Necessity and Experience
+:excerpt: Establishes the logical criterion of the a priori as whatever is presupposed by the possibility of spatial measurement and experience.
 
 .. _efg-introduction-sec_02-en:
 

@@ -6,6 +6,7 @@
 :folios: §16, §17, §18, §19, §20, §21, §22, §23, §24, §25, §26, §27, §28, §29
 :page: 13
 :title: Second Period: The Metrical Period
+:excerpt: Examines the metrical second period of Riemann, Helmholtz, Beltrami, and Lie, analyzing manifolds of constant curvature, free mobility, and pseudospherical models.
 
 .. _efg-ch_01-sec_02-en:
 

@@ -30,19 +30,19 @@ Summary Matrix
    * - :ref:`Critique of Superposition & Motion in Geometry (Euclid I.4) <conc-hoenen-cap4-s2-superposition>`
      - :ref:`§390 <pom-390>` (pp. 405–406)
      - :ref:`§146, §147, §149, §150 <efg-147>` (pp. 151–156)
-     - geometor/hoenen (Caput IV, §2, pp. 107–111, nn. 3–5); geometor/euclid (Vol. I, Book I, C.N. 4 (pp. 225–227) & Prop. I.4 (p. 249)); euclid-elements (I.cn.4, I.4, I.8)
+     - geometor/hoenen (Caput IV, §2, pp. 107–111, nn. 3–5); geometor/euclid (Vol. I, Book I, :ref:`C.N. 4 <euclid:i.cn.4>` (pp. 225–227) & :ref:`Prop. I.4 <euclid:i.4>` (p. 249)); euclid-elements (:ref:`I.cn.4 <euclid:i.cn.4>`, :ref:`I.4 <euclid:i.4>`, :ref:`I.8 <euclid:i.8>`)
    * - :ref:`Rigid Bodies, the Thermometer Paradox, and the Three-Step Congruence Axiom <conc-hoenen-cap4-s3-congruence-thermometer>`
      - :ref:`§390, §391 <pom-391>` (pp. 405–407)
      - :ref:`§69, §70, §71, §72, §73 <efg-70>` (pp. 74–81)
-     - geometor/hoenen (Caput IV, §3, pp. 111–116, nn. 8–10); hilbert (Axiom Group III (Congruence, III.1–III.5)); euclid-elements (I.4, I.16, I.23, I.26)
+     - geometor/hoenen (Caput IV, §3, pp. 111–116, nn. 8–10); hilbert (Axiom Group III (Congruence, III.1–III.5)); euclid-elements (:ref:`I.4 <euclid:i.4>`, :ref:`I.16 <euclid:i.16>`, :ref:`I.23 <euclid:i.23>`, :ref:`I.26 <euclid:i.26>`)
    * - :ref:`Circle Intersection in Euclid I.1, Spatial Intuition, and the Continuity Postulate <conc-hoenen-cap4-s7-euclid-i1-circles>`
      - :ref:`§389, §418, §419, §420 <pom-389>` (pp. 404–405, 439–442)
      - :ref:`§160, §161 <efg-160>` (pp. 163–165)
-     - geometor/hoenen (Caput IV, §7, pp. 139–142, n. 28); geometor/euclid (Vol. I, Book I, Prop. I.1 commentary (pp. 242–243)); euclid-elements (I.post.3, I.1)
+     - geometor/hoenen (Caput IV, §7, pp. 139–142, n. 28); geometor/euclid (Vol. I, Book I, :ref:`Prop. I.1 <euclid:i.1>` commentary (pp. 242–243)); euclid-elements (:ref:`I.post.3 <euclid:i.post.3>`, :ref:`I.1 <euclid:i.1>`)
    * - :ref:`Direction, Rays, Vectors, and the Definition of Angle <conc-hoenen-cap4-s4-direction-angle>`
      - :ref:`§400, §401, §402, §414 <pom-400>` (pp. 414–417, 432–434)
      - :ref:`§163, §168, §171 <efg-168>` (pp. 166–173)
-     - geometor/hoenen (Caput IV, §2 (pp. 109–110) & §4 (pp. 119–125, n. 16)); euclid-elements (I.def.4, I.def.8, I.post.4, I.47)
+     - geometor/hoenen (Caput IV, §2 (pp. 109–110) & §4 (pp. 119–125, n. 16)); euclid-elements (:ref:`I.def.4 <euclid:i.def.4>`, :ref:`I.def.8 <euclid:i.def.8>`, :ref:`I.post.4 <euclid:i.post.4>`, :ref:`I.47 <euclid:i.47>`)
    * - :ref:`The Spatial Continuum, Cantor's Point-Sets, and the Antinomy of the Point <conc-hoenen-cap3-continuum-points>`
      - :ref:`§416, §417, §422, §423, §428, §431 <pom-422>` (pp. 437–453)
      - :ref:`§193, §196, §198, §204, §209 <efg-196>` (pp. 188–201)
@@ -89,7 +89,7 @@ Detailed Analytical Concordance Entries
 **Cross-Corpus Relations:**
 
 * **geometor/hoenen** — *De Noetica Geometriae (1954)*, ``Caput IV, §2, pp. 107–111, nn. 3–5``: Hoenen quotes PoM §390 (pp. 405–406) verbatim and counters that geometry treats real extended being (ens extensum) rather than fictitious empty space; mobility is a strict proprium of extension as materia intelligibilis.
-* **geometor/euclid** — *The Thirteen Books of Euclid's Elements (Heath, 1908)*, ``Vol. I, Book I, C.N. 4 (pp. 225–227) & Prop. I.4 (p. 249)``: Heath cites Russell on motion in geometry as transference of attention and on taking I.4 as an axiom.
+* **geometor/euclid** — *The Thirteen Books of Euclid's Elements (Heath, 1908)*, ``Vol. I, Book I, C.N. 4 (pp. 225–227) & Prop. I.4 (p. 249)``: Heath cites Russell on motion in geometry as transference of attention and on taking :ref:`I.4 <euclid:i.4>` as an axiom.
 * **euclid-elements** — *Euclid's Elements*, ``I.cn.4, I.4, I.8`` (:just:`I.cn.4`): Classical superposition proofs of triangle congruence.
 
 .. _conc-hoenen-cap4-s3-congruence-thermometer:
@@ -107,8 +107,8 @@ Detailed Analytical Concordance Entries
 
 **Cross-Corpus Relations:**
 
-* **geometor/hoenen** — *De Noetica Geometriae (1954)*, ``Caput IV, §3, pp. 111–116, nn. 8–10``: Hoenen endorses Russell's refutation of Helmholtz/Poincaré physical-rigidity empiricism (including the thermometer illustration), then adapts Russell's §391 congruence postulate into a static proof of Euclid I.4 grounded in extension as principle of individuation.
-* **hilbert** — *Grundlagen der Geometrie (1899)*, ``Axiom Group III (Congruence, III.1–III.5)``: Hilbert's axiomatic replacement of superposition by segment and angle congruence postulates, culminating in III.5 (SAS).
+* **geometor/hoenen** — *De Noetica Geometriae (1954)*, ``Caput IV, §3, pp. 111–116, nn. 8–10``: Hoenen endorses Russell's refutation of Helmholtz/Poincaré physical-rigidity empiricism (including the thermometer illustration), then adapts Russell's §391 congruence postulate into a static proof of :ref:`Euclid I.4 <euclid:i.4>` grounded in extension as principle of individuation.
+* **hilbert** — *Grundlagen der Geometrie (1899)*, ``Axiom Group III (Congruence, III.1–III.5)``: Hilbert's axiomatic replacement of superposition by segment and angle congruence postulates, culminating in :ref:`III.5 <euclid:iii.5>` (SAS).
 * **euclid-elements** — *Euclid's Elements*, ``I.4, I.16, I.23, I.26`` (:just:`I.4`): Triangle congruence theorems and exterior-angle theorem analyzed in PoM §391.
 
 .. _conc-hoenen-cap4-s7-euclid-i1-circles:
@@ -127,7 +127,7 @@ Detailed Analytical Concordance Entries
 **Cross-Corpus Relations:**
 
 * **geometor/hoenen** — *De Noetica Geometriae (1954)*, ``Caput IV, §7, pp. 139–142, n. 28``: Hoenen quotes PoM §389 (p. 404) at length and distinguishes demonstrative deduction (scientia) from intuitive grasp of first principles (intellectus), arguing that continuous planar separation makes circle intersection an intelligible necessity rather than a logical fallacy.
-* **geometor/euclid** — *The Thirteen Books of Euclid's Elements (Heath, 1908)*, ``Vol. I, Book I, Prop. I.1 commentary (pp. 242–243)``: Dedekind–Pasch–Hilbert continuity analysis of two-circle intersection in Proposition I.1.
+* **geometor/euclid** — *The Thirteen Books of Euclid's Elements (Heath, 1908)*, ``Vol. I, Book I, Prop. I.1 commentary (pp. 242–243)``: Dedekind–Pasch–Hilbert continuity analysis of two-circle intersection in :ref:`Proposition I.1 <euclid:i.1>`.
 * **euclid-elements** — *Euclid's Elements*, ``I.post.3, I.1`` (:just:`I.post.3`): Construction of an equilateral triangle on a given finite straight line via two intersecting circles.
 
 .. _conc-hoenen-cap4-s4-direction-angle:

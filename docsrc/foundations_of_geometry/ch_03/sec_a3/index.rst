@@ -6,6 +6,7 @@
 :folios: §115, §116, §117, §118, §119, §120, §121, §122
 :page: 127
 :title: The Principle of Duality and the Antinomy of the Point
+:excerpt: Analyzes the projective principle of duality between points and lines/planes and diagnoses the resulting antinomy of the extensionless point.
 
 .. _efg-ch_03-sec_a3-en:
 

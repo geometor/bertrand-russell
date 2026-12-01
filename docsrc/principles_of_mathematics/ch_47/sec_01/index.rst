@@ -6,6 +6,7 @@
 :folios: §388, §389, §390, §391
 :page: 404
 :title: Critique of Euclid, Superposition, and Rigid Bodies
+:excerpt: Critiques Euclid's unproved circle intersection in I.1 and rigid-body superposition in I.4 as logically circular, rejecting motion as a foundation for congruence.
 
 .. _pom-ch-47-metrical:
 .. _pom-ch-47-metrical-en:

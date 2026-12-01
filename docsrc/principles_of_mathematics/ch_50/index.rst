@@ -3,6 +3,7 @@
 :order: 9
 :canonical_id: Ch. L
 :title: Chapter L: The Continuity of Space
+:excerpt: Imports Cantor's and Dedekind's ordinal theory of continuity into geometry, showing that spatial continuity is a purely logical property of dense well-ordered cuts.
 
 .. _pom-ch_50-chapter:
 

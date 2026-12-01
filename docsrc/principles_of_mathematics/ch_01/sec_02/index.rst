@@ -6,6 +6,7 @@
 :folios: pom-§6, pom-§7, pom-§8, pom-§9, pom-§10
 :page: 5
 :title: Logical Constants, Variables, and Relation to Pure Logic
+:excerpt: Distinguishes logical constants from free variables and explains why the formal deductive structure of geometry belongs to pure logic rather than spatial intuition.
 
 .. _pom-ch_01-sec_02-en:
 

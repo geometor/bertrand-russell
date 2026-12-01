@@ -6,6 +6,7 @@
 :folios: §162, §163, §164, §165, §166, §167, §168, §169, §170, §171, §172, §173, §174, §175, §176, §177, §178, §179
 :page: 164
 :title: III. The Axiom of Distance
+:excerpt: Establishes the Axiom of Distance—that two points uniquely determine a straight line and intrinsic distance—completing the a priori foundations of metrical geometry.
 
 .. _efg-ch_03-sec_b4-en:
 

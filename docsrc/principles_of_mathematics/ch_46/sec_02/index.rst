@@ -6,6 +6,7 @@
 :folios: §381, §382, §383, §384, §385, §386, §387
 :page: 399
 :title: Ideal Points, Lines, Planes, and Projective Completion
+:excerpt: Constructs ideal points, lines, and planes as bundles of coplanar or parallel lines, embedding descriptive open space inside closed projective space.
 
 .. _pom-ch_46-sec_02-en:
 

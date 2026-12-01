@@ -6,6 +6,7 @@
 :folios: §180, §181, §182, §183, §184, §185, §186, §187, §188, §189, §190, §191, §192, §193
 :page: 178
 :title: Relativity of Space and the Form of Externality
+:excerpt: Explains why space as a pure form of externality is wholly relational, lacking intrinsic qualitative differences between distinct positions.
 
 .. _efg-ch-04-consequences:
 .. _efg-ch-04-consequences-en:

@@ -6,6 +6,7 @@
 :folios: §71, §72, §73, §74, §75, §76, §77, §78, §79
 :page: 74
 :title: Helmholtz's Physical Geometry and Rigid Bodies
+:excerpt: Examines Helmholtz's derivation of geometry from rigid-body motion, exposing the circle between empirical measurement of rigidity and prior geometrical axioms.
 
 .. _efg-ch_02-sec_03_helmholtz-en:
 

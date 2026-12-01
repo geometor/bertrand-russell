@@ -6,6 +6,7 @@
 :folios: §80, §81, §82, §83, §84, §85, §86, §87, §88, §89
 :page: 86
 :title: Erdmann's Axioms and the Epistemology of Mechanics
+:excerpt: Reviews Benno Erdmann's empiricist theory of geometrical axioms and mechanics, separating empirical constants of space from a priori conditions of spatial comparison.
 
 .. _efg-ch_02-sec_04_erdmann-en:
 

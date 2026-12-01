@@ -6,6 +6,7 @@
 :folios: §123, §124, §125, §126, §127, §128, §129, §130, §131, §132, §133, §134, §135, §136, §137, §138, §139, §140
 :page: 132
 :title: Transcendental Deduction of the Projective Axioms
+:excerpt: Deduces the projective axioms transcendentally from the general form of externality required for any experience of mutually external differentiated positions.
 
 .. _efg-ch_03-sec_a4-en:
 

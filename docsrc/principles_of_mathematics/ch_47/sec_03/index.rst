@@ -6,6 +6,7 @@
 :folios: §400, §401, §402, §403, §404
 :page: 414
 :title: Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
+:excerpt: Defines plane angles as stretches of rays, analyzes area and volume relations, and clarifies the logical hierarchy among metrical postulates.
 
 .. _pom-ch_47-sec_03-en:
 

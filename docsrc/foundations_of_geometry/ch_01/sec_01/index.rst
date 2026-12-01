@@ -6,6 +6,7 @@
 :folios: §10, §11, §12, §13, §14, §15
 :page: 7
 :title: First Period: The Synthetic Period
+:excerpt: Traces the synthetic first period of Lobatchewsky, Bolyai, and Gauss, showing how negating Euclid's parallel postulate generates consistent hyperbolic geometry.
 
 .. _efg-ch-01-metageometry:
 .. _efg-ch-01-metageometry-en:

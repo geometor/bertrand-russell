@@ -6,6 +6,7 @@
 :folios: §356, §357, §358, §359, §360
 :page: 375
 :title: Complex Numbers and Spatial Coordinate Systems
+:excerpt: Applies relational dimensionality to universal algebra and n-tuple complex numbers, proving Stolz's theorem on the uniqueness of ordinary complex numbers.
 
 .. _pom-ch_44-sec_02-en:
 

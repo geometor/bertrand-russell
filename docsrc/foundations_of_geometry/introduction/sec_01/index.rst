@@ -6,6 +6,7 @@
 :folios: §1, §2, §3, §4
 :page: 1
 :title: Psychology and Epistemology: The Problem of the A Priori
+:excerpt: Separates psychological origin from epistemological validity, asking which geometrical axioms remain logically indispensable after the collapse of Euclidean monopoly.
 
 .. _efg-intro:
 .. _efg-intro-en:

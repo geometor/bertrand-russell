@@ -6,6 +6,7 @@
 :folios: §102, §103, §104, §105, §106, §107, §108, §109, §110
 :page: 117
 :title: The Nature and Qualitative Postulates of Projective Geometry
+:excerpt: Formulates the qualitative postulates of projective geometry—homogeneity, unique straight-line determination, and plane incidence—prior to all metrical distance.
 
 .. _efg-ch-03a-projective:
 .. _efg-ch-03a-projective-en:
