@@ -6,6 +6,7 @@
 :folios: §51, §52, §53, §54, §55, §56, §57, §58, §59, §60, §61, §62, §63, §64
 :page: 54
 :title: Kant's Transcendental Doctrine of Space
+:excerpt: Assesses Kant's Transcendental Aesthetic, preserving the general form of externality as a priori while rejecting Kant's claim that specifically Euclidean space is necessary.
 
 .. _efg-ch-02-critique:
 .. _efg-ch-02-critique-en:

@@ -215,7 +215,11 @@ def test_concordance_queries_and_apparatus_role_integrity() -> None:
     persons = regs["persons"]
     glossary = regs["glossary"]
 
-    bib_rst = (DOCSRC / "bibliography.rst").read_text(encoding="utf-8")
+    bib_dir = DOCSRC / "bibliography"
+    if bib_dir.is_dir():
+        bib_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted(bib_dir.glob("*.rst")))
+    else:
+        bib_rst = (DOCSRC / "bibliography.rst").read_text(encoding="utf-8")
     pers_rst = "\n".join(p.read_text(encoding="utf-8") for p in sorted((DOCSRC / "people").glob("*.rst")))
     glos_rst = (DOCSRC / "glossary.rst").read_text(encoding="utf-8")
 
@@ -229,6 +233,17 @@ def test_concordance_queries_and_apparatus_role_integrity() -> None:
         txt = rst_file.read_text(encoding="utf-8")
         for lbl in re.findall(r"^\.\. _([A-Za-z0-9_.-]+):$", txt, flags=re.MULTILINE):
             defined_labels.add(lbl.lower())
+
+    euclid_inv_labels: set[str] = set()
+    euclid_inv = REPO_ROOT.parent / "euclid" / "docs" / "objects.inv"
+    if euclid_inv.is_file():
+        import zlib
+        with euclid_inv.open("rb") as fh:
+            for _ in range(4):
+                fh.readline()
+            for ln in zlib.decompress(fh.read()).decode("utf-8").splitlines():
+                if " std:label " in ln:
+                    euclid_inv_labels.add(ln.split()[0].lower())
 
     role_re = re.compile(r":(cite|person|term|ref):`([^`]+)`")
     for rst_file in all_rst_files:
@@ -246,6 +261,13 @@ def test_concordance_queries_and_apparatus_role_integrity() -> None:
                 assert target in glossary, f"Unregistered :term: `{target}` in {rst_file}"
                 assert f".. _term-{apparatus_slug(target)}:" in glos_rst
             elif role == "ref":
-                assert target.lower() in defined_labels, (
-                    f"Unresolved :ref: `{target}` in {rst_file}"
-                )
+                low = target.lower()
+                if low.startswith("euclid:"):
+                    if euclid_inv_labels:
+                        assert low.split(":", 1)[1] in euclid_inv_labels, (
+                            f"Unresolved Euclid InterSphinx :ref: `{target}` in {rst_file}"
+                        )
+                else:
+                    assert low in defined_labels, (
+                        f"Unresolved :ref: `{target}` in {rst_file}"
+                    )

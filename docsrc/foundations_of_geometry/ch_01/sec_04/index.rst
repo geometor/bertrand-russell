@@ -6,6 +6,7 @@
 :folios: §46, §47, §48, §49, §50
 :page: 50
 :title: Philosophical Outcome: The Indispensable Axioms of Geometry
+:excerpt: Synthesizes the philosophical outcome of metageometry: free mobility, finite dimensionality, and unique straight-line determination survive as general spatial axioms.
 
 .. _efg-ch_01-sec_04-en:
 

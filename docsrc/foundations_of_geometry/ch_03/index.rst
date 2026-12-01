@@ -3,6 +3,8 @@
 :order: 5
 :canonical_id: Cap. III
 :title: Chapter III: The Axioms of Geometry
+:excerpt: Executes the constructive transcendental deduction of the 1897 Essay, deriving both the qualitative axioms of projective geometry and the metrical axioms of constant curvature.
+:card_image: _static/diagrams/efg-fig-06-p123.svg
 
 .. _efg-ch-03:
 .. _efg-ch-03-en:

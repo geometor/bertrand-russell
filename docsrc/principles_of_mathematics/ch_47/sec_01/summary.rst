@@ -18,8 +18,8 @@ Chapter XLVII (*Metrical Geometry*, §§388–404, pp. 404–418) is the celebra
 Key Arguments & Theses
 ----------------------
 
-§389 (pp. 404–405): Critique of Euclid I.1 and Implicit Intuition
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+§389 (pp. 404–405): Critique of the Equilateral Triangle Construction and Implicit Intuition
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Russell shows that ``I.1`` assumes without proof that two coplanar circles whose centers lie on each other's circumference intersect, and ``I.4``, ``I.7``, ``I.16`` rely on unaxiomatized planar order (*inside/outside*) and betweenness.
 

@@ -6,6 +6,7 @@
 :folios: pom-§1, pom-§2, pom-§3, pom-§4, pom-§5
 :page: 3
 :title: Pure Mathematics as Formal Implication (p implies q)
+:excerpt: Formulates the celebrated opening thesis that pure mathematics consists exclusively of formal implications of the form 'p implies q' containing only logical constants.
 
 .. _pom-ch-01-pure-math:
 .. _pom-ch-01-pure-math-en:

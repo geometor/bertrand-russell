@@ -6,6 +6,7 @@
 :folios: §141, §142, §143
 :page: 147
 :title: The Postulate of Measurement and Motion
+:excerpt: Transitions from projective to metrical geometry by showing that quantitative spatial measurement requires an a priori criterion of equality across distant positions.
 
 .. _efg-ch-03b-metrical:
 .. _efg-ch-03b-metrical-en:

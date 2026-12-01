@@ -6,6 +6,7 @@
 :folios: §201, §202, §203, §204, §205, §206, §207, §208
 :page: 193
 :title: Contradictions of Empty Space vs. Real Spatial Order
+:excerpt: Analyzes the contradictions inherent in empty space versus real spatial order, pointing toward matter and dynamics to resolve purely geometrical antinomies.
 
 .. _efg-ch_04-sec_03-en:
 

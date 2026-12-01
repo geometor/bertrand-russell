@@ -6,6 +6,7 @@
 :folios: §432, §433, §434, §435, §436
 :page: 454
 :title: Refutation of Kant's Theory of Space and Spatial Intuition
+:excerpt: Dismantles Kant's arguments from incongruous counterparts and synthetic mathematical judgments, overturning Russell's own earlier 1897 neo-Kantian position.
 
 .. _pom-ch-52-kant:
 .. _pom-ch-52-kant-en:

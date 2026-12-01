@@ -6,6 +6,7 @@
 :folios: §90, §91, §92, §93, §94, §95, §96, §97
 :page: 98
 :title: Lotze's Mathematical Misunderstandings of Metageometry
+:excerpt: Dismantles Hermann Lotze's philosophical objections to non-Euclidean geometry and curved spaces, clarifying geodesic diagrams and intrinsic curvature.
 
 .. _efg-ch_02-sec_05_lotze-en:
 

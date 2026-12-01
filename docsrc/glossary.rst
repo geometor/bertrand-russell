@@ -141,7 +141,7 @@ materia intelligibilis
 * **Tradition / Domain:** Latin (Scholastic / Aristotelian)
 * **Concise Formulation:** *Intelligible matter (pure continuous extension)*
 
-Aristotle's and Aquinas's designation (ὕλη νοητή) for continuous extension abstracted from sensible qualities, invoked by Hoenen (Caput IV & VII) as the principle of individuation and congruence answering Russell's attack on Euclid I.4.
+Aristotle's and Aquinas's designation (ὕλη νοητή) for continuous extension abstracted from sensible qualities, invoked by Hoenen (Caput IV & VII) as the principle of individuation and congruence answering Russell's attack on :ref:`Euclid I.4 <euclid:i.4>`.
 
 .. _term-measure-of-curvature:
 
@@ -271,7 +271,7 @@ superposition
 * **Tradition / Domain:** English (Classical Geometry)
 * **Concise Formulation:** *Geometric proof of congruence by transporting one figure onto another*
 
-Euclid's method in I.4, I.8, and C.N. 4; rejected by Russell in PoM §390 as logically circular because spatial points are immobile positions while moving material bodies presupposes an antecedent metrical definition of rigidity; rehabilitated epistemologically by Hoenen via extension as materia intelligibilis.
+Euclid's method in :ref:`I.4 <euclid:i.4>`, :ref:`I.8 <euclid:i.8>`, and :ref:`C.N. 4 <euclid:i.cn.4>`; rejected by Russell in PoM §390 as logically circular because spatial points are immobile positions while moving material bodies presupposes an antecedent metrical definition of rigidity; rehabilitated epistemologically by Hoenen via extension as materia intelligibilis.
 
 .. _term-the-absolute:
 

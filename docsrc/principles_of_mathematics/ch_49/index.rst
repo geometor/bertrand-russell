@@ -3,6 +3,7 @@
 :order: 8
 :canonical_id: Ch. XLIX
 :title: Chapter XLIX: Definitions of Various Spaces
+:excerpt: Abolishes traditional geometric axioms in favor of explicit nominal definitions specifying projective, descriptive, Euclidean vectorial, and Clifford spaces as classes of relations.
 
 .. _pom-ch_49-chapter:
 

@@ -16,7 +16,7 @@ from geometor.bertrand_russell.concordance import (
 )
 from geometor.bertrand_russell.diagrams import generate_all_diagrams
 
-__version__ = "0.1.4"
+__version__ = "0.1.5"
 
 __all__ = [
     "ConcordanceEntry",

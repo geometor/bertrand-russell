@@ -6,6 +6,7 @@
 :folios: §405, §406, §407, §408, §409, §410, §411
 :page: 419
 :title: Projective and Descriptive Metric and the Absolute Quadric
+:excerpt: Shows how hyperbolic, elliptic, and Euclidean metrics arise projectively from an invariant Absolute quadric while distinguishing intrinsic distance from projective coordinates.
 
 .. _pom-ch-48-relation:
 .. _pom-ch-48-relation-en:
