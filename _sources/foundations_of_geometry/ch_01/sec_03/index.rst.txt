@@ -6,6 +6,7 @@
 :folios: §30, §31, §32, §33, §34, §35, §36, §37, §38, §39, §40, §41, §42, §43, §44, §45
 :page: 27
 :title: Third Period: The Projective Period
+:excerpt: Expounds the projective third period of Cayley and Klein, deriving Euclidean, hyperbolic, and elliptic metrics from cross-ratio invariance relative to the Absolute conic.
 
 .. _efg-ch_01-sec_03-en:
 

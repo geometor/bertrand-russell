@@ -11,4 +11,4 @@ Sir Thomas Little Heath
 
 *British Historian of Ancient Greek Mathematics*
 
-Translator and commentator of The Thirteen Books of Euclid's Elements (1908), who cites Russell's critiques of Euclidean superposition (C.N. 4, I.4) alongside Hilbert and Veronese.
+Translator and commentator of The Thirteen Books of Euclid's Elements (1908), who cites Russell's critiques of Euclidean superposition (:ref:`C.N. 4 <euclid:i.cn.4>`, :ref:`I.4 <euclid:i.4>`) alongside Hilbert and Veronese.

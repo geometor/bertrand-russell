@@ -6,6 +6,7 @@
 :folios: §158, §159, §160, §161
 :page: 161
 :title: II. The Axiom of Dimensions
+:excerpt: Deduces the Axiom of Dimensions requiring space to possess a finite integral number of dimensions while treating three-dimensionality itself as empirical.
 
 .. _efg-ch_03-sec_b3-en:
 

@@ -3,6 +3,7 @@
 :order: 4
 :canonical_id: Ch. XLV
 :title: Chapter XLV: Projective Geometry
+:excerpt: Develops pure projective geometry purely from Pieri's relational postulates, Mobius harmonic nets, and cyclic order without any appeal to spatial intuition or distance.
 
 .. _pom-ch_45-chapter:
 

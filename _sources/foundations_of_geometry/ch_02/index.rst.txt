@@ -3,6 +3,8 @@
 :order: 4
 :canonical_id: Cap. II
 :title: Chapter II: Critical Account of Previous Philosophical Theories
+:excerpt: Critically evaluates six major philosophical theories of geometry—Kant, Riemann, Helmholtz, Erdmann, Lotze, and Delboeuf—testing each against non-Euclidean mathematics.
+:card_image: _static/diagrams/efg-fig-03-p099.svg
 
 .. _efg-ch-02-chapter:
 

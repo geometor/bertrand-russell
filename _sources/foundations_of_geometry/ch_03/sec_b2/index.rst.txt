@@ -6,6 +6,7 @@
 :folios: §144, §145, §146, §147, §148, §149, §150, §151, §152, §153, §154, §155, §156, §157
 :page: 150
 :title: I. The Axiom of Free Mobility
+:excerpt: Establishes the Axiom of Free Mobility—that spatial figures can be moved without distortion—as the logical prerequisite for spatial congruence and constant curvature.
 
 .. _efg-ch_03-sec_b2-en:
 

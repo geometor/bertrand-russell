@@ -3,6 +3,7 @@
 :order: 7
 :canonical_id: Ch. XLVIII
 :title: Chapter XLVIII: Relation of Metrical to Projective and Descriptive Geometry
+:excerpt: Examines the exact logical relation of metrical geometry to projective and descriptive geometry via the Cayley-Klein Absolute quadric.
 
 .. _pom-ch_48-chapter:
 

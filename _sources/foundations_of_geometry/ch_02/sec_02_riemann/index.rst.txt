@@ -6,6 +6,7 @@
 :folios: §65, §66, §67, §68, §69, §70
 :page: 69
 :title: Riemann's Conception of Space as a Manifold
+:excerpt: Critiques Riemann's empirical manifold conception of space, arguing that qualitative spatial comparison precedes numerical coordinate measurement.
 
 .. _efg-ch_02-sec_02_riemann-en:
 

@@ -6,6 +6,7 @@
 :folios: §9
 :page: 5
 :title: Methodological Forecast of the Work
+:excerpt: Outlines the four-chapter architecture moving from metageometrical history and philosophical critique to transcendental deduction of projective and metrical axioms.
 
 .. _efg-introduction-sec_03-en:
 

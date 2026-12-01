@@ -3,6 +3,7 @@
 :order: 5
 :canonical_id: Ch. XLVI
 :title: Chapter XLVI: Descriptive Geometry
+:excerpt: Axiomatizes descriptive geometry following Pasch and Peano on the primitive ternary relation of open-line betweenness, constructing ideal projective elements as sheaves.
 
 .. _pom-ch_46-chapter:
 

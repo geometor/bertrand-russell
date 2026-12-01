@@ -3,6 +3,7 @@
 :order: 10
 :canonical_id: Ch. LI
 :title: Chapter LI: Logical Arguments Against Points
+:excerpt: Defends the absolute (substantival) theory of spatial points against relationalist objections from Leibniz and Lotze using logical arguments from asymmetric relations.
 
 .. _pom-ch_51-chapter:
 

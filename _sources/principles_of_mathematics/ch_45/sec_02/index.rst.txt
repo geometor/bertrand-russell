@@ -6,6 +6,7 @@
 :folios: §367, §368, §369, §370, §371, §372, §373
 :page: 386
 :title: Möbius Nets, Projective Order, and Duality
+:excerpt: Constructs Mobius nets, projective order, continuity, and duality strictly as deductive consequences of Pieri's indefinables.
 
 .. _pom-ch_45-sec_02-en:
 

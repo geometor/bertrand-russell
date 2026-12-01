@@ -3,6 +3,7 @@
 :order: 6
 :canonical_id: Ch. XLVII
 :title: Chapter XLVII: Metrical Geometry
+:excerpt: Delivers Russell's celebrated critique of Euclid's circle intersection and superposition of triangles, reconstructing metrical geometry from stretches, divisibility, and ray-angles.
 
 .. _pom-ch_47-chapter:
 

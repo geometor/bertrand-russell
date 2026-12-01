@@ -6,6 +6,7 @@
 :folios: §209
 :page: 199
 :title: Conclusion: The Epistemological Outcome
+:excerpt: Concludes the 1897 Essay by summarizing the division between a priori axioms common to constant-curvature geometries and empirical Euclidean determinations.
 
 .. _efg-ch_04-sec_04-en:
 

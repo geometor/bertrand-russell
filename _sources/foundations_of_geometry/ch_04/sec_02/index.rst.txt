@@ -6,6 +6,7 @@
 :folios: §194, §195, §196, §197, §198, §199, §200
 :page: 188
 :title: The Antinomy of the Point and Geometrical Order
+:excerpt: Exposes the antinomy of the point—that points must be both zero-dimensional unextended limits and the constituent elements of extended figures.
 
 .. _efg-ch_04-sec_02-en:
 

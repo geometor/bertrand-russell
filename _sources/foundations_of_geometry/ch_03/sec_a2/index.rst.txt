@@ -6,6 +6,7 @@
 :folios: §111, §112, §113, §114
 :page: 122
 :title: Projective Coordinates and the Complete Quadrilateral
+:excerpt: Constructs pure projective coordinates via von Staudt's complete quadrilateral and harmonic conjugates without invoking any prior concept of length or congruence.
 
 .. _efg-ch_03-sec_a2-en:
 

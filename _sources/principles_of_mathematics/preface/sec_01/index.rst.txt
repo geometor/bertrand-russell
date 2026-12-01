@@ -6,6 +6,7 @@
 :folios: p. v
 :page: v
 :title: Preface (1903)
+:excerpt: Presents Russell's complete 1903 Preface acknowledging Peano, Frege, Cantor, and Whitehead while framing the philosophical defense of mathematical realism and logicism.
 
 .. _pom-preface:
 .. _pom-preface-en:

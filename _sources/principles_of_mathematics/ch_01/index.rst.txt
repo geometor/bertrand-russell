@@ -3,6 +3,7 @@
 :order: 2
 :canonical_id: Ch. I
 :title: Chapter I: Definition of Pure Mathematics
+:excerpt: Defines pure mathematics as the class of all formal implications composed solely of logical constants and variables, inaugurating Russell's mature logicist philosophy.
 
 .. _pom-ch_01-chapter:
 

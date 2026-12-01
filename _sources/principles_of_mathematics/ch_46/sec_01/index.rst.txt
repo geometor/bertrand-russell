@@ -6,6 +6,7 @@
 :folios: §374, §375, §376, §377, §378, §379, §380
 :page: 393
 :title: Pasch, Peano, and the Serial Definition of Betweenness
+:excerpt: Expounds Pasch's and Peano's serial axioms of betweenness, half-lines, planes, and convex order shared by Euclidean and hyperbolic geometry.
 
 .. _pom-ch-46-descriptive:
 .. _pom-ch-46-descriptive-en:

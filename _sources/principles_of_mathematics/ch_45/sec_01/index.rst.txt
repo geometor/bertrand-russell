@@ -6,6 +6,7 @@
 :folios: §361, §362, §363, §364, §365, §366
 :page: 381
 :title: Pieri's Projective Postulates, Lines, and Involutions
+:excerpt: Formalizes Pieri's projective axioms of points, lines, harmonic separation, and projective involutions within pure relational logic.
 
 .. _pom-ch-45-projective:
 .. _pom-ch-45-projective-en:
