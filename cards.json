@@ -5102,6 +5102,28 @@
         "pom-book-summary"
       ]
     },
+    "sources/foundations_of_geometry/index": {
+      "id": "sources/foundations_of_geometry/index",
+      "docname": "sources/foundations_of_geometry/index",
+      "type": "source_record",
+      "title": "An Essay on the Foundations of Geometry — Sources & Build",
+      "url": "https://geometor.github.io/bertrand-russell/sources/foundations_of_geometry/",
+      "kicker": "GEOMETOR • bertrand-russell",
+      "description": "Russell’s expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
+      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
+      "image_alt": "An Essay on the Foundations of Geometry — Sources & Build",
+      "facets": {
+        "author": "Bertrand Russell",
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897"
+      },
+      "labels": [
+        "sources-foundations-of-geometry"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -5109,11 +5131,33 @@
       "title": "Sources",
       "url": "https://geometor.github.io/bertrand-russell/sources/",
       "kicker": "GEOMETOR • bertrand-russell",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/principles_of_mathematics/index": {
+      "id": "sources/principles_of_mathematics/index",
+      "docname": "sources/principles_of_mathematics/index",
+      "type": "source_record",
+      "title": "The Principles of Mathematics — Sources & Build",
+      "url": "https://geometor.github.io/bertrand-russell/sources/principles_of_mathematics/",
+      "kicker": "GEOMETOR • bertrand-russell",
+      "description": "The landmark 1903 logicist manifesto (Preface, Part I Ch. I, and all nine chapters of Part VI Space): formalizing projective, descriptive.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
+      "image_alt": "The Principles of Mathematics — Sources & Build",
+      "facets": {
+        "author": "Bertrand Russell",
+        "year": "1903",
+        "year_sort": 1903,
+        "year_display": "1903"
+      },
+      "labels": [
+        "sources-principles-of-mathematics"
       ]
     },
     "sources/russell-1897-pg52091": {
@@ -6184,7 +6228,9 @@
     "pom-preface-sec_01-summary": "principles_of_mathematics/preface/sec_01/summary",
     "pom-preface-chapter-summary": "principles_of_mathematics/preface/summary",
     "pom-book-summary": "principles_of_mathematics/summary",
+    "sources-foundations-of-geometry": "sources/foundations_of_geometry/index",
     "sources": "sources/index",
+    "sources-principles-of-mathematics": "sources/principles_of_mathematics/index",
     "source-russell-1897-pg52091": "sources/russell-1897-pg52091",
     "usage": "usage/index"
   }
