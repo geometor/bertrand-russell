@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Preface & Dedication (1897) — Chapter Summary
-:layout: book
 
 .. _efg-preface-chapter-summary:
 

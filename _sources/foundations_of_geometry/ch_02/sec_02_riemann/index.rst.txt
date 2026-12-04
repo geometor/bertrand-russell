@@ -2,8 +2,8 @@
 :type: section
 :order: 2
 :canonical_id: II.2
-:folio: §65
-:folios: §65, §66, §67, §68, §69, §70
+:folio: 0093
+:folios: 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100
 :page: 69
 :title: Riemann's Conception of Space as a Manifold
 :excerpt: Critiques Riemann's empirical manifold conception of space, arguing that qualitative spatial comparison precedes numerical coordinate measurement.
@@ -18,7 +18,7 @@ Riemann's Conception of Space as a Manifold
 .. _efg-65:
 
 § 65. Though mathematically invaluable, his view of space as a manifold is philosophically misleading
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------
 
 .. _efg-p69:
 
@@ -28,13 +28,12 @@ Riemann's Conception of Space as a Manifold
 
 We are thus brought back to the point from which we started, namely, the falsity of Riemann's initial disjunction, and the consequent fallacy in his proof of the empirical nature of the axioms. His philosophy is chiefly vitiated, to my mind, by this fallacy, and by the uncritical assumption that a metrical coordinate system can be set up independently of any axioms as to space-measurement [#efg_fn82]_. Riemann has failed to observe, what I have endeavoured to prove in the next chapter, that, unless space had a strictly constant measure of curvature, Geometry would become impossible; also that the absence of constant measure of curvature involves absolute position, which is an absurdity. Hence he is led to the conclusion that all geometrical axioms are empirical, and may not hold in the infinitesimal, where observation is impossible. Thus he says (p. 267): "Now the empirical conceptions, on which spatial measurements are based, the conceptions of the rigid body and the light-ray, appear to lose their validity in the infinitesimal: it is therefore quite conceivable that the relations of spatial magnitudes in the infinitesimal do not correspond to the presuppositions of Geometry, and this would, in fact, have to be assumed, as soon as it would enable us to explain the phenomena more simply." From this conclusion I must entirely dissent. In very large spaces, there might be a departure from Euclid; for they depend upon the axiom of parallels, which is not contained in the axiom of Free Mobility; but in the infinitesimal, departures from Euclid could only be due to the absence of Free Mobility, which, as I hope my third chapter will show, is once for all impossible.
 
-Helmholtz.
-----------
+.. rubric:: Helmholtz.
 
 .. _efg-66:
 
 § 66. Helmholtz attacked Kant both on the mathematical and on the psychological side;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------
 
 **66.** Helmholtz, like Riemann, was important both in the mathematics and in the philosophy of Geometry. From the mathematical point of view, his work has been already considered in Chapter I.; the consideration of his philosophy, which must occupy us here, will be a more serious task. Like Riemann, he endeavoured to prove that all the axioms are empirical, and like Riemann, he based his proof chiefly on Metageometry. He had an additional resource, however, in the physiology of the senses, which first led him to reject the Transcendental Aesthetic, and enabled him to attack Kant from the psychological as well as the mathematical side [#efg_fn83]_.
 
@@ -45,7 +44,7 @@ The principal topics, for a criticism of Helmholtz, are three: First, his criter
 .. _efg-67:
 
 § 67. But his criterion of apriority is changeable and often invalid;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------------
 
 .. _efg-p72:
 
@@ -56,7 +55,7 @@ Another and a better criterion, it is true, is also to be found in Helmholtz, an
 .. _efg-68:
 
 § 68. His proof that non-Euclidean spaces are imaginable is inconclusive;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------
 
 .. _efg-p73:
 
@@ -69,7 +68,7 @@ Although I agree with Helmholtz in thinking the distinction between Euclidean an
 .. _efg-69:
 
 § 69. And his assertion of the dependence of measurement on rigid bodies, which may be taken in three senses,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------------
 
 **69.** We come now to the third and most important question, the relation of Geometry to Mechanics. There are three senses in which Helmholtz's appeal to rigid bodies may be taken: the first, I think, is the sense in which he originally intended it; the second seems to be the sense which he adopted in his defence against Land; while the third is admitted by Land, and will be admitted in the following argument. These three senses are as follows:
 
@@ -86,7 +85,7 @@ In discussing these three meanings, I shall not confine myself strictly to the t
 .. _efg-70:
 
 § 70. Is wholly false if it means that the axiom of Congruence actually asserts the existence of rigid bodies,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------------------------
 
 .. _efg-p76:
 

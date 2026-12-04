@@ -2,8 +2,8 @@
 :type: section
 :order: 5
 :canonical_id: II.5
-:folio: §90
-:folios: §90, §91, §92, §93, §94, §95, §96, §97
+:folio: 0122
+:folios: 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131, 0132, 0133
 :page: 98
 :title: Lotze's Mathematical Misunderstandings of Metageometry
 :excerpt: Dismantles Hermann Lotze's philosophical objections to non-Euclidean geometry and curved spaces, clarifying geodesic diagrams and intrinsic curvature.
@@ -18,29 +18,27 @@ Lotze's Mathematical Misunderstandings of Metageometry
 .. _efg-90:
 
 § 90. (2) He attacks the mathematical procedure of Metageometry
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------
 
 **90.** Lotze's attack on Metageometry—although it remains, so far as I know, the best hostile criticism extant, and although its arguments have become part of the regular stock-in-trade of Euclidean philosophers—contains, if I am not mistaken, several misunderstandings due to insufficient mathematical knowledge of the subject. As these misunderstandings have been widely spread among philosophers, and cannot be easily removed except by a critic who has gone into non-Euclidean Geometry with some care, it seems desirable to discuss Lotze's strictures point by point.
 
-.. figure:: /_static/diagrams/efg-fig-03-p099.svg
-   :align: center
-   :alt: efg-fig-03-p099.svg
+.. _efg-p99:
 
-   Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines :math:`a\alpha` and :math:`b\beta`.
+.. picture:: 0123.g1.svg
+   :alt: Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines aα and bβ
+   :caption: Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines :math:`a\alpha` and :math:`b\beta`.
 
 .. _efg-91:
 
 § 91. The attack begins with a question-begging definition of parallels
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------
 
-.. _efg-p99:
-
-**91.** The mathematical criticism begins (§ 131) with a somewhat question-begging definition of parallel straight lines. Two straight lines *aα*, *bβ*, according to this definition, are parallel when—*a* and *b* being arbitrary points on the two lines—if *aα* = *bβ*, then *ab* = *αβ*, where *α*, *β* are two other points on the two straight lines respectively. This definition—which contains Euclid's axiom and definition combined in a very convenient and enticing form—is of course thoroughly suitable to Euclidean Geometry, and leads immediately to all the Euclidean propositions about parallels. But it is perhaps more honest to follow Euclid's course; when an axiom is thus buried in a definition, it is apt to seem, since definitions are supposed to be arbitrary, as though the difficulty had been overcome, while in reality, the possibility of parallels, as above defined, involves the very point in question, namely, the disputed axiom of parallels. For what this axiom asserts is simply the existence of lines conforming to Lotze's definition. The deduction of the principal propositions on parallels, with which Lotze follows up his definition, is of course a very simple proceeding—a proceeding, however, in which the first step begs the question.
+**91.** The mathematical criticism begins (§ 131) with a somewhat question-begging definition of parallel straight lines. Two straight lines :g:`aα <0123.g1:[ a alpha ]>`, :g:`bβ <0123.g1:[ b beta ]>`, according to this definition, are parallel when—:g:`a <0123.g1:a>` and :g:`b <0123.g1:b>` being arbitrary points on the two lines—if :g:`aα <0123.g1:/ a alpha />` = :g:`bβ <0123.g1:/ b beta />`, then :g:`ab <0123.g1:/ a b />` = :g:`αβ <0123.g1:/ alpha beta />`, where :g:`α <0123.g1:alpha>`, :g:`β <0123.g1:beta>` are two other points on the two straight lines respectively. This definition—which contains Euclid's axiom and definition combined in a very convenient and enticing form—is of course thoroughly suitable to Euclidean Geometry, and leads immediately to all the Euclidean propositions about parallels. But it is perhaps more honest to follow Euclid's course; when an axiom is thus buried in a definition, it is apt to seem, since definitions are supposed to be arbitrary, as though the difficulty had been overcome, while in reality, the possibility of parallels, as above defined, involves the very point in question, namely, the disputed axiom of parallels. For what this axiom asserts is simply the existence of lines conforming to Lotze's definition. The deduction of the principal propositions on parallels, with which Lotze follows up his definition, is of course a very simple proceeding—a proceeding, however, in which the first step begs the question.
 
 .. _efg-92:
 
 § 92. Lotze maintains that all apparent departures from Euclid could be physically explained, a view which really makes Euclid empirical
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p100:
 
@@ -49,7 +47,7 @@ Lotze's Mathematical Misunderstandings of Metageometry
 .. _efg-93:
 
 § 93. His criticism of Helmholtz's analogies rests wholly on mathematical mistakes
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------
 
 .. _efg-p101:
 
@@ -57,15 +55,13 @@ Lotze's Mathematical Misunderstandings of Metageometry
 
 But to proceed to particulars: Lotze readily allows that the Flatlanders would set up Plane Geometry, as we know it, but refuses to admit that the Spherelanders could, without inferring the third dimension, set up a two-dimensional spherical Geometry which should be free from contradictions. I will endeavour to give a free rendering of Lotze's argument on this point.
 
-.. figure:: /_static/diagrams/efg-fig-04-p101.svg
-   :align: center
-   :alt: efg-fig-04-p101.svg
-
-   Fig. 4 (p. 101, § 93) — Lotze's Sphereland great circles: poles :math:`N, S`, equator :math:`EW`, and meridian :math:`NBS`.
+.. picture:: 0125.g1.svg
+   :alt: Fig. 4 (p. 101, § 93) — Lotze's Sphereland globe with poles N, S, equator EW, and meridian NBS
+   :caption: Fig. 4 (p. 101, § 93) — Lotze's Sphereland great circles: poles :math:`N, S`, equator :math:`EW`, and meridian :math:`NBS`.
 
 .. _efg-p102:
 
-Suppose, he says, a north and south pole, *N* and *S*, arbitrarily fixed, and an equator *EW*. Suppose a being, *B*, capable of impressions only from things on the surface of the sphere, to move in a meridian *NBS*. Let *B* start from some point *a*, and finally, after describing a great circle, return to the same point *a*. If *a* is known only by the quality of the impression it makes on *B*, *B* may imagine he has not reached the same point *a*, but another similar point *a′*, bearing a relation to *a* similar to that of the octave in singing: he might even not arrange his impressions spatially at all. In order that this may occur, we require the further assumption, that every difference in the above-mentioned feelings (as he describes the meridian) may be presented as a spatial distance between two places. Even now, *B* may think he is describing a Euclidean straight line, containing similar points at certain intervals. Allowing, however, that he realizes the identity of *a* with his initial position, he will now seem, by motion in a straight line, to have returned to the point from which he started, for his motion cannot, without the third dimension, seem to him other than rectilinear.
+Suppose, he says, a north and south pole, :g:`N <0125.g1:N>` and :g:`S <0125.g1:S>`, arbitrarily fixed, and an equator :g:`EW <0125.g1:/ E W />`. Suppose a being, :g:`B <0125.g1:B>`, capable of impressions only from things on the surface of the sphere, to move in a meridian :g:`NBS <0125.g1:/ N B S />`. Let *B* start from some point :g:`a <0125.g1:a>`, and finally, after describing a great circle, return to the same point *a*. If *a* is known only by the quality of the impression it makes on *B*, *B* may imagine he has not reached the same point *a*, but another similar point *a′*, bearing a relation to *a* similar to that of the octave in singing: he might even not arrange his impressions spatially at all. In order that this may occur, we require the further assumption, that every difference in the above-mentioned feelings (as he describes the meridian) may be presented as a spatial distance between two places. Even now, *B* may think he is describing a Euclidean straight line, containing similar points at certain intervals. Allowing, however, that he realizes the identity of *a* with his initial position, he will now seem, by motion in a straight line, to have returned to the point from which he started, for his motion cannot, without the third dimension, seem to him other than rectilinear.
 
 Up to this point, there seems little ground for objection, except, perhaps, to the idea of a straight line with periodical similar points—if *B* were as philosophical as, in these discussions, we usually suppose him to be, he would probably object to this interpretation of his experiences, on the ground that it regards empty space as something independent of the objects in it. It is worth pointing out, also, that *B* would not need to describe the whole circle, in order suddenly to find himself home again with his old friends. Accurate measurements of small triangles would suffice to determine his space-constant, and show him the length of a great circle (or straight line, as he would call it). We must admit, also, that so hypothetical a being as *B* might form no space-intuition at all, but as he is introduced solely for the purposes of the analogy, it is convenient to allow him all possible qualifications for his post. But these points do not touch the kernel of the argument, which lies in the statement that such a straight line, returning into itself after a finite time, would appear to *B* as an "unendurable contradiction," and thus force him, for logical though not for sensational purposes, into the assumption of a third dimension. This assertion seems to me quite unwarranted: the whole of Metageometry is a solid array in disproof of it. Helmholtz's argument is, it must be remembered, only an analogy, and the contradiction would exist *only* for a Euclidean. A complete *three*-dimensional Geometry has, we have seen in Chapter I., been developed on the assumption that straight lines are of finite length. A *constant* value for the measure of curvature, as our discussion of Riemann showed, involves neither reference to the fourth dimension, nor any kind of internal contradiction. This fact disproves Lotze's contention, which arises solely from inability to divest his imagination of Euclidean ideas.
 
@@ -73,14 +69,16 @@ Up to this point, there seems little ground for objection, except, perhaps, to t
 
 Lotze next attacks Helmholtz for the assertion that *B* would know nothing of parallel lines—parallel *straight* lines, as the context shows, he meant to say [#efg_fn104]_. Lotze, however, takes him as meaning, apparently, mere curves of constant distance from a given straight line, which are part of the regular stock-in-trade of Metageometry. Parallels of latitude, in the geographical sense, would not—with the exception of the equator—appear to *B* as straight lines, but as circles. *Great* circles he *would* call straight, and this fact seems to have misled Lotze into thinking *all* circles were to be treated as straight lines. Parallels of latitude, therefore, though *B* might call them parallels, would not invalidate Helmholtz's contention, which applies only to straight lines.
 
+The argument that such small circles would be parallel, which we have just disposed of, is only the preface to another proof that *B* would need a third dimension. Let us call two of these parallels of latitude :math:`l_{n}` and :math:`l_{s}`, and let them be equidistant from the equator, one in the northern, one in the southern hemisphere. Consecutive tangent planes, along these parallels, converge, in the one case northwards, in the other southwards. Either *B* could become aware of their difference, says Lotze, or he could not. In the former case, which he regards as the more probable, he easily proves that *B* would infer a third dimension. But this alternative is, I think, wholly inadmissible. Tangent planes, like Euclidean planes in general, would have no meaning to *B*; unless, indeed, he were a metageometrician, which, with all his metaphysical and mathematical subtlety, the argument supposes him not to be—and to such a supposition Lotze, surely, is the last person who has a right to object. Lotze's attempted proof that this is the right alternative rests, if I understand him aright, on a sheer error in ordinary spherical Geometry. *B* would observe, he says, that the meridians made smaller angles with his path towards the nearer than towards the further pole—as a matter of fact, they would be simply perpendicular to his path in both directions. What Lotze means is, perhaps, that all the meridians would meet sooner in one direction than in the other, and this, of course, is true.
+
 .. _efg-p104:
 
-The argument that such small circles would be parallel, which we have just disposed of, is only the preface to another proof that *B* would need a third dimension. Let us call two of these parallels of latitude :math:`l_{n}` and :math:`l_{s}`, and let them be equidistant from the equator, one in the northern, one in the southern hemisphere. Consecutive tangent planes, along these parallels, converge, in the one case northwards, in the other southwards. Either *B* could become aware of their difference, says Lotze, or he could not. In the former case, which he regards as the more probable, he easily proves that *B* would infer a third dimension. But this alternative is, I think, wholly inadmissible. Tangent planes, like Euclidean planes in general, would have no meaning to *B*; unless, indeed, he were a metageometrician, which, with all his metaphysical and mathematical subtlety, the argument supposes him not to be—and to such a supposition Lotze, surely, is the last person who has a right to object. Lotze's attempted proof that this is the right alternative rests, if I understand him aright, on a sheer error in ordinary spherical Geometry. *B* would observe, he says, that the meridians made smaller angles with his path towards the nearer than towards the further pole—as a matter of fact, they would be simply perpendicular to his path in both directions. What Lotze means is, perhaps, that all the meridians would meet sooner in one direction than in the other, and this, of course, is true. But the poles, in which the meridians meet, would appear to *B* as the centres of the respective parallels, while the parallels themselves would appear to be circles. Now I am at a loss to see what difficulty would arise, to *B*, in supposing two different circles to have different centres [#efg_fn105]_. We must, therefore, take the first alternative, that *B* would have no sort of knowledge as to the direction in which the tangent planes converged. Here Lotze attempts, if I have not misunderstood him, to prove a *reductio ad absurdum*: *B* would think, he says, that he was describing two paths wholly the same in direction, and then he *might* regard both paths as circles in a plane. It may be observed that direction, when applied to a circle as a whole, is meaningless; indeed direction, in all Metageometry, can only mean, even when applied to straight lines, direction towards a point. To speak of two lines, which do not meet, as having the same direction, is a surreptitious introduction of the axiom of parallels. Apart from this, I cannot conceive any objection, on *B*\ 's part, to such a view—one should say *must*, not *might*. The whole argumentation, therefore, unless its obscurity has led me astray, must be pronounced fruitless and inconclusive.
+But the poles, in which the meridians meet, would appear to *B* as the centres of the respective parallels, while the parallels themselves would appear to be circles. Now I am at a loss to see what difficulty would arise, to *B*, in supposing two different circles to have different centres [#efg_fn105]_. We must, therefore, take the first alternative, that *B* would have no sort of knowledge as to the direction in which the tangent planes converged. Here Lotze attempts, if I have not misunderstood him, to prove a *reductio ad absurdum*\ : *B* would think, he says, that he was describing two paths wholly the same in direction, and then he *might* regard both paths as circles in a plane. It may be observed that direction, when applied to a circle as a whole, is meaningless; indeed direction, in all Metageometry, can only mean, even when applied to straight lines, direction towards a point. To speak of two lines, which do not meet, as having the same direction, is a surreptitious introduction of the axiom of parallels. Apart from this, I cannot conceive any objection, on *B*\ 's part, to such a view—one should say *must*, not *might*. The whole argumentation, therefore, unless its obscurity has led me astray, must be pronounced fruitless and inconclusive.
 
 .. _efg-94:
 
 § 94. His proof that space must have three dimensions rests on neglect of different orders of infinity
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------
 
 .. _efg-p105:
 
@@ -90,22 +88,20 @@ The argument that such small circles would be parallel, which we have just dispo
 
 After a somewhat elephantine piece of humour, about socialistic whales in a four-dimensional sea of Fourrier's *eau sucrée*, Lotze proceeds to a proof, by logic, that every form of intuition, which embraces the whole system of ordered relations of a coexisting manifold, *must* have three dimensions. One might object, on *à priori* grounds, to any such attempt: what belongs to pure intuition could hardly, one would have thought, be determined by *à priori* reasoning [#efg_fn107]_. I will not, however, develop this argument here, but endeavour to point out, as far as its obscurity will allow, the particular fallacy of the proof in question.
 
-.. figure:: /_static/diagrams/efg-fig-05-p106.svg
-   :align: center
-   :alt: efg-fig-05-p106.svg
-
-   Fig. 5 (p. 106, § 95) — Concentric spheres and rays meeting at acute angle :math:`O` in Lotze's coordinate reconstruction.
+.. picture:: 0130.g1.svg
+   :alt: Fig. 5 (p. 106, § 95) — Lotze's perpendicular OY to x-axis OX via equidistant points −mx and +mx
+   :caption: Fig. 5 (p. 106, § 95) — Lotze's perpendicular :math:`OY` to the :math:`x`-axis :math:`OX` defined by equal distances from :math:`y` to :math:`-mx` and :math:`+mx`.
 
 .. _efg-p107:
 
-Lotze's argument is as follows. In this discussion, though our terminology is necessarily taken from space, we are really concerned with a much more general conception. We assume, in order to preserve the homogeneity of dimensions, that the difference (distance) between any two elements (points) of our manifold—to borrow Riemann's word—is of the same kind as, and commensurable with, the difference between any other two elements. Let us take a series of elements at successive distances *x* such that the distance between any two is the sum of the distances between intermediate elements. Such a series corresponds to a straight line, which is taken as the *x*-axis. Then a series *OY* is called perpendicular to the *x*-axis *OX*, when the distances of any element *y*, on *OY*, from +\ *mx* and -*mx* are equal. By our hypothesis, these distances are comparable with, and qualitatively similar to, *x* and *y*. So long as *OY* is defined only by relation to *OX*, it is conceptually unique. But now let us suppose the same relation as that between *OX* and *OY*, to be possible between *OY* and a new series *OZ*; we then get a third series *OZ* perpendicular to *OY*, and again conceptually unique, so long as it is defined by relation to *OY* alone. We might proceed, in the same way, to a fourth line *OU* perpendicular to *OZ*. But it is necessary, for our purposes, that *OZ* should be perpendicular to *OX* as well as *OY*. Without this condition, *OZ* might extend into another world, and have no corresponding relation to *OX*—this is a possibility only excluded by our unavoidable spatial images. At this point comes the crux of the argument. *That OZ*, says Lotze, which, besides being perpendicular to *OY*, is also perpendicular to *OX*, must be among the series of *OY*\ 's, for these were defined only by perpendicularity to *OX*. *Hence*, he concludes, there can only be even a third dimension if *OZ* coincides with one, and—as soon as *OX* is considered fixed—with *only* one, of the many members of the *OY* series.
+Lotze's argument is as follows. In this discussion, though our terminology is necessarily taken from space, we are really concerned with a much more general conception. We assume, in order to preserve the homogeneity of dimensions, that the difference (distance) between any two elements (points) of our manifold—to borrow Riemann's word—is of the same kind as, and commensurable with, the difference between any other two elements. Let us take a series of elements at successive distances *x* such that the distance between any two is the sum of the distances between intermediate elements. Such a series corresponds to a straight line, which is taken as the *x*-axis. Then a series :g:`OY <0130.g1:/ O Y />` is called perpendicular to the *x*-axis :g:`OX <0130.g1:[ O X ]>`, when the distances of any element *y*, on *OY*, from +\ *mx* and -*mx* are equal. By our hypothesis, these distances are comparable with, and qualitatively similar to, *x* and *y*. So long as *OY* is defined only by relation to *OX*, it is conceptually unique. But now let us suppose the same relation as that between *OX* and *OY*, to be possible between *OY* and a new series *OZ*; we then get a third series *OZ* perpendicular to *OY*, and again conceptually unique, so long as it is defined by relation to *OY* alone. We might proceed, in the same way, to a fourth line *OU* perpendicular to *OZ*. But it is necessary, for our purposes, that *OZ* should be perpendicular to *OX* as well as *OY*. Without this condition, *OZ* might extend into another world, and have no corresponding relation to *OX*—this is a possibility only excluded by our unavoidable spatial images. At this point comes the crux of the argument. *That OZ*, says Lotze, which, besides being perpendicular to *OY*, is also perpendicular to *OX*, must be among the series of *OY*\ 's, for these were defined only by perpendicularity to *OX*. *Hence*, he concludes, there can only be even a third dimension if *OZ* coincides with one, and—as soon as *OX* is considered fixed—with *only* one, of the many members of the *OY* series.
 
 In this argument it is difficult—to me at any rate—to see any force at all. The only way I can account for it is, to suppose that Lotze has neglected the possibility of any but single infinities. On this interpretation, the argument might be stated thus: There is an infinite series of continuously varying *OY*\ 's; to the common property of these, we add another property, which will divide their total number by infinity. The remaining *OZ*, therefore, must be uniquely determined. The same form of argument, however, would prove that two surfaces can only cut one another in a single point, and numberless other absurdities. The fact is, that infinities may be of different orders. For example, the number of points in a line may be taken as a single infinity, and so may the number of lines in a plane through any point; hence, by multiplication, the number of points in a plane is a double infinity, :math:`\infty^{2}`, and if we divide this number by a single infinity, we get still an infinite number left. Thus Lotze's argument assumes what he has to prove, that the number of lines perpendicular to a given line, through any point, is a single infinity, which is equivalent to the axiom of three dimensions. The whole passage is so obscure, that its meaning may have escaped me. It is obvious *à priori*, however, as I pointed out in the beginning, that any proof of the axiom must be fallacious somewhere, and the above interpretation of the argument is the only one I have been able to find.
 
 .. _efg-95:
 
 § 95. He attacks non-Euclidean spaces on the mistaken ground that they are not homogeneous
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------
 
 .. _efg-p108:
 
@@ -116,7 +112,7 @@ In conclusion, Lotze expresses a hope that Philosophy, on this point, will not a
 .. _efg-96:
 
 § 96. Lotze's objections fall under four heads
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------
 
 **96.** The objections to non-Euclidean Geometry which have just been discussed fall under four heads:
 
@@ -135,7 +131,7 @@ The reader who has followed me in regarding these four objections as fallacious,
 .. _efg-97:
 
 § 97. Two other semi-philosophical objections may be urged,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------
 
 **97.** Two other objections may, indeed, be urged against Metageometry, but these are rather of a philosophical than of a strictly mathematical import. The first of these, which has been made the base of operations by Delbœuf, applies equally to all non-Euclidean spaces. The second, which has not, so far as I know, been much employed, but yet seems to me deserving of notice, bears directly against spaces of positive curvature alone; but if it could discredit these, it might throw doubt on the method by which all alike are obtained. The two objections are:
 
@@ -144,9 +140,6 @@ I. Space must be such as to allow of similarity, *i.e.* of the increase or dimin
 II. Space must be infinite, whereas spherical and elliptic spaces are finite.
 
 I will discuss the first objection in connection with Delbœuf's articles referred to above. The second, which has not, to my knowledge, been widely used in criticism, will be better deferred to Chapter III.
-
-Delbœuf.
---------
 
 .. rubric:: Footnotes
 

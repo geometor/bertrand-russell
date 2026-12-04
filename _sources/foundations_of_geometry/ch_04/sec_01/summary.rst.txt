@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0202
+:folios: 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211
 
 .. _efg-ch-04-consequences-summary:
 .. _efg-ch-04-summary:

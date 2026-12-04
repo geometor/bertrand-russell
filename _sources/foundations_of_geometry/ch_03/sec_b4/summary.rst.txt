@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0188
+:folios: 0188, 0189, 0190, 0191, 0192, 0193, 0194, 0195, 0196, 0197, 0198, 0199, 0200, 0201
 
 .. _efg-ch_03-sec_b4-summary:
 

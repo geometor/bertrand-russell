@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0100
+:folios: 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110
 
 .. _efg-ch_02-sec_03_helmholtz-summary:
 

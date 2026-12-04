@@ -2,8 +2,8 @@
 :type: section
 :order: 5
 :canonical_id: III.B.1
-:folio: §141
-:folios: §141, §142, §143
+:folio: 0171
+:folios: 0171, 0172, 0173, 0174
 :page: 147
 :title: The Postulate of Measurement and Motion
 :excerpt: Transitions from projective to metrical geometry by showing that quantitative spatial measurement requires an a priori criterion of equality across distant positions.
@@ -21,7 +21,7 @@ The Postulate of Measurement and Motion
 .. _efg-141:
 
 § 141. Metrical Geometry is distinct from projective, but has the same fundamental postulate
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------
 
 **141.** We have now reviewed the axioms of projective Geometry, and have seen that they are *à priori* deductions from the fact that we can experience externality, *i.e.* a coexistent multiplicity of different but interrelated things. But projective Geometry, in spite of its claims, is not the whole science of space, as is sufficiently proved by the fact that it cannot discriminate between Euclidean and non-Euclidean spaces [#efg_fn145]_. For this purpose, spatial measurement is required: metrical Geometry, with its quantitative tests, can alone effect the discrimination. For all application of Geometry to physics, also, measurement is required; the law of gravitation, for example, requires the determination of actual distances. For many purposes, in short, projective Geometry is wholly insufficient: thus it is unable to distinguish between different kinds of conics, though their distinction is of fundamental importance in many departments of knowledge.
 
@@ -32,7 +32,7 @@ Metrical Geometry is, then, a necessary part of the science of space, and a part
 .. _efg-142:
 
 § 142. It introduces the new idea of motion, and has three à priori axioms
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------
 
 .. _efg-p149:
 
@@ -40,13 +40,12 @@ Metrical Geometry is, then, a necessary part of the science of space, and a part
 
 Let us now examine in detail the prerequisites of spatial measurement. We shall find three axioms, without which such measurement would be impossible, but with which it is adequate to decide, empirically and approximately, the Euclidean or non-Euclidean nature of our actual space. We shall find, further, that these three axioms can be deduced from the conception of a form of externality, and owe nothing to the evidence of intuition. They are, therefore, like their equivalents the axioms of projective Geometry, *à priori*, and deducible from the conditions of spatial experience. This experience, accordingly, can never disprove them, since its very existence presupposes them.
 
-I. The Axiom of Free Mobility.
-------------------------------
+.. rubric:: I. The Axiom of Free Mobility.
 
 .. _efg-143:
 
 § 143. Measurement requires a criterion of spatial equality
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------
 
 .. _efg-p150:
 

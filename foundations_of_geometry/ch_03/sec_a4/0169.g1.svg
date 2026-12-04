@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 989 955" width="989" height="955" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0169.g1" data-folio="0169" data-graphic="g1" role="img" aria-label="Projective construction of the plane from triad O, P, Q via p, q and P′, Q′ (p. 145, § 138 n. 144)">
+  <title>Projective construction of the plane from triad O, P, Q via p, q and P′, Q′ (p. 145, § 138 n. 144)</title>
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: transparent;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-coincide: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: transparent;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+        --geom-coincide: #60a5fa;
+      }
+    }
+    .euclid-graphic {
+      font-family: "Libertinus Serif", "STIX Two Text", "Fira Sans Condensed", Georgia, serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line, .geom-circle, .geom-ellipse, .geom-curve, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-width: 5.50;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed, .geom-aux {
+      stroke: var(--geom-fg);
+      stroke-width: 4.84;
+      stroke-dasharray: 8, 6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dotted, .geom-arc-dotted {
+      stroke: var(--geom-fg);
+      stroke-width: 4.84;
+      stroke-dasharray: 6, 9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-tick {
+      stroke: var(--geom-fg);
+      stroke-width: 4.84;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 4.40;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.5;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif;
+      font-size: 34.0px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif;
+      font-size: 34.0px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 24.5px;
+      font-style: italic;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-secondary, text.geom-highlight-active *, text.geom-highlight-secondary * {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    text.geom-assert-active, text.geom-assert-secondary {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    circle.geom-point.geom-assert-active {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-18 -18 36 36" refX="0" refY="0" markerWidth="36" markerHeight="36" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-13.2" x2="0" y2="13.2" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-18 -18 36 36" refX="0" refY="0" markerWidth="36" markerHeight="36" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-6.1" y1="-13.2" x2="-6.1" y2="13.2" class="geom-tick-mark" />
+      <line x1="6.1" y1="-13.2" x2="6.1" y2="13.2" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-18 -18 36 36" refX="0" refY="0" markerWidth="36" markerHeight="36" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-10.9" y1="-13.2" x2="-10.9" y2="13.2" class="geom-tick-mark" />
+      <line x1="0" y1="-13.2" x2="0" y2="13.2" class="geom-tick-mark" />
+      <line x1="10.9" y1="-13.2" x2="10.9" y2="13.2" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <polygon id="el-tri-OPQ" data-ref="&lt; O P Q &gt;" data-type="polygon" points="655.7,41.0 389.4,326.8 686.3,332.0" class="geom-polygon" />
+    <path id="el-seg-PQ" data-ref="/ P Q /" data-type="segment" class="geom-line" d="M 389.44 326.83 L 537.89 329.43 L 686.34 332.03" />
+    <path id="el-seg-pq" data-ref="/ p q /" data-type="segment" class="geom-line" d="M 130.44 604.88 L 431.54 688.37 L 732.65 771.87" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <polygon id="hl-tri-OPQ" data-ref="&lt; O P Q &gt;" points="655.7,41.0 389.4,326.8 686.3,332.0" class="geom-polygon geom-overlay" />
+    <path id="hl-ray-OP" data-ref="[ O P ]" class="geom-line geom-overlay" d="M 655.70 41.00 L 346.25 373.20 L 36.80 705.40" />
+    <path id="hl-ray-OQ" data-ref="[ O Q ]" class="geom-line geom-overlay" d="M 655.70 41.00 L 702.65 486.95 L 749.60 932.90" />
+    <path id="hl-ray-OP1" data-ref="[ O P1 ]" class="geom-dotted geom-overlay" d="M 655.70 41.00 L 437.90 396.85 L 220.10 752.70" />
+    <path id="hl-ray-OQ1" data-ref="[ O Q1 ]" class="geom-dotted geom-overlay" d="M 655.70 41.00 L 613.55 440.35 L 571.40 839.70" />
+    <path id="hl-line-PQ" data-ref="[ P Q ]" class="geom-line geom-overlay" d="M 136.00 322.40 L 510.50 328.95 L 885.00 335.50" />
+    <path id="hl-line-pq" data-ref="[ p q ]" class="geom-line geom-overlay" d="M 21.60 574.70 L 472.75 699.80 L 923.90 824.90" />
+    <path id="hl-seg-PQ" data-ref="/ P Q /" class="geom-line geom-overlay" d="M 389.44 326.83 L 537.89 329.43 L 686.34 332.03" />
+    <path id="hl-seg-pq" data-ref="/ p q /" class="geom-line geom-overlay" d="M 130.44 604.88 L 431.54 688.37 L 732.65 771.87" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <path id="el-ray-OP" data-ref="[ O P ]" data-type="segment" class="geom-line" d="M 655.70 41.00 L 346.25 373.20 L 36.80 705.40" />
+    <path id="el-ray-OQ" data-ref="[ O Q ]" data-type="segment" class="geom-line" d="M 655.70 41.00 L 702.65 486.95 L 749.60 932.90" />
+    <path id="el-ray-OP1" data-ref="[ O P1 ]" data-type="segment" class="geom-dotted" d="M 655.70 41.00 L 437.90 396.85 L 220.10 752.70" />
+    <path id="el-ray-OQ1" data-ref="[ O Q1 ]" data-type="segment" class="geom-dotted" d="M 655.70 41.00 L 613.55 440.35 L 571.40 839.70" />
+    <path id="el-line-PQ" data-ref="[ P Q ]" data-type="segment" class="geom-line" d="M 136.00 322.40 L 510.50 328.95 L 885.00 335.50" />
+    <path id="el-line-pq" data-ref="[ p q ]" data-type="segment" class="geom-line" d="M 21.60 574.70 L 472.75 699.80 L 923.90 824.90" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle id="el-pt-O" data-ref="O" data-type="point" cx="655.70" cy="41.00" r="5.20" class="geom-point" />
+    <circle id="el-pt-P" data-ref="P" data-type="point" cx="389.44" cy="326.83" r="5.20" class="geom-point" />
+    <circle id="el-pt-P1" data-ref="P1" data-type="point" cx="479.79" cy="328.41" r="5.20" class="geom-point" />
+    <circle id="el-pt-Q1" data-ref="Q1" data-type="point" cx="625.10" cy="330.95" r="5.20" class="geom-point" />
+    <circle id="el-pt-Q" data-ref="Q" data-type="point" cx="686.34" cy="332.03" r="5.20" class="geom-point" />
+    <circle id="el-pt-p" data-ref="p" data-type="point" cx="130.44" cy="604.88" r="5.20" class="geom-point" />
+    <circle id="el-pt-p1" data-ref="p1" data-type="point" cx="284.44" cy="647.58" r="5.20" class="geom-point" />
+    <circle id="el-pt-q1" data-ref="q1" data-type="point" cx="582.94" cy="730.36" r="5.20" class="geom-point" />
+    <circle id="el-pt-q" data-ref="q" data-type="point" cx="732.65" cy="771.87" r="5.20" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text id="lbl-O" data-ref="O" x="661.7" y="29.0" text-anchor="middle" class="geom-label-roman">O</text>
+    <text id="lbl-P" data-ref="P" x="373.4" y="312.8" text-anchor="middle" class="geom-label-roman">P</text>
+    <text id="lbl-P1" data-ref="P1" x="465.8" y="314.4" text-anchor="middle" class="geom-label-roman">P′</text>
+    <text id="lbl-Q1" data-ref="Q1" x="605.1" y="317.0" text-anchor="middle" class="geom-label-roman">Q′</text>
+    <text id="lbl-Q" data-ref="Q" x="708.3" y="320.0" text-anchor="middle" class="geom-label-roman">Q</text>
+    <text id="lbl-p" data-ref="p" x="140.4" y="636.9" text-anchor="middle" class="geom-label">p</text>
+    <text id="lbl-p1" data-ref="p1" x="300.4" y="679.6" text-anchor="middle" class="geom-label">p′</text>
+    <text id="lbl-q1" data-ref="q1" x="564.9" y="762.4" text-anchor="middle" class="geom-label">q′</text>
+    <text id="lbl-q" data-ref="q" x="754.6" y="803.9" text-anchor="middle" class="geom-label">q</text>
+  </g>
+</svg>

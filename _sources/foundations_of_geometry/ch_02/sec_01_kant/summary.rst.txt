@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0078
+:folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092
 
 .. _efg-ch-02-critique-summary:
 .. _efg-ch-02-summary:

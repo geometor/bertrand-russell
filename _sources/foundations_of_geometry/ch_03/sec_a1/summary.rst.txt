@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0141
+:folios: 0141, 0142, 0143, 0144, 0145, 0146
 
 .. _efg-ch-03a-projective-summary:
 .. _efg-ch-03a-summary:

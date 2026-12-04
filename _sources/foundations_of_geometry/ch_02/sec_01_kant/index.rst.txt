@@ -2,8 +2,8 @@
 :type: section
 :order: 1
 :canonical_id: II.1
-:folio: §51
-:folios: §51, §52, §53, §54, §55, §56, §57, §58, §59, §60, §61, §62, §63, §64
+:folio: 0078
+:folios: 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092
 :page: 54
 :title: Kant's Transcendental Doctrine of Space
 :excerpt: Assesses Kant's Transcendental Aesthetic, preserving the general form of externality as a priori while rejecting Kant's claim that specifically Euclidean space is necessary.
@@ -22,7 +22,9 @@ Kant's Transcendental Doctrine of Space
 .. _efg-51:
 
 § 51. A criticism of representative modern theories need not begin before Kant
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------
+
+.. _efg-p54:
 
 **51.** We have now traced the mathematical development of the theory of geometrical axioms, from the first revolt against Euclid to the present day. We may hope, therefore, to have at our command the technical knowledge required for the philosophy of the subject. The importance of Geometry, in the theories of knowledge which have arisen in the past, can scarcely be exaggerated. In Descartes, we find the whole theory of method dominated by analytical Geometry, of whose fruitfulness he was justly proud. In Spinoza, the paramount influence of Geometry is too obvious to require comment. Among mathematicians, Newton's belief in absolute space was long supreme, and is still responsible for the current formulation of the laws of motion. Against this belief on the one hand, and against Leibnitz's theory of space on the other, and not, as Caird has pointed out [#efg_fn67]_, against Hume's empiricism, was directed that keystone of the Critical Philosophy, the Kantian doctrine of space. Thus Geometry has been, throughout, of supreme importance in the theory of knowledge.
 
@@ -30,13 +32,12 @@ Kant's Transcendental Doctrine of Space
 
 But in a criticism of representative modern theories of Geometry, which is designed to be, not a history of the subject, but an introduction to, and defence of, the views of the author, it will not be necessary to discuss any more ancient theory than that of Kant. Kant's views on this subject, true or false, have so dominated subsequent thought, that whether they were accepted or rejected, they seemed equally potent in forming the opinions, and the manner of exposition, of almost all later writers.
 
-Kant.
------
+.. rubric:: Kant.
 
 .. _efg-52:
 
 § 52. Kant's doctrine must be taken, in an argument about Geometry, on its purely logical side
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------
 
 **52.** It is not my purpose, in this chapter, to add to the voluminous literature of Kantian criticism, but only to discuss the bearing of Metageometry on the argument of the Transcendental Aesthetic, and the aspect under which this argument must be viewed in a discussion of Geometry [#efg_fn68]_. On this point several misunderstandings seem to me to have had wide prevalence, both among friends and foes, and these misunderstandings I shall endeavour, if I can, to remove.
 
@@ -45,7 +46,7 @@ In the first place, what does Kant's doctrine mean for Geometry? Obviously not t
 .. _efg-53:
 
 § 53. Kant contends that since Geometry is apodeictic, space must be à priori and subjective, while since space is à priori and subjective, Geometry must be apodeictic
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p56:
 
@@ -54,7 +55,7 @@ In the first place, what does Kant's doctrine mean for Geometry? Obviously not t
 .. _efg-54:
 
 § 54. Metageometry has upset the first line of argument, not the second
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------
 
 .. _efg-p57:
 
@@ -63,14 +64,14 @@ In the first place, what does Kant's doctrine mean for Geometry? Obviously not t
 .. _efg-55:
 
 § 55. The second may be attacked by criticizing either the distinction of synthetic and analytic judgments, or the first two arguments of the metaphysical deduction of space
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **55.** For such an attack, two roads lie open: either we may disprove the first two arguments of the Aesthetic, or we may criticize, from the standpoint of general logic, the Kantian doctrine of synthetic *à priori* judgments and their connection with subjectivity. Both these attacks, I believe, could be conducted with some success; but if we are to disprove the apodeictic certainty of Geometry, one or other is essential, and both, I believe, will be found only partially successful. It will be my aim to prove, in discussing these two lines of attack, (1) that the distinction of synthetic and analytic judgments is untenable, and further, that the principle of contradiction can only give fruitful results on the assumption that experience in general, or, in a particular science, some special branch of experience, is to be formally possible; (2) that the first two arguments of the Transcendental Aesthetic suffice to prove, not Euclidean space, but *some* form of externality—which may be sensational or intuitional, but not merely conceptual—a necessary prerequisite of experience of an external world. In the third and fourth chapters, I shall contend, as a result of these conclusions, that those axioms, which Euclid and Metageometry have in common, coincide with those properties of any form of externality which are deducible, by the principle of contradiction, from the possibility of experience of an external world. These properties, then, may be said, though not quite in the Kantian sense, to be *à priori* properties of space, and as to these, I think, a modified Kantian position may be maintained. But the question of the subjective or objective nature of space may be left wholly out of account during the course of this discussion, which will gain by dealing exclusively with logical, as opposed to psychological points of view.
 
 .. _efg-56:
 
 § 56. Modern Logic regards every judgment as both synthetic and analytic,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------
 
 .. _efg-p58:
 
@@ -87,18 +88,18 @@ Logic, at the present day, arrogates to itself at once a wider and a narrower sp
 .. _efg-57:
 
 § 57. But leaves the à priori, as that which is presupposed in the possibility of experience
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------
 
 .. _efg-p60:
 
 **57.** We may retain, however, a distinction roughly corresponding to the Kantian *à priori* and *à posteriori*, though less rigid, and more liable to change with the degree of organisation of knowledge. Kant usually endeavoured to prove, as observed above, that his synthetic *à priori* propositions were necessary prerequisites of experience; now although we cannot retain the term synthetic, we can retain the term *à priori*, for those assumptions, or those postulates, from which alone the possibility of experience follows. Whatever can be deduced from these postulates, without the aid of the matter of experience, will also, of course, be *à priori*. From the standpoint of general logic, the laws of thought and the categories, with the indispensable conditions of their applicability, will be alone *à priori*; but from the standpoint of any special science, we may call *à priori* whatever renders possible the experience which forms the subject-matter of our science. In Geometry, to particularize, we may call *à priori* whatever renders possible experience of externality as such.
 
-It is to be observed that this use of the term is at once more rationalistic and less precise than that of Kant. Kant would seem to have supposed himself immediately aware, by inspection, that some knowledge was apodeictic, and its subject-matter, therefore, *à priori*: but he did not always deduce its apriority from any further principle. Here, however, it is to be shown, before admitting apriority, that the falsehood of the judgment in question would not be effected by a mere change in the *matter* of experience, but only by a change which should render some branch of experience formally impossible, *i.e.* inaccessible to our methods of cognition. The above use is also less precise, for it varies according to the specialization of the experience we are assuming possible, and with every progress of knowledge some new connection is perceived, two previously isolated judgments are brought into logical relation, and the *à priori* may thus, at any moment, enlarge its sphere, as more is found deducible from fundamental postulates.
+It is to be observed that this use of the term is at once more rationalistic and less precise than that of Kant. Kant would seem to have supposed himself immediately aware, by inspection, that some knowledge was apodeictic, and its subject-matter, therefore, *à priori*\ : but he did not always deduce its apriority from any further principle. Here, however, it is to be shown, before admitting apriority, that the falsehood of the judgment in question would not be effected by a mere change in the *matter* of experience, but only by a change which should render some branch of experience formally impossible, *i.e.* inaccessible to our methods of cognition. The above use is also less precise, for it varies according to the specialization of the experience we are assuming possible, and with every progress of knowledge some new connection is perceived, two previously isolated judgments are brought into logical relation, and the *à priori* may thus, at any moment, enlarge its sphere, as more is found deducible from fundamental postulates.
 
 .. _efg-58:
 
 § 58. Kant's first two arguments as to space suffice to prove some form of externality, but not necessarily Euclidean space, a necessary condition of experience
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p61:
 
@@ -111,19 +112,18 @@ Moreover externality, to render the scope of the argument wholly logical, must n
 .. _efg-59:
 
 § 59. Among the successors of Kant, Herbart alone advanced the theory of Geometry, by influencing Riemann
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------------------------------------------------
 
 .. _efg-p63:
 
 **59.** In the philosophers who followed Kant, Metaphysics, for the most part, so predominated over Epistemology, that little was added to the theory of Geometry. What was added, came indirectly from the one philosopher who stood out against the purely ontological speculations of his time, namely *Herbart*. Herbart's actual views on Geometry, which are to be found chiefly in the first section of his *Synechologie*, are not of any great value, and have borne no great fruit in the development of the subject. But his psychological theory of space, his construction of extension out of series of points, his comparison of space with the tone and colour-series, his general preference for the discrete above the continuous, and finally his belief in the great importance of classifying space with other forms of series (*Reihenformen* [#efg_fn79]_), gave rise to many of Riemann's epoch-making speculations, and encouraged the attempt to explain the nature of space by its analytical and quantitative aspect alone [#efg_fn80]_. Through his influence on Riemann, he acquired, indirectly, a great importance in geometrical philosophy. To Riemann's dissertation, which we have already discussed in its mathematical aspect, we must now return, considering, this time, only its philosophical views.
 
-Riemann.
---------
+.. rubric:: Riemann.
 
 .. _efg-60:
 
 § 60. Riemann regarded space as a particular kind of manifold, i.e. wholly quantitatively
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------
 
 .. _efg-p64:
 
@@ -132,7 +132,7 @@ Riemann.
 .. _efg-61:
 
 § 61. He therefore unduly neglected the qualitative adjectives of space
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------
 
 .. _efg-p65:
 
@@ -141,7 +141,7 @@ Riemann.
 .. _efg-62:
 
 § 62. His philosophy rests on a vicious disjunction
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------
 
 **62.** We must entirely dissent, therefore, from the disjunction which underlies Riemann's philosophy of space. Either the axioms must be consequences of general conceptions of magnitude, he thinks, or else they can only be proved by experience (p. 255). Whatever *can* be derived from general conceptions of magnitude, we may retort, cannot be an *à priori* adjective of space: for all the necessary adjectives of space are presupposed in any judgment of spatial quantity, and cannot, therefore, be consequences of such a judgment. Riemann's disjunction, accordingly, since one of its alternatives is obviously impossible, really begs the question. In formulating the axioms of metrical Geometry, our question should be: What axioms, *i.e.* what adjectives of space, must be presupposed, in order that quantitative comparison of the parts of space may be possible at all? And only when we have determined these conditions, which are *à priori* necessary to any quantitative science of space, does the second question arise: what inferences can we draw, as to space, from the observed results of this quantitative science, *i.e.* of this measurement of spatial figures? The conditions of measurement themselves, though not results of any conception of magnitude, will be *à priori*, if it can be shown that, without them, experience of externality would be impossible.
 
@@ -150,7 +150,7 @@ After this initial protest against Riemann's general philosophical position, let
 .. _efg-63:
 
 § 63. His definition of a manifold is obscure,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------
 
 .. _efg-p66:
 
@@ -161,7 +161,7 @@ After this initial protest against Riemann's general philosophical position, let
 .. _efg-64:
 
 § 64. And his definition of measurement applies only to space
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------
 
 .. _efg-p68:
 

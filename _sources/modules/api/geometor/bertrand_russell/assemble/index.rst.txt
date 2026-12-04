@@ -1,0 +1,90 @@
+geometor.bertrand_russell.assemble
+==================================
+
+.. py:module:: geometor.bertrand_russell.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Russell's *Foundations of Geometry* (1897).
+
+   Assembles 100% of ``docsrc/foundations_of_geometry/`` directly from
+   ``resources/foundations_of_geometry/`` on every ``publish assemble`` invocation:
+
+   - Book Root and 6 Chapter ``.. collection::`` container pages compiled declaratively from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Book Root and 6 Chapter analytical summaries compiled from ``summaries/``
+   - All 26 treatise leaf units across 3 synchronized tracks:
+
+     - ``index.rst`` (de-paginated verbatim 1897 Cambridge first-edition prose compiled directly
+       from ``folios/<NNNN>.rst`` across 203 printed pages [pp. v–vi, 1–201], with mid-page section
+       slicing, seamless cross-folio paragraph & Footnote 144 merging, balanced unit footnotes,
+       co-located calibrated ``.euclid-graphic`` SVGs, and interactive ``:g:`` wiring)
+     - ``summary.rst`` (analytical summary compiled from ``summaries/<ch>/<sec>.rst``)
+     - ``notes.rst`` (editorial commentary from ``notes/<ch>/<sec>.rst`` plus deterministic
+       **Archival Folio Provenance** table linking every folio to Internet Archive
+       ``anessayonfounda01russgoog`` and GitHub witness files)
+
+   Usage::
+
+       python -m geometor.bertrand_russell.assemble --check
+       python -m geometor.bertrand_russell.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.bertrand_russell.assemble.EDITION_SLUG
+   geometor.bertrand_russell.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.bertrand_russell.assemble.default_repo_root
+   geometor.bertrand_russell.assemble.compile_unit_en_body
+   geometor.bertrand_russell.assemble.assemble_edition
+   geometor.bertrand_russell.assemble.assemble_all
+   geometor.bertrand_russell.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'foundations_of_geometry'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'foundations_of_geometry'
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/bertrand-russell`` repository.
+
+
+.. py:function:: compile_unit_en_body(unit: dict[str, Any], folios_dir: pathlib.Path, toc_titles: dict[str, str], emitted_pages: set[str]) -> str
+
+   Compile de-paginated verbatim 1897 English RST body for one unit from ``folios/<NNNN>.rst``.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble ``docsrc/foundations_of_geometry/`` deterministically from archival folios.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/bertrand-russell``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.bertrand_russell.assemble``.
+
+

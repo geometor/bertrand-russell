@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 247" width="264" height="247" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0065.g1" data-folio="0065" data-graphic="g1" role="img" aria-label="Small oriented circle before and after moving once round the elliptic plane (p. 41, § 40)">
+  <title>Small oriented circle before and after moving once round the elliptic plane (p. 41, § 40)</title>
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: transparent;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-coincide: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: transparent;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+        --geom-coincide: #60a5fa;
+      }
+    }
+    .euclid-graphic {
+      font-family: "Libertinus Serif", "STIX Two Text", "Fira Sans Condensed", Georgia, serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line, .geom-circle, .geom-ellipse, .geom-curve, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-width: 4.80;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed, .geom-aux {
+      stroke: var(--geom-fg);
+      stroke-width: 4.22;
+      stroke-dasharray: 8, 6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dotted, .geom-arc-dotted {
+      stroke: var(--geom-fg);
+      stroke-width: 4.22;
+      stroke-dasharray: 4, 6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-tick {
+      stroke: var(--geom-fg);
+      stroke-width: 4.22;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 3.84;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.5;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif;
+      font-size: 22.0px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif;
+      font-size: 22.0px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 15.8px;
+      font-style: italic;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-secondary, text.geom-highlight-active *, text.geom-highlight-secondary * {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    text.geom-assert-active, text.geom-assert-secondary {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    circle.geom-point.geom-assert-active {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-16 -16 32 32" refX="0" refY="0" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-11.5" x2="0" y2="11.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-16 -16 32 32" refX="0" refY="0" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-5.3" y1="-11.5" x2="-5.3" y2="11.5" class="geom-tick-mark" />
+      <line x1="5.3" y1="-11.5" x2="5.3" y2="11.5" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-16 -16 32 32" refX="0" refY="0" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-9.5" y1="-11.5" x2="-9.5" y2="11.5" class="geom-tick-mark" />
+      <line x1="0" y1="-11.5" x2="0" y2="11.5" class="geom-tick-mark" />
+      <line x1="9.5" y1="-11.5" x2="9.5" y2="11.5" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <ellipse id="hl-oval-1" data-ref="( C1 )" cx="109.5" cy="65.5" rx="88.5" ry="45.5" class="geom-ellipse geom-overlay" />
+    <path id="hl-arr-1" data-ref="( C1 )" class="geom-line geom-overlay" d="M 44.89 23.73 L 62.60 26.91 L 50.06 39.82" />
+    <ellipse id="hl-oval-2" data-ref="( C2 )" cx="106.5" cy="173.5" rx="88.0" ry="45.5" class="geom-ellipse geom-overlay" />
+    <path id="hl-arr-2" data-ref="( C2 )" class="geom-line geom-overlay" d="M 63.36 141.23 L 45.37 140.77 L 55.81 126.11" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <ellipse id="el-oval-1" data-ref="( C1 )" data-type="circle" cx="109.5" cy="65.5" rx="88.5" ry="45.5" class="geom-ellipse" />
+    <path id="el-arr-1" data-ref="( C1 )" class="geom-line" d="M 44.89 23.73 L 62.60 26.91 L 50.06 39.82" />
+    <ellipse id="el-oval-2" data-ref="( C2 )" data-type="circle" cx="106.5" cy="173.5" rx="88.0" ry="45.5" class="geom-ellipse" />
+    <path id="el-arr-2" data-ref="( C2 )" class="geom-line" d="M 63.36 141.23 L 45.37 140.77 L 55.81 126.11" />
+  </g>
+  <g data-layer="points" id="points">
+  </g>
+  <g data-layer="labels" id="labels">
+  </g>
+</svg>

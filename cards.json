@@ -686,8 +686,9 @@
       "description": "Surveys nineteenth-century metageometry following Felix Klein across three historical periods—synthetic, metrical, and projective—isolating the axioms shared by all spaces of constant curvature.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_02/0045.g1.svg",
       "image_alt": "Chapter I: A Short History of Metageometry",
+      "media_style": "vector",
       "labels": [
         "efg-ch-01-chapter"
       ]
@@ -715,6 +716,7 @@
         "efg-13",
         "efg-14",
         "efg-15",
+        "efg-p7",
         "efg-p8",
         "efg-p9",
         "efg-p10",
@@ -767,8 +769,8 @@
       "description": "Examines the metrical second period of Riemann, Helmholtz, Beltrami, and Lie, analyzing manifolds of constant curvature, free mobility, and pseudospherical models.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
-      "image_alt": "efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_02/0045.g1.svg",
+      "image_alt": "Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics forming a two-dimensional manifold",
       "labels": [
         "efg-ch_01-sec_02-en",
         "efg-16",
@@ -811,8 +813,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Summary: Executive Summary Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
-      "image_alt": "efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_02/0045.g1.svg",
+      "image_alt": "Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics forming a two-dimensional manifold",
       "labels": [
         "efg-ch_01-sec_02-notes"
       ]
@@ -827,8 +829,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Critical Notes: Notes Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
-      "image_alt": "efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_02/0045.g1.svg",
+      "image_alt": "Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics forming a two-dimensional manifold",
       "labels": [
         "efg-ch_01-sec_02-summary"
       ]
@@ -843,8 +845,8 @@
       "description": "Expounds the projective third period of Cayley and Klein, deriving Euclidean, hyperbolic, and elliptic metrics from cross-ratio invariance relative to the Absolute conic.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-02-p041.svg",
-      "image_alt": "efg-fig-02-p041.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_03/0065.g1.svg",
+      "image_alt": "Fig. 2 (p. 41, § 40) — Small oriented circle reversed after circuit of the elliptic plane",
       "labels": [
         "efg-ch_01-sec_03-en",
         "efg-30",
@@ -898,8 +900,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Summary: Executive Summary Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-02-p041.svg",
-      "image_alt": "efg-fig-02-p041.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_03/0065.g1.svg",
+      "image_alt": "Fig. 2 (p. 41, § 40) — Small oriented circle reversed after circuit of the elliptic plane",
       "labels": [
         "efg-ch_01-sec_03-notes"
       ]
@@ -914,8 +916,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Critical Notes: Notes Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-02-p041.svg",
-      "image_alt": "efg-fig-02-p041.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_01/sec_03/0065.g1.svg",
+      "image_alt": "Fig. 2 (p. 41, § 40) — Small oriented circle reversed after circuit of the elliptic plane",
       "labels": [
         "efg-ch_01-sec_03-summary"
       ]
@@ -998,8 +1000,9 @@
       "description": "Critically evaluates six major philosophical theories of geometry—Kant, Riemann, Helmholtz, Erdmann, Lotze, and Delboeuf—testing each against non-Euclidean mathematics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-03-p099.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_02/sec_05_lotze/0123.g1.svg",
       "image_alt": "Chapter II: Critical Account of Previous Philosophical Theories",
+      "media_style": "vector",
       "labels": [
         "efg-ch-02-chapter"
       ]
@@ -1035,6 +1038,7 @@
         "efg-62",
         "efg-63",
         "efg-64",
+        "efg-p54",
         "efg-p55",
         "efg-p56",
         "efg-p57",
@@ -1226,6 +1230,7 @@
         "efg-82",
         "efg-83",
         "efg-84",
+        "efg-p93",
         "efg-85",
         "efg-86",
         "efg-87",
@@ -1237,7 +1242,6 @@
         "efg-p90",
         "efg-p91",
         "efg-p92",
-        "efg-p93",
         "efg-p94",
         "efg-p95",
         "efg-p96",
@@ -1285,8 +1289,8 @@
       "description": "Dismantles Hermann Lotze’s philosophical objections to non-Euclidean geometry and curved spaces, clarifying geodesic diagrams and intrinsic curvature.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-03-p099.svg",
-      "image_alt": "efg-fig-03-p099.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_02/sec_05_lotze/0123.g1.svg",
+      "image_alt": "Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines aα and bβ",
       "labels": [
         "efg-ch_02-sec_05_lotze-en",
         "efg-90",
@@ -1320,8 +1324,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Summary: Executive Summary Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-03-p099.svg",
-      "image_alt": "efg-fig-03-p099.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_02/sec_05_lotze/0123.g1.svg",
+      "image_alt": "Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines aα and bβ",
       "labels": [
         "efg-ch_02-sec_05_lotze-notes"
       ]
@@ -1336,8 +1340,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Critical Notes: Notes Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-03-p099.svg",
-      "image_alt": "efg-fig-03-p099.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_02/sec_05_lotze/0123.g1.svg",
+      "image_alt": "Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines aα and bβ",
       "labels": [
         "efg-ch_02-sec_05_lotze-summary"
       ]
@@ -1355,11 +1359,11 @@
       "image_alt": "Delbœuf and Recent French Geometrical Speculation",
       "labels": [
         "efg-ch_02-sec_06_delboeuf-en",
+        "efg-p110",
         "efg-98",
         "efg-99",
         "efg-100",
         "efg-101",
-        "efg-p110",
         "efg-p111",
         "efg-p112",
         "efg-p113",
@@ -1423,8 +1427,9 @@
       "description": "Executes the constructive transcendental deduction of the 1897 Essay, deriving both the qualitative axioms of projective geometry and the metrical axioms of constant curvature.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-06-p123.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0149.g1.svg",
       "image_alt": "Chapter III: The Axioms of Geometry",
+      "media_style": "vector",
       "labels": [
         "efg-ch-03",
         "efg-ch-03-en",
@@ -1456,6 +1461,7 @@
         "efg-108",
         "efg-109",
         "efg-110",
+        "efg-p117",
         "efg-p118",
         "efg-p119",
         "efg-p120",
@@ -1507,8 +1513,8 @@
       "description": "Constructs pure projective coordinates via von Staudt’s complete quadrilateral and harmonic conjugates without invoking any prior concept of length or congruence.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-06-p123.svg",
-      "image_alt": "efg-fig-06-p123.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0147.g1.svg",
+      "image_alt": "Fig. 6 (p. 123, § 111) — Central projection of collinear ranges abcd, a'b'c'd', a''b''c''d'' from O",
       "labels": [
         "efg-ch_03-sec_a2-en",
         "efg-111",
@@ -1532,8 +1538,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Summary: Executive Summary Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-06-p123.svg",
-      "image_alt": "efg-fig-06-p123.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0147.g1.svg",
+      "image_alt": "Fig. 6 (p. 123, § 111) — Central projection of collinear ranges abcd, a'b'c'd', a''b''c''d'' from O",
       "labels": [
         "efg-ch_03-sec_a2-notes"
       ]
@@ -1548,8 +1554,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Critical Notes: Notes Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-06-p123.svg",
-      "image_alt": "efg-fig-06-p123.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0147.g1.svg",
+      "image_alt": "Fig. 6 (p. 123, § 111) — Central projection of collinear ranges abcd, a'b'c'd', a''b''c''d'' from O",
       "labels": [
         "efg-ch_03-sec_a2-summary"
       ]
@@ -1622,8 +1628,8 @@
       "description": "Deduces the projective axioms transcendentally from the general form of externality required for any experience of mutually external differentiated positions.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-09-p145.svg",
-      "image_alt": "efg-fig-09-p145.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a4/0169.g1.svg",
+      "image_alt": "Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad O, P, Q",
       "labels": [
         "efg-ch_03-sec_a4-en",
         "efg-123",
@@ -1671,8 +1677,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Summary: Executive Summary Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-09-p145.svg",
-      "image_alt": "efg-fig-09-p145.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a4/0169.g1.svg",
+      "image_alt": "Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad O, P, Q",
       "labels": [
         "efg-ch_03-sec_a4-notes"
       ]
@@ -1687,8 +1693,8 @@
       "description": "Primary Text: Read Verbatim Section Track · Critical Notes: Notes Track",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-09-p145.svg",
-      "image_alt": "efg-fig-09-p145.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a4/0169.g1.svg",
+      "image_alt": "Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad O, P, Q",
       "labels": [
         "efg-ch_03-sec_a4-summary"
       ]
@@ -1974,8 +1980,9 @@
       "description": "Draws the overarching philosophical consequences of the 1897 Essay: the relativity of spatial position, the antinomy of the point, and the dialectical limits of empty space.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-09-p145.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a4/0169.g1.svg",
       "image_alt": "Chapter IV: Philosophical Consequences",
+      "media_style": "vector",
       "labels": [
         "efg-ch-04-chapter"
       ]
@@ -2011,6 +2018,7 @@
         "efg-191",
         "efg-192",
         "efg-193",
+        "efg-p178",
         "efg-p179",
         "efg-p180",
         "efg-p181",
@@ -2244,12 +2252,13 @@
       "url": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/",
       "subtitle": "Complete First Edition (§§ 1–209, 1897)",
       "kicker": "GEOMETOR • bertrand-russell",
-      "hero_kicker": "First Edition · 1897 (Cambridge) · §§ 1–209 · 9 Diagrams · 3 Tracks",
+      "hero_kicker": "First Edition · 1897 (Cambridge) · §§ 1–209 · 229 Folios · 9 Diagrams · 3 Tracks",
       "description": "Russell’s expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0149.g1.svg",
       "image_alt": "An Essay on the Foundations of Geometry",
+      "media_style": "vector",
       "facets": {
         "author": "Bertrand Russell",
         "year": "1897",
@@ -2302,6 +2311,7 @@
         "efg-2",
         "efg-3",
         "efg-4",
+        "efg-p1",
         "efg-p2",
         "efg-p3"
       ]
@@ -2669,6 +2679,18 @@
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
       "image_alt": "Log"
     },
+    "modules/api/geometor/bertrand_russell/assemble/index": {
+      "id": "modules/api/geometor/bertrand_russell/assemble/index",
+      "docname": "modules/api/geometor/bertrand_russell/assemble/index",
+      "type": "article",
+      "title": "geometor.bertrand_russell.assemble",
+      "url": "https://geometor.github.io/bertrand-russell/modules/api/geometor/bertrand_russell/assemble/",
+      "kicker": "GEOMETOR • bertrand-russell",
+      "description": "Deterministic source-first Book Codex assembler for Russell’s Foundations of Geometry (1897).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
+      "image_alt": "geometor.bertrand_russell.assemble"
+    },
     "modules/api/geometor/bertrand_russell/commentary/index": {
       "id": "modules/api/geometor/bertrand_russell/commentary/index",
       "docname": "modules/api/geometor/bertrand_russell/commentary/index",
@@ -2712,7 +2734,7 @@
       "title": "geometor.bertrand_russell.diagrams",
       "url": "https://geometor.github.io/bertrand-russell/modules/api/geometor/bertrand_russell/diagrams/",
       "kicker": "GEOMETOR • bertrand-russell",
-      "description": "Exact vector SVG reconstructions of the 9 geometric figures in Russell’s 1897 treatise.",
+      "description": "Calibrated Ink-to-Vector .euclid-graphic SVG reconstructions of all 9 figures in Russell (1897).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
       "image_alt": "geometor.bertrand_russell.diagrams"
@@ -5109,11 +5131,12 @@
       "title": "An Essay on the Foundations of Geometry — Sources & Build",
       "url": "https://geometor.github.io/bertrand-russell/sources/foundations_of_geometry/",
       "kicker": "GEOMETOR • bertrand-russell",
-      "description": "Russell’s expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley).",
+      "description": "Russell’s expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley) and deducing the a priori axioms of projective and metrical space.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image": "https://geometor.github.io/bertrand-russell/_static/diagrams/efg-fig-01-p021.svg",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0149.g1.svg",
       "image_alt": "An Essay on the Foundations of Geometry — Sources & Build",
+      "media_style": "vector",
       "facets": {
         "author": "Bertrand Russell",
         "year": "1897",
@@ -5122,6 +5145,35 @@
       },
       "labels": [
         "sources-foundations-of-geometry"
+      ]
+    },
+    "sources/foundations_of_geometry/russell-1897-harvard-ia": {
+      "id": "sources/foundations_of_geometry/russell-1897-harvard-ia",
+      "docname": "sources/foundations_of_geometry/russell-1897-harvard-ia",
+      "type": "source_record",
+      "title": "An Essay on the Foundations of Geometry — 1897 Harvard College Library Witness",
+      "url": "https://geometor.github.io/bertrand-russell/sources/foundations_of_geometry/russell-1897-harvard-ia.html",
+      "kicker": "GEOMETOR • bertrand-russell",
+      "description": "Archival first-edition scan witness of Bertrand Russell’s An Essay on the Foundations of Geometry (Cambridge: At the University Press, 1897) from the Harvard College Library Farrar Fund copy (Math 5038.97 A).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
+      "image_alt": "An Essay on the Foundations of Geometry — 1897 Harvard College Library Witness",
+      "facets": {
+        "author": "Bertrand Russell",
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897",
+        "era": "Archival Facsimile (Harvard College Library)",
+        "site_url": "https://archive.org/details/anessayonfounda01russgoog",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "citation_key": "russell:1897"
+      },
+      "labels": [
+        "source-russell-1897-harvard-ia"
       ]
     },
     "sources/index": {
@@ -5259,6 +5311,7 @@
     "efg-13": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-14": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-15": "foundations_of_geometry/ch_01/sec_01/index",
+    "efg-p7": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-p8": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-p9": "foundations_of_geometry/ch_01/sec_01/index",
     "efg-p10": "foundations_of_geometry/ch_01/sec_01/index",
@@ -5376,6 +5429,7 @@
     "efg-62": "foundations_of_geometry/ch_02/sec_01_kant/index",
     "efg-63": "foundations_of_geometry/ch_02/sec_01_kant/index",
     "efg-64": "foundations_of_geometry/ch_02/sec_01_kant/index",
+    "efg-p54": "foundations_of_geometry/ch_02/sec_01_kant/index",
     "efg-p55": "foundations_of_geometry/ch_02/sec_01_kant/index",
     "efg-p56": "foundations_of_geometry/ch_02/sec_01_kant/index",
     "efg-p57": "foundations_of_geometry/ch_02/sec_01_kant/index",
@@ -5441,6 +5495,7 @@
     "efg-82": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-83": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-84": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
+    "efg-p93": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-85": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-86": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-87": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
@@ -5452,7 +5507,6 @@
     "efg-p90": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-p91": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-p92": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
-    "efg-p93": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-p94": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-p95": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
     "efg-p96": "foundations_of_geometry/ch_02/sec_04_erdmann/index",
@@ -5483,11 +5537,11 @@
     "efg-ch_02-sec_05_lotze-notes": "foundations_of_geometry/ch_02/sec_05_lotze/notes",
     "efg-ch_02-sec_05_lotze-summary": "foundations_of_geometry/ch_02/sec_05_lotze/summary",
     "efg-ch_02-sec_06_delboeuf-en": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
+    "efg-p110": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-98": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-99": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-100": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-101": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
-    "efg-p110": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-p111": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-p112": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
     "efg-p113": "foundations_of_geometry/ch_02/sec_06_delboeuf/index",
@@ -5513,6 +5567,7 @@
     "efg-108": "foundations_of_geometry/ch_03/sec_a1/index",
     "efg-109": "foundations_of_geometry/ch_03/sec_a1/index",
     "efg-110": "foundations_of_geometry/ch_03/sec_a1/index",
+    "efg-p117": "foundations_of_geometry/ch_03/sec_a1/index",
     "efg-p118": "foundations_of_geometry/ch_03/sec_a1/index",
     "efg-p119": "foundations_of_geometry/ch_03/sec_a1/index",
     "efg-p120": "foundations_of_geometry/ch_03/sec_a1/index",
@@ -5697,6 +5752,7 @@
     "efg-191": "foundations_of_geometry/ch_04/sec_01/index",
     "efg-192": "foundations_of_geometry/ch_04/sec_01/index",
     "efg-193": "foundations_of_geometry/ch_04/sec_01/index",
+    "efg-p178": "foundations_of_geometry/ch_04/sec_01/index",
     "efg-p179": "foundations_of_geometry/ch_04/sec_01/index",
     "efg-p180": "foundations_of_geometry/ch_04/sec_01/index",
     "efg-p181": "foundations_of_geometry/ch_04/sec_01/index",
@@ -5764,6 +5820,7 @@
     "efg-2": "foundations_of_geometry/introduction/sec_01/index",
     "efg-3": "foundations_of_geometry/introduction/sec_01/index",
     "efg-4": "foundations_of_geometry/introduction/sec_01/index",
+    "efg-p1": "foundations_of_geometry/introduction/sec_01/index",
     "efg-p2": "foundations_of_geometry/introduction/sec_01/index",
     "efg-p3": "foundations_of_geometry/introduction/sec_01/index",
     "efg-intro-notes": "foundations_of_geometry/introduction/sec_01/notes",
@@ -6229,6 +6286,7 @@
     "pom-preface-chapter-summary": "principles_of_mathematics/preface/summary",
     "pom-book-summary": "principles_of_mathematics/summary",
     "sources-foundations-of-geometry": "sources/foundations_of_geometry/index",
+    "source-russell-1897-harvard-ia": "sources/foundations_of_geometry/russell-1897-harvard-ia",
     "sources": "sources/index",
     "sources-principles-of-mathematics": "sources/principles_of_mathematics/index",
     "source-russell-1897-pg52091": "sources/russell-1897-pg52091",

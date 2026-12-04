@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -100,7 +100,7 @@
           <div class="book-nav-center">
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="api/geometor/bertrand_russell/commentary/index.html" title="geometor.bertrand_russell.commentary"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="api/geometor/bertrand_russell/assemble/index.html" title="geometor.bertrand_russell.assemble"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
@@ -115,6 +115,7 @@
         <h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
         <div class="toctree-wrapper compound">
         <ul>
+        <li class="toctree-l1"><a class="reference internal" href="api/geometor/bertrand_russell/assemble/index.html">geometor.bertrand_russell.assemble</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/bertrand_russell/commentary/index.html">geometor.bertrand_russell.commentary</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/bertrand_russell/compile_codex/index.html">geometor.bertrand_russell.compile_codex</a></li>
         <li class="toctree-l1"><a class="reference internal" href="api/geometor/bertrand_russell/concordance/index.html">geometor.bertrand_russell.concordance</a></li>
@@ -152,6 +153,12 @@
         <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
         <table class="autosummary longtable docutils align-default">
         <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.bertrand_russell.assemble_all" title="geometor.bertrand_russell.assemble_all"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_all</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Assemble all source-backed editions in <code class="docutils literal notranslate"><span class="pre">geometor/bertrand-russell</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.bertrand_russell.assemble_edition" title="geometor.bertrand_russell.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/foundations_of_geometry/</span></code> deterministically from archival folios.</p></td>
+        </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.bertrand_russell.compile_all" title="geometor.bertrand_russell.compile_all"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_all</span></code></a>([repo_root]) → dict[str, int]</p></td>
         <td><p>Compile all SVG figures, Codex I (1903), Codex II (1897), and scholarly apparatus into <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code>.</p></td>
         </tr>
@@ -180,13 +187,28 @@
         <td><p>Verify SHA-256 digests and byte lengths of all archived primary source files.</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#geometor.bertrand_russell.generate_all_diagrams" title="geometor.bertrand_russell.generate_all_diagrams"><code class="xref py py-obj docutils literal notranslate"><span class="pre">generate_all_diagrams</span></code></a>([output_dir]) → list[pathlib.Path]</p></td>
-        <td><p>Generate all 9 vector SVG diagrams into <code class="docutils literal notranslate"><span class="pre">docsrc/_static/diagrams/</span></code>.</p></td>
+        <td><p>Generate all 9 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVG diagrams into <code class="docutils literal notranslate"><span class="pre">docsrc/_static/diagrams/</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.bertrand_russell.write_folio_svgs" title="geometor.bertrand_russell.write_folio_svgs"><code class="xref py py-obj docutils literal notranslate"><span class="pre">write_folio_svgs</span></code></a>([folios_dir]) → list[pathlib.Path]</p></td>
+        <td><p>Write all 9 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs as <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.g1.svg</span></code> under <code class="docutils literal notranslate"><span class="pre">folios/</span></code>.</p></td>
         </tr>
         </tbody>
         </table>
         </section>
         <section class="level-2" id="package-contents">
         <h2>Package Contents<a class="headerlink" href="#package-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.bertrand_russell.assemble_all">
+        <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">assemble_all</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.bertrand_russell.assemble_all" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble all source-backed editions in <code class="docutils literal notranslate"><span class="pre">geometor/bertrand-russell</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.bertrand_russell.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.bertrand_russell.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble <code class="docutils literal notranslate"><span class="pre">docsrc/foundations_of_geometry/</span></code> deterministically from archival folios.</p>
+        </dd></dl>
+
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.bertrand_russell.compile_all">
         <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">compile_all</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.bertrand_russell.compile_all" title="Link to this definition">¶</a></dt>
@@ -332,12 +354,18 @@
         <dl class="py function">
         <dt class="sig sig-object py" id="geometor.bertrand_russell.generate_all_diagrams">
         <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">generate_all_diagrams</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">output_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.bertrand_russell.generate_all_diagrams" title="Link to this definition">¶</a></dt>
-        <dd><p>Generate all 9 vector SVG diagrams into <code class="docutils literal notranslate"><span class="pre">docsrc/_static/diagrams/</span></code>.</p>
+        <dd><p>Generate all 9 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVG diagrams into <code class="docutils literal notranslate"><span class="pre">docsrc/_static/diagrams/</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.bertrand_russell.write_folio_svgs">
+        <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">write_folio_svgs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">folios_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.bertrand_russell.write_folio_svgs" title="Link to this definition">¶</a></dt>
+        <dd><p>Write all 9 calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVGs as <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.g1.svg</span></code> under <code class="docutils literal notranslate"><span class="pre">folios/</span></code>.</p>
         </dd></dl>
 
         <dl class="py data">
         <dt class="sig sig-object py" id="geometor.bertrand_russell.__version__">
-        <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.5'</span></span><a class="headerlink" href="#geometor.bertrand_russell.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">geometor.bertrand_russell.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#geometor.bertrand_russell.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </section>
@@ -354,7 +382,7 @@
             <a class="book-toc-link" href="../index.html">Bertrand Russell</a>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="api/geometor/bertrand_russell/commentary/index.html" title="geometor.bertrand_russell.commentary"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="api/geometor/bertrand_russell/assemble/index.html" title="geometor.bertrand_russell.assemble"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -442,13 +470,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 

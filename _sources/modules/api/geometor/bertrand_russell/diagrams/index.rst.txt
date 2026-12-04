@@ -5,7 +5,14 @@ geometor.bertrand_russell.diagrams
 
 .. autoapi-nested-parse::
 
-   Exact vector SVG reconstructions of the 9 geometric figures in Russell's 1897 treatise.
+   Calibrated Ink-to-Vector ``.euclid-graphic`` SVG reconstructions of all 9 figures in Russell (1897).
+
+   Each diagram is calibrated directly in pixel coordinates against the corresponding 300-DPI archival
+   crop ``resources/foundations_of_geometry/folios/<NNNN>.g1.png`` from the Cambridge University Press
+   1897 first edition (Harvard College Library witness, Internet Archive ``anessayonfounda01russgoog``),
+   following the canonical GEOMETOR 5-layer Explorer paint order (``graphics`` → ``highlights`` →
+   ``elements`` → ``points`` → ``labels``), ``--geom-*`` theme tokens, 3-vertex midpoint ``<path>``
+   segments, and ``#geom-tick-1..3`` equality markers with zero inline ``<script>``.
 
 
 
@@ -16,6 +23,7 @@ Attributes
 
    geometor.bertrand_russell.diagrams.Point
    geometor.bertrand_russell.diagrams.DIAGRAM_SPECS
+   geometor.bertrand_russell.diagrams.FOLIO_DIAGRAM_SPECS
 
 
 Functions
@@ -23,6 +31,7 @@ Functions
 
 .. autoapisummary::
 
+   geometor.bertrand_russell.diagrams.write_folio_svgs
    geometor.bertrand_russell.diagrams.generate_all_diagrams
 
 
@@ -32,10 +41,18 @@ Module Contents
 .. py:data:: Point
 
 .. py:data:: DIAGRAM_SPECS
-   :type:  dict[str, tuple[str, object]]
+   :type:  dict[str, tuple[str, collections.abc.Callable[[], str]]]
+
+.. py:data:: FOLIO_DIAGRAM_SPECS
+   :type:  dict[str, tuple[str, str, collections.abc.Callable[[], str]]]
+
+.. py:function:: write_folio_svgs(folios_dir: pathlib.Path | None = None) -> list[pathlib.Path]
+
+   Write all 9 calibrated ``.euclid-graphic`` SVGs as ``<NNNN>.g1.svg`` under ``folios/``.
+
 
 .. py:function:: generate_all_diagrams(output_dir: pathlib.Path | None = None) -> list[pathlib.Path]
 
-   Generate all 9 vector SVG diagrams into ``docsrc/_static/diagrams/``.
+   Generate all 9 calibrated ``.euclid-graphic`` SVG diagrams into ``docsrc/_static/diagrams/``.
 
 

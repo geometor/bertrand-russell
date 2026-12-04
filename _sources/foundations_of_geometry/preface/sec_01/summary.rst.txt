@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0013
+:folios: 0013, 0014
 
 .. _efg-preface-summary:
 .. _efg-preface-sec_01-summary:

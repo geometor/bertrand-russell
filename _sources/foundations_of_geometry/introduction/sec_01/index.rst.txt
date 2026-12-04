@@ -2,8 +2,8 @@
 :type: section
 :order: 1
 :canonical_id: Intro.1
-:folio: §1
-:folios: §1, §2, §3, §4
+:folio: 0025
+:folios: 0025, 0026, 0027
 :page: 1
 :title: Psychology and Epistemology: The Problem of the A Priori
 :excerpt: Separates psychological origin from epistemological validity, asking which geometrical axioms remain logically indispensable after the collapse of Euclidean monopoly.
@@ -23,6 +23,8 @@ Psychology and Epistemology: The Problem of the A Priori
 
 § 1. The problem first received a modern form through Kant, who connected the à priori with the subjective
 ----------------------------------------------------------------------------------------------------------
+
+.. _efg-p1:
 
 **1.** Geometry, throughout the 17th and 18th centuries, remained, in the war against empiricism, an impregnable fortress of the idealists. Those who held—as was generally held on the Continent—that certain knowledge, independent of experience, was possible about the real world, had only to point to Geometry: none but a madman, they said, would throw doubt on its validity, and none but a fool would deny its objective reference. The English Empiricists, in this matter, had, therefore, a somewhat difficult task; either they had to ignore the problem, or if, like Hume and Mill, they ventured on the assault, they were driven into the apparently paradoxical assertion that Geometry, at bottom, had no certainty of a different *kind* from that of Mechanics—only the perpetual presence of spatial impressions, they said, made our experience of the truth of the axioms so wide as to seem absolute certainty.
 

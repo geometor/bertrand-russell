@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0151
+:folios: 0151, 0152, 0153, 0154, 0155, 0156
 
 .. _efg-ch_03-sec_a3-summary:
 

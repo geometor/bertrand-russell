@@ -2,9 +2,9 @@
 :type: section
 :order: 3
 :canonical_id: II.3
-:folio: §71
-:folios: §71, §72, §73, §74, §75, §76, §77, §78, §79
-:page: 74
+:folio: 0100
+:folios: 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110
+:page: 76
 :title: Helmholtz's Physical Geometry and Rigid Bodies
 :excerpt: Examines Helmholtz's derivation of geometry from rigid-body motion, exposing the circle between empirical measurement of rigidity and prior geometrical axioms.
 
@@ -18,13 +18,13 @@ Helmholtz's Physical Geometry and Rigid Bodies
 .. _efg-71:
 
 § 71. Is untrue if it means that the necessary reference of geometrical propositions to matter renders pure Geometry empirical,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p77:
 
 **71.** (2) The above argument seems to me to answer satisfactorily Helmholtz's contention in the precise form which he first gave it. The axiom of Congruence, we must agree, is logically distinguishable from the existence of rigid bodies. Nevertheless some reference to matter is logically involved in Geometry [#efg_fn90]_, but whether this reference makes Geometry empirical, or does not, rather, show an *à priori* element in dynamics, is a further question.
 
-The reference to matter is necessitated by the homogeneity of empty space. For so long as we leave matter out of account, one position is perfectly indistinguishable from another, and a science of the relations of positions is impossible. Indeed, before spatial relations can arise at all, the homogeneity of empty space must be destroyed, and this destruction must be effected by matter. The blank page is useless to the geometer until he defaces its homogeneity by lines in ink or pencil. No spatial figures, in short, are conceivable, without a reference to a not purely spatial matter. Again, if Congruence is ever to be used, there must be motion: but a purely geometrical point, being defined solely by its spatial attributes, cannot be supposed to move without a contradiction in terms. What moves, therefore, must be matter. Hence, in order that motion may afford a test of equality, we must have some *matter* which is known to be unaffected throughout the motion, that is, we must have some rigid bodies. And the difficulty is, that these bodies must not only undergo no change due solely to the nature of space, but must, further, be unchanged by their changing relation to other bodies. And here we have a requisite which can no longer be fulfilled *à priori*: which, indeed, we know to be, in strictness, untrue. For the forces acting on a body depend upon its spatial relations to other bodies, and changing forces are liable to produce changing configuration. Hence, it would seem, actual measurement must be purely empirical, and must depend on the degree of rigidity to be obtained, during the process of measurement, in the bodies with which we are conversant.
+The reference to matter is necessitated by the homogeneity of empty space. For so long as we leave matter out of account, one position is perfectly indistinguishable from another, and a science of the relations of positions is impossible. Indeed, before spatial relations can arise at all, the homogeneity of empty space must be destroyed, and this destruction must be effected by matter. The blank page is useless to the geometer until he defaces its homogeneity by lines in ink or pencil. No spatial figures, in short, are conceivable, without a reference to a not purely spatial matter. Again, if Congruence is ever to be used, there must be motion: but a purely geometrical point, being defined solely by its spatial attributes, cannot be supposed to move without a contradiction in terms. What moves, therefore, must be matter. Hence, in order that motion may afford a test of equality, we must have some *matter* which is known to be unaffected throughout the motion, that is, we must have some rigid bodies. And the difficulty is, that these bodies must not only undergo no change due solely to the nature of space, but must, further, be unchanged by their changing relation to other bodies. And here we have a requisite which can no longer be fulfilled *à priori*\ : which, indeed, we know to be, in strictness, untrue. For the forces acting on a body depend upon its spatial relations to other bodies, and changing forces are liable to produce changing configuration. Hence, it would seem, actual measurement must be purely empirical, and must depend on the degree of rigidity to be obtained, during the process of measurement, in the bodies with which we are conversant.
 
 .. _efg-p78:
 
@@ -33,7 +33,7 @@ This conclusion, I believe, is valid of all actual measurement. But the possibil
 .. _efg-72:
 
 § 72. And is inadequate to his conclusion if it means, what is true, that actual measurement involves approximately rigid bodies
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p79:
 
@@ -52,7 +52,7 @@ and we may suppose this network to form the occasion for our geometer's reflecti
 .. _efg-73:
 
 § 73. Geometry deals with an abstract matter, whose physical properties are disregarded; and Physics must presuppose Geometry
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------------------------
 
 **73.** The utility, for Dynamics, of our abstract geometrical matter, is sufficiently evident. For having, by its means, a power of determining the configurations of material systems in whatever part of space, and knowing that changes of configuration are not due to mere change of place, we are able to attribute these changes to the action of other matter, and thus to establish the notion of force, which would be impossible if change of shape might be due to empty space.
 
@@ -60,13 +60,12 @@ and we may suppose this network to form the occasion for our geometer's reflecti
 
 Thus, to conclude: Geometry requires, if it is to be *practically* possible, some body or bodies which are either rigid (in the dynamical sense), or known to undergo some definite changes of shape according to some definite law. (These changes, we may suppose, are known by the laws of Physics, which have been experimentally established, and which throughout assume the truth of Geometry.) One or more such bodies are necessary to applied Geometry—but only in the sense in which rulers and compasses are necessary. They are necessary as, in making the Ordnance Survey, an elaborate apparatus was necessary for measuring the base line on Salisbury Plain. But for the *theory* of Geometry, geometrical rigidity suffices, and geometrical rigidity means only that a shape, which is possible in one part of space, is possible in any other. The empirical element in practice, arising from the purely empirical nature of physical rigidity, is comparable to the empirical inaccuracies arising from the failure to find straight lines or circles in the world—which no one but Mill has regarded as rendering Geometry itself empirical or inaccurate. But to make Geometry await the perfection of Physics, is to make Physics, which depends throughout on Geometry, forever impossible. As well might we leave the formation of numbers until we had counted the houses in Piccadilly.
 
-Erdmann.
---------
+.. rubric:: Erdmann.
 
 .. _efg-74:
 
 § 74. Erdmann accepted the conclusions of Riemann and Helmholtz,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------
 
 **74.** In connection with Riemann and Helmholtz, it is natural to consider Erdmann's philosophical work on their theories [#efg_fn92]_. This is certainly the most important book on the subject which has appeared from the philosophical side, and in spite of the fact that, like the whole theory of Riemann and Helmholtz, it is inapplicable to projective Geometry, it still deserves a very full discussion.
 
@@ -77,14 +76,14 @@ Erdmann agrees throughout with the conclusions of Riemann and Helmholtz, except 
 .. _efg-75:
 
 § 75. And regarded the axioms as necessarily successive steps in classifying space as a species of manifold
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------
 
 **75.** After a general introduction, and a short history of the development of Metageometry, Erdmann proceeds, in his second chapter, to discuss what are the axioms of Euclidean Geometry. The arithmetical axioms, as they are called, he leaves aside, as applying to magnitude in general; what we want here, he says, is a definition of space, for which the geometrical axioms are alone relevant. But a definition of space, he says—following Riemann—demands a genus of which space shall be a species, and this, since our space is psychologically unique, can only be furnished by analytical mathematics (p. 36). Now the space-forms dealt with by Geometry are magnitudes, and conceptions of magnitude are everywhere applied in Geometry. But before Riemann, only particular determinations of space could be exhibited as magnitudes, and thus the desired definition was impossible to obtain. Now, however, we can subsume space as a whole under a general conception of magnitude, and thus obtain, besides the space-intuition and the space-conception, a third form, namely, the conception of space as a magnitude (*Grössenbegriff vom Raum*, pp. 38–39). The definition of this will give us the complete, but not redundant, system of axioms, which could not be obtained by transforming the general intuition of space into the space-conception, for want of a plurality of instances (p. 40).
 
 .. _efg-76:
 
 § 76. His deduction involves four fallacious assumptions, namely:
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------
 
 .. _efg-p83:
 
@@ -93,21 +92,21 @@ Erdmann agrees throughout with the conclusions of Riemann and Helmholtz, except 
 .. _efg-77:
 
 § 77. That conceptions must be abstracted from a series of instances;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------------
 
 **77.** As regards the first point, it is to be observed that people certainly had some conception of space before Riemann invented the notion of a manifold, and that this conception was certainly something other than the common qualities of all the points, lines or figures in space. In the second place, Erdmann's view would make it impossible to conceive God, unless one were a polytheist, or the universe—unless, like Leibnitz, one imagined a series of possible worlds, set over against God, and none of them, therefore, a true Universe—or, to take an instance more likely to appeal to an empiricist, the necessarily unique centre of mass of the material universe. Any universal, in short, which is a bond or unity between things, and not merely a common property among independent objects, becomes impossible on Erdmann's view. We cannot, therefore, unless we adopt Mill's philosophy intact, regard the conception of space as demanding a series of instances from which to abstract. But even if we did so regard it, Riemann's manifolds would leave us without resources. For Euclidean space still appears as unique, at the end of his series of determinations. We have instances of manifolds, but not instances of Euclidean space. Thus if Erdmann's theory of conceptions were correct, he would still be left searching in vain for the conception of Euclidean space.
 
 .. _efg-78:
 
 § 78. That all definition is classification;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------
 
 **78.** The second point, the view that all definition is classification, is closely allied to the first, and the two together plunge us into the depths of scholastic formal logic. The same instances of things which could not, on Erdmann's view, be conceived, may now be adduced as things which cannot be defined. Whatever was said above applies here also, and the point need not, therefore, be further discussed [#efg_fn94]_.
 
 .. _efg-79:
 
 § 79. That conceptions of magnitude can be applied to space as a whole;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------
 
 .. _efg-p84:
 

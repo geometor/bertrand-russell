@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
@@ -112,28 +112,69 @@
          data-search="An Essay on the Foundations of Geometry Bertrand Russell 1897 Fellowship Dissertation Expansion, Trinity College, Cambridge Russell’s expanded Trinity Fellowship dissertation tracing the history of non-Euclidean metageometry (Lobatchewsky, Bolyai, Riemann, Helmholtz, Klein, Cayley).">
   <div class="content card-inner">
     <figure class="card-media excerpt-svg">
-      <a href="../foundations_of_geometry/index.html" aria-label="efg-fig-01-p021.svg">
-        <svg class="euclid-graphic euclid-thumbnail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175" role="img" aria-label="Riemannian bundle of geodesics forming a 2-manifold (p. 21)" data-graphic-id="efg-fig-01-p021" data-svg-scope="s-cb619516">
+      <a href="../foundations_of_geometry/index.html" aria-label="Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics forming a two-dimensional manifold">
+        <svg class="euclid-graphic euclid-thumbnail geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513 347" width="513" height="347" data-coord-space="pixel" data-graphic-id="0045.g1" data-folio="0045" data-graphic="g1" role="img" aria-label="Singly infinite pencil of geodesics dx_i = lambda' d'x_i + lambda'' d''x_i (p. 21, § 22)" data-svg-scope="s-b99f5061">
   <style>
-    svg[data-svg-scope="s-cb619516"] .primary { stroke: #1c2430; stroke-width: 1.75; fill: none; stroke-linecap: round }
-    svg[data-svg-scope="s-cb619516"] .aux { stroke: #526071; stroke-width: 1.15; stroke-dasharray: 4 3; fill: none }
-    svg[data-svg-scope="s-cb619516"] .accent { stroke: #8b3a2b; stroke-width: 1.85; fill: none }
-    svg[data-svg-scope="s-cb619516"] .pt { fill: #1c2430 }
-    svg[data-svg-scope="s-cb619516"] .pt-accent { fill: #8b3a2b }
-    svg[data-svg-scope="s-cb619516"] .lbl-rom { font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif; font-size: 13px; fill: #1c2430 }
+    svg[data-svg-scope="s-b99f5061"] { font-family: "Libertinus Serif", "STIX Two Text", "Fira Sans Condensed", Georgia, serif }
+    svg[data-svg-scope="s-b99f5061"] .geom-line, svg[data-svg-scope="s-b99f5061"] .geom-circle, svg[data-svg-scope="s-b99f5061"] .geom-ellipse, svg[data-svg-scope="s-b99f5061"] .geom-curve, svg[data-svg-scope="s-b99f5061"] .geom-arc { stroke: var(--geom-fg); stroke-width: 4.50; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+    svg[data-svg-scope="s-b99f5061"] .geom-dashed, svg[data-svg-scope="s-b99f5061"] .geom-aux { stroke: var(--geom-fg); stroke-width: 3.96; stroke-dasharray: 8, 6; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+    svg[data-svg-scope="s-b99f5061"] .geom-dotted, svg[data-svg-scope="s-b99f5061"] .geom-arc-dotted { stroke: var(--geom-fg); stroke-width: 3.96; stroke-dasharray: 4, 6; stroke-linecap: round; stroke-linejoin: round; fill: none; transition: stroke 0.15s, stroke-width 0.15s }
+    svg[data-svg-scope="s-b99f5061"] .geom-tick { stroke: var(--geom-fg); stroke-width: 3.96; stroke-linecap: round; fill: none }
+    svg[data-svg-scope="s-b99f5061"] .geom-tick-mark { stroke: var(--geom-assert); stroke-width: 3.60; stroke-linecap: round; fill: none }
+    svg[data-svg-scope="s-b99f5061"] .geom-polygon { fill: var(--geom-poly-fill); fill-opacity: 0.04; stroke: none; transition: fill-opacity 0.15s, stroke 0.15s }
+    svg[data-svg-scope="s-b99f5061"] .geom-point { fill: var(--geom-fg); stroke: var(--geom-point-stroke); stroke-width: 1.5; transition: fill 0.15s, r 0.15s }
+    svg[data-svg-scope="s-b99f5061"] .geom-label { font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif; font-size: 28.0px; font-weight: 700; font-style: italic; fill: var(--geom-fg); user-select: none }
+    svg[data-svg-scope="s-b99f5061"] .geom-label-roman { font-family: "Libertinus Serif", "STIX Two Text", Georgia, serif; font-size: 28.0px; font-weight: 700; font-style: normal; fill: var(--geom-fg); user-select: none }
+    svg[data-svg-scope="s-b99f5061"] .geom-label-sub { font-size: 20.2px; font-style: italic }
+    svg[data-svg-scope="s-b99f5061"] .geom-overlay { opacity: 0; pointer-events: none; transition: opacity 0.12s ease }
+    svg[data-svg-scope="s-b99f5061"] [data-ref]:hover, svg[data-svg-scope="s-b99f5061"] .highlight, svg[data-svg-scope="s-b99f5061"] .geom-highlight-active { opacity: 1 !important; stroke: var(--geom-accent) !important; cursor: pointer }
+    svg[data-svg-scope="s-b99f5061"] text[data-ref]:hover, svg[data-svg-scope="s-b99f5061"] text.highlight, svg[data-svg-scope="s-b99f5061"] text.geom-highlight-active, svg[data-svg-scope="s-b99f5061"] text.geom-highlight-secondary, svg[data-svg-scope="s-b99f5061"] text.geom-highlight-active *, svg[data-svg-scope="s-b99f5061"] text.geom-highlight-secondary * { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+    svg[data-svg-scope="s-b99f5061"] .geom-point:hover, svg[data-svg-scope="s-b99f5061"] .geom-point.highlight, svg[data-svg-scope="s-b99f5061"] circle.geom-point.geom-highlight-active { opacity: 1 !important; fill: var(--geom-accent) !important; stroke: none !important }
+    svg[data-svg-scope="s-b99f5061"] .geom-polygon:hover, svg[data-svg-scope="s-b99f5061"] .geom-polygon.highlight, svg[data-svg-scope="s-b99f5061"] polygon.geom-highlight-active { opacity: 1 !important; fill-opacity: 0.22 !important; fill: var(--geom-accent) !important; stroke: var(--geom-accent) !important }
+    svg[data-svg-scope="s-b99f5061"] .geom-assert-active { opacity: 1 !important; stroke: var(--geom-assert) !important }
+    svg[data-svg-scope="s-b99f5061"] text.geom-assert-active, svg[data-svg-scope="s-b99f5061"] text.geom-assert-secondary { opacity: 1 !important; fill: var(--geom-assert) !important; stroke: none !important }
+    svg[data-svg-scope="s-b99f5061"] circle.geom-point.geom-assert-active { opacity: 1 !important; fill: var(--geom-assert) !important; stroke: none !important }
+    svg[data-svg-scope="s-b99f5061"] path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1) }
+    svg[data-svg-scope="s-b99f5061"] path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2) }
+    svg[data-svg-scope="s-b99f5061"] path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3) }
   </style>
-  <title>Riemannian bundle of geodesics forming a 2-manifold (p. 21)</title>
-  <path class="primary" d="M 38 148 Q 125 112 228 36" />
-  <path class="primary" d="M 38 148 Q 138 138 246 126" />
-  <path class="aux" d="M 38 148 Q 130 120 236 66" />
-  <path class="aux" d="M 38 148 Q 134 129 242 96" />
-  <path class="accent" d="M 228 36 Q 244 80 246 126" />
-  <circle class="pt" cx="38.00" cy="148.00" r="3.2" />
-  <text class="lbl" x="22.00" y="154.00">O</text>
-  <text class="lbl" x="190" y="34">d′x</text>
-  <text class="lbl" x="206" y="144">d″x</text>
-  <text class="lbl" x="245" y="76">dx</text>
-
+  <title>Singly infinite pencil of geodesics dx_i = lambda' d'x_i + lambda'' d''x_i (p. 21, § 22)</title>
+  <defs>
+    <marker viewBox="-15 -15 30 30" refX="0" refY="0" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-10.8" x2="0" y2="10.8" class="geom-tick-mark" />
+    </marker>
+    <marker viewBox="-15 -15 30 30" refX="0" refY="0" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-5.0" y1="-10.8" x2="-5.0" y2="10.8" class="geom-tick-mark" />
+      <line x1="5.0" y1="-10.8" x2="5.0" y2="10.8" class="geom-tick-mark" />
+    </marker>
+    <marker viewBox="-15 -15 30 30" refX="0" refY="0" markerWidth="30" markerHeight="30" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-8.9" y1="-10.8" x2="-8.9" y2="10.8" class="geom-tick-mark" />
+      <line x1="0" y1="-10.8" x2="0" y2="10.8" class="geom-tick-mark" />
+      <line x1="8.9" y1="-10.8" x2="8.9" y2="10.8" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics">
+    <path class="geom-line" d="M 18.50 93.00 L 227.25 62.25 L 436.00 31.50" />
+    <path class="geom-line" d="M 18.50 93.00 L 191.75 96.00 L 365.00 99.00" />
+    <path class="geom-line" d="M 18.50 93.00 L 130.25 153.50 L 242.00 214.00" />
+    <path class="geom-line" d="M 18.50 93.00 L 109.75 182.00 L 201.00 271.00" />
+    <path class="geom-line" d="M 18.50 93.00 L 72.75 204.00 L 127.00 315.00" />
+  </g>
+  <g data-layer="elements">
+    <path class="geom-line" d="M 413.13 24.24 L 436.00 31.50 L 416.19 45.05" />
+    <path class="geom-line" d="M 343.61 88.11 L 365.00 99.00 L 343.25 109.15" />
+    <path class="geom-line" d="M 228.04 194.48 L 242.00 214.00 L 218.02 212.98" />
+    <path class="geom-line" d="M 192.90 248.41 L 201.00 271.00 L 178.21 263.47" />
+    <path class="geom-line" d="M 126.98 291.00 L 127.00 315.00 L 108.08 300.24" />
+  </g>
+  <g data-layer="points">
+    <circle cx="18.50" cy="93.00" r="4.00" class="geom-point" />
+  </g>
+  <g data-layer="labels">
+    <text x="446.0" y="40.0" text-anchor="start" class="geom-label">d′x<tspan dy="6" class="geom-label-sub">i</tspan></text>
+    <text x="248.0" y="229.0" text-anchor="start" class="geom-label">λ′d′x<tspan dy="6" class="geom-label-sub">i</tspan><tspan dy="-6"> + λ″d″x</tspan><tspan dy="6" class="geom-label-sub">i</tspan></text>
+    <text x="138.0" y="318.0" text-anchor="start" class="geom-label">d″x<tspan dy="6" class="geom-label-sub">i</tspan></text>
+  </g>
 </svg>
       </a>
     </figure>
@@ -146,7 +187,7 @@
       <div class="card-meta collection-directory-meta"><span>Bertrand Russell</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>1897</span><span class="card-meta-sep" aria-hidden="true">&middot;</span><span>Fellowship Dissertation Expansion, Trinity College, Cambridge</span>
       </div>
       <div class="card-body collection-directory-excerpt">
-        <p>This Book Codex reproduces the <strong>complete, unabridged 1897 Cambridge University Press first edition</strong> of <span class="citation-ref"><em>An Essay on the Foundations of Geometry</em></span> (xvi + 201 pp., <strong>all 209 numbered sections §§ 1–209</strong> and <strong>all 171 authorial footnotes</strong>), accompanied by <strong>9 exact analytical vector SVG diagrams</strong> newly reconstructed from Russell’s geometric specifications—including <span class="person-ref">von Staudt</span>’s <span class="term-ref glossary-term">complete quadrilateral harmonic construction</span> (Fig. 8, p. 125, <span class="xref std std-ref">§ 113</span>).</p>
+        <p>This Book Codex reproduces the <strong>complete, unabridged 1897 Cambridge University Press first edition</strong> of <span class="citation-ref"><em>An Essay on the Foundations of Geometry</em></span> (xvi + 201 pp., <strong>all 209 numbered sections §§ 1–209</strong> and <strong>all 201 authorial footnotes</strong>), compiled deterministically from 229 archival folio scans of the Harvard College Library first-edition witness and accompanied by <strong>9 calibrated interactive ``.euclid-graphic`` vector SVG diagrams</strong>—including <span class="person-ref">von Staudt</span>’s <span class="term-ref glossary-term">complete quadrilateral harmonic construction</span> (Fig. 8, p. 125, <span class="xref std std-ref">§ 113</span>).</p>
       </div>
       <nav class="excerpt-tracks" aria-label="Tracks">
         <a class="excerpt-track-link" href="../foundations_of_geometry/index.html">Overview</a>
@@ -292,13 +333,14 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=59fadc99"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
