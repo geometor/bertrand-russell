@@ -1,9 +1,9 @@
 :layout: book
 :type: chapter
 :order: 2
-:canonical_id: Intro
 :title: Introduction: Our Problem Defined
 :excerpt: Defines the epistemological problem of geometry after non-Euclidean spaces, distinguishing psychological genesis from logical a priori conditions of spatial experience.
+:canonical_id: Intro
 
 .. _efg-intro-chapter:
 

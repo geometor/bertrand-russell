@@ -1,0 +1,17 @@
+:folio: 0180
+:page: 156
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 151)
+:title: Page 156 (§ 151)
+:language: en
+:kind: body
+:status: transcribed
+
+though it cannot directly *prove* such equality; and the same philosophical principle, of the homogeneity of space, by which congruence was proved, comes to our rescue here. But how about right-handed and left-handed screws? Here we can no longer apply the Identity of Indiscernibles, for the two are very well discernible. But as with solids, so here, Free Mobility can help us much. It can enable us, by ordinary measurement, to show that the internal relations of both screws are the same, and that the difference lies only in their relation to other things in space. Knowing these internal relations, we can calculate, by the Geometry which Free Mobility has rendered possible, all the geometrical properties of these screws—radius, pitch, etc.—and can show them to be severally equal in both. But this is all we require. Mediate comparison is possible, though immediate comparison is not. Both can, for instance, be compared with the cylinder on which both would fit, and thus their equality can be proved. A precisely similar proof holds, of course, for the other cases, right and left hands, spherical triangles, etc. On the whole, these cases confirm my argument; for they show, as Kant intended them to show [#efg_fn158]_, the essential relativity of space.
+
+**151.** (2) As regards time, no congruence is here conceivable, for to effect congruence requires always—as we saw in the case of solids—one more dimension than belongs to the magnitudes compared. No day can be brought into temporal coincidence with any other day, to show that the two exactly cover each other; we are therefore reduced to the arbitrary assumption that some motion or set of motions, given us in experience, is uniform. Fortunately, we have a large set of motions which all roughly agree; the swing of the pendulum, the rotation and revolution of the earth and the planets, etc. These do not exactly agree, but they lead us to the laws of motion, by which we are able, on our arbitrary hypothesis, to estimate their small departures from uniformity; just as the assumption of Free Mobility enabled us to measure the departures of actual
+
+----
+
+.. [#efg_fn158] *Prolegomena*, § 13. See Vaihinger's *Commentar*, II. pp. 518–532 esp. pp. 521–2. The above was Kant's whole purpose in 1768, but only part of his purpose in the Prolegomena, where the intuitive nature of space was also to be proved.

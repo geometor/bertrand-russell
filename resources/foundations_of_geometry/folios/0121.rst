@@ -1,0 +1,17 @@
+:folio: 0121
+:page: 97
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (§ 89)
+:title: Page 97 (§ 89)
+:language: en
+:kind: body
+:status: transcribed
+
+seem clear on this point, I will enter somewhat fully into what I conceive to be its purpose.
+
+In the first place, there are some writers—notably Clifford—who, being naïve realists as regards space, hold that our evidence is wholly insufficient, as yet, to decide as to its nature in the infinite or in the infinitesimal (cf. Essays, Vol. I. p. 320): these writers are not concerned with any possibility of beings different from ourselves, but simply with the everyday space we know, which they investigate in the spirit of a chemist discussing whether hydrogen is a metal, or an astronomer discussing the nebular hypothesis.
+
+But these are a minority: most, more cautious, admit that our space, so far as observation extends, is Euclidean, and if not accurately Euclidean, must be only slightly spherical or pseudo-spherical. Here again, it is the space of daily life which is under discussion, and here further the discussion is, I think, independent of any philosophical assumption as to the nature of our space-intuition. For even if this be purely subjective, the translation of an intuition into a conception can only be accomplished approximately, within the errors of observation incident to self-analysis; and until the intuition of space has become a conception, we get no scientific Geometry. The apodeictic certainty of the axiom of parallels shrinks to an unmotived subjective conviction, and vanishes altogether in those who entertain non-Euclidean doubts. To reinforce the Euclidean faith, reason must now be brought to the aid of intuition; but reason, unfortunately, abandons us, and we are left to the mercy of approximate observations of stellar triangles—a meagre support, indeed, for the cherished religion of our childhood.
+
+**89.** But the possibility of an inaccuracy so slight, that our finest instruments and our most distant parallaxes show no trace of it, would trouble men's minds no more than the analogous chance of inaccuracy in the law of gravitation, were it not for the philosophical import of even the slenderest possibility in this sphere. And it is the philosophical bearing of Metageometry alone, I think, which constitutes its real importance. Even if, as we will suppose for the moment, observation had established, beyond the possibility of doubt, that

@@ -1,0 +1,15 @@
+:folio: 0116
+:page: 92
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (p. 92)
+:title: Page 92 (p. 92)
+:language: en
+:kind: body
+:status: transcribed
+
+homogeneity of space and those which do not. Since, then, homogeneity is equivalent to the relativity of position, and the relativity of position is of the very essence of a form of externality, it would seem that his distinction of form and matter can also be made coextensive with the distinction of the *à priori* and empirical in Geometry. On this subject, I shall have more to say in Chapter III.
+
+In the remainder of the chapter, Erdmann insists that the straight line, etc., though not abstracted from experience, which nowhere presents straight lines, must yet, as applicable to admittedly empirical sciences, be empirical (p. 159)—a criterion which he appears to employ only when all other grounds for an empirical opinion fail, and one which, obviously, can never refuse to do its work, since all elements of knowledge are susceptible of employment on some empirical material. He also defines the straight line (p. 155) as a line of constant curvature zero, as though curvature could be measured independently of the straight line. Even the arithmetical axioms are declared empirical (p. 165), since in a world where things were all hopelessly different from one another, these axioms could not be applied. After this reminder of Mill, we are not surprised, a few pages later (p. 172), at a vague appeal to "English logicians" as having proved Geometry to be an inductive science. Nevertheless, Erdmann declares, almost on the last page of his book (p. 173), that Geometry is distinguished from all other sciences by the homogeneity of its material: a principle of which no single application occurs throughout his book, and which, as we shall see in Chapter III., flatly contradicts the philosophical theories advocated throughout his preceding pages.
+
+On the whole, then, it cannot be said that Erdmann has done much to strengthen the philosophical position of Riemann and Helmholtz. I have criticized him at length, because his book has the appearance of great thoroughness, and because it is undoubtedly the best defence extant of the position which it takes up. We shall now have the opposite task to perform, in defending Metageometry, on its mathematical side, from the attacks of Lotze and others, and in vindicating for it that measure of philosophical importance—far inferior, indeed, to the hopes of Erdmann—which it seems really to possess.

@@ -1,0 +1,8 @@
+:folio: 0190
+:page: 166
+:kind: body
+
+Folio 0190 Notes (p. 166)
+=========================
+
+Verbatim first-edition transcription of printed page 166 (Cambridge University Press, 1897; Harvard College Library scan ``0190.png``, Internet Archive leaf ``n189``), aligned to unit ``ch_03/sec_b4`` (§§ 165–166). Carries authorial footnote(s): [172].

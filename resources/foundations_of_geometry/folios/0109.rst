@@ -1,0 +1,15 @@
+:folio: 0109
+:page: 85
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (p. 85)
+:title: Page 85 (p. 85)
+:language: en
+:kind: body
+:status: transcribed
+
+world, in which the space-constant and all lines and figures were suddenly multiplied in a constant ratio, would be wholly unchanged; the lines, as measured against the space-constant, would have the same magnitude as before, and the space-constant itself, having no outside standard of comparison, would be destitute of quantity, and therefore not subject to change of quantity. Such an enlargement of a non-Euclidean world, in other words, is unmeaning; and this proves how inapplicable is the notion of quantity to space as a whole.
+
+It might be objected that this only proves the absence of quantitative difference between different spaces of positive space-constant, or between those of negative space-constant: the quantitative difference persists, it might be said, between those of positive curvature in general and those of negative curvature in general, or between both together and Euclidean space. This I entirely deny. There is no qualitatively similar unit, in the three kinds of space, by which quantitative comparison could be effected. The straight lines of one space cannot be put into the other: the two straight lines, in one space, whose product is the reciprocal of the measure of curvature, have no corresponding curves in the other space, and the measures of curvature cannot, therefore, be quantitatively compared with each other. That the one may be regarded as positive, the other negative, I admit, but their values are indeterminate, and the units in the two cases are qualitatively different. A debt of £300 may be represented as the asset of -£300, and the height of the Eiffel Tower is +300 metres; but it does not follow that the two are quantitatively comparable. So with space-constants: the space-constant is itself the unit for magnitudes in its own space, and differs qualitatively from the space-constant of another kind of space.
+
+Again, to proceed to a more philosophical argument, two different spaces cannot co-exist in the same world: we may be unable to decide between the alternatives of the disjunction, but they remain, none the less, absolutely incompatible alternatives. Hence we cannot get that coexistence of two spaces which is essential to comparison. The fact seems to be that Erdmann, in his admiration for Riemann and Helmholtz, has fallen in with their mathematical bias, and assumed, as

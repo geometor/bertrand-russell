@@ -1,0 +1,19 @@
+:folio: 0139
+:page: 115
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (p. 115)
+:title: Page 115 (p. 115)
+:language: en
+:kind: body
+:status: transcribed
+
+we refused, for the present, to discuss the connection of the *à priori* with the subjective, regarding the purely logical test as sufficient for our immediate purpose. We also refused to attach importance to the distinction of analytic and synthetic, since it seemed to apply, not to different judgments, but only to different aspects of any judgment.
+
+We then discussed Riemann's attempt to identify the empirical element in Geometry with the element not deducible from ideas of magnitude, and we decided that this identification was due to a confusion as to the nature of magnitude. For judgments of magnitude, we said, require always some qualitative basis, which is not quantitatively expressible.
+
+In criticizing Helmholtz, we decided that Mechanics logically presupposes Geometry, though space presupposes matter; but that the matter which space presupposes, and to which Geometry indirectly refers, is a more abstract matter than that of Mechanics, a matter destitute of force and of causal attributes, and possessed only of the purely spatial attributes required for the possibility of spatial figures. But we conceded that Geometry, when applied to mixed mathematics or to daily life, demands more than this, demands, in fact, some means of discovering, in the more concrete matter of Mechanics, either a rigid body, or a body whose departure from rigidity follows some empirically discoverable law. *Actual* measurement, therefore, we agreed to regard as empirical.
+
+Our conclusions, as regards the empiricism of Riemann and Helmholtz, were reinforced by a criticism of Erdmann. We then had an opposite task to perform, in defending Metageometry against Lotze. Here we saw that there are two senses in which Metageometry is possible. The first concerns our actual space, and asserts that it may have a very small space-constant; the second concerns philosophical theories of space, and asserts a purely logical possibility, which leaves the decision to experience. We saw also that Lotze's mathematical strictures arose from insufficient knowledge of the subject, and could all be refuted by a better acquaintance with Metageometry.
+
+Finally, we discussed the question of absolute magnitude, and found in it no logical obstacle to non-Euclidean spaces. Our conclusion, then, in so far as we are as yet entitled to a

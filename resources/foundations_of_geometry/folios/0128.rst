@@ -1,0 +1,19 @@
+:folio: 0128
+:page: 104
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§ 94)
+:title: Page 104 (§ 94)
+:language: en
+:kind: body
+:status: transcribed
+
+But the poles, in which the meridians meet, would appear to *B* as the centres of the respective parallels, while the parallels themselves would appear to be circles. Now I am at a loss to see what difficulty would arise, to *B*, in supposing two different circles to have different centres [#efg_fn105]_. We must, therefore, take the first alternative, that *B* would have no sort of knowledge as to the direction in which the tangent planes converged. Here Lotze attempts, if I have not misunderstood him, to prove a *reductio ad absurdum*\ : *B* would think, he says, that he was describing two paths wholly the same in direction, and then he *might* regard both paths as circles in a plane. It may be observed that direction, when applied to a circle as a whole, is meaningless; indeed direction, in all Metageometry, can only mean, even when applied to straight lines, direction towards a point. To speak of two lines, which do not meet, as having the same direction, is a surreptitious introduction of the axiom of parallels. Apart from this, I cannot conceive any objection, on *B*\ 's part, to such a view—one should say *must*, not *might*. The whole argumentation, therefore, unless its obscurity has led me astray, must be pronounced fruitless and inconclusive.
+
+**94.** After this preliminary discussion of Sphereland, Lotze proceeds to the question of a fourth dimension, and thence to spherical and pseudo-spherical space. As before, he appears to know only the more careless and popular utterances of Helmholtz and Riemann, and to have taken no trouble to understand even the foundations of mathematical Metageometry. By this neglect, much of what he says is rendered wholly worthless. To begin with, he regards, as the purpose of Helmholtz's fairy tale, the suggestion of a possible fourth dimension, whereas the real purpose was quite the opposite—to make intelligible a purely three-dimensional non-Euclidean space. Helmholtz introduced Flatland only because its relation to Sphereland is analogous to the relation of ours to spherical space [#efg_fn106]_. But
+
+----
+
+.. [#efg_fn105] It has been suggested to me that Lotze regards the meridians as projected on to a plane, as in a map. If this be so, there is an obviously illegitimate introduction of the third dimension.
+
+.. [#efg_fn106] This is proved by Helmholtz's remark at the end of a detailed attempt to make spherical and pseudo-spherical spaces imaginable (l.c. p. 28): "Anders ist es mit den drei Dimensionen des Raumes. Da alle unsere Mittel sinnlicher Anschauung sich nur auf einen Raum von drei Dimensionen erstrecken, und die vierte Dimension nicht bloss eine Abänderung von Vorhandenem, sondern etwas vollkommen Neues wäre, so befinden wir uns schon wegen unserer körperlichen Organisation in der absoluten Unmöglichkeit, uns eine Anschauungsweise einer vierten Dimension vorzustellen."

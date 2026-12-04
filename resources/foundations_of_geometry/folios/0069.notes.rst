@@ -1,0 +1,8 @@
+:folio: 0069
+:page: 45
+:kind: body
+
+Folio 0069 Notes (p. 45)
+========================
+
+Verbatim first-edition transcription of printed page 45 (Cambridge University Press, 1897; Harvard College Library scan ``0069.png``, Internet Archive leaf ``n68``), aligned to unit ``ch_01/sec_03`` (§ 43).

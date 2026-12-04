@@ -1,0 +1,8 @@
+:folio: 0197
+:page: 173
+:kind: body
+
+Folio 0197 Notes (p. 173)
+=========================
+
+Verbatim first-edition transcription of printed page 173 (Cambridge University Press, 1897; Harvard College Library scan ``0197.png``, Internet Archive leaf ``n196``), aligned to unit ``ch_03/sec_b4`` (p. 173).

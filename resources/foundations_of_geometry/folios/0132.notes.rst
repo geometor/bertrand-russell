@@ -1,0 +1,8 @@
+:folio: 0132
+:page: 108
+:kind: body
+
+Folio 0132 Notes (p. 108)
+=========================
+
+Verbatim first-edition transcription of printed page 108 (Cambridge University Press, 1897; Harvard College Library scan ``0132.png``, Internet Archive leaf ``n131``), aligned to unit ``ch_02/sec_05_lotze`` (§ 96).

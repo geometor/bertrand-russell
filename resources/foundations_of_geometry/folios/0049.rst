@@ -1,0 +1,23 @@
+:folio: 0049
+:page: 25
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 27)
+:title: Page 25 (§ 27)
+:language: en
+:kind: body
+:status: transcribed
+
+is supposed in the text, as also in the first paper, that the measure of curvature cannot be negative, and, consequently, that an infinite space must be Euclidean. This error in both papers is corrected in notes, added after the appearance of Beltrami's paper on negative curvature. It is a sample of the slightly unprofessional nature of Helmholtz's mathematical work on this subject, which elicits from Klein the following remarks [#efg_fn31]_\ : "Helmholtz is not a mathematician by profession, but a physicist and physiologist.... From this non-mathematical quality of Helmholtz, it follows naturally that he does not treat the mathematical portion of his work with the thoroughness which one would demand of a mathematician by trade (*von Fach*)." He tells us himself that it was the physiological study of vision which led him to the question of the axioms, and it is as a physicist that he makes his axioms refer to actual rigid bodies. Accordingly, we find errors in his mathematics, such as the axiom of Monodromy, and the assumption that the measure of curvature must be positive. Nevertheless, the proof of Riemann's arc-formula is extremely able, and has, on the whole, been substantiated by Lie's more thorough investigations.
+
+**27.** Helmholtz's other writings on Geometry are almost wholly philosophical, and will be discussed at length in Chapter II. For the present, we may pass to the only other important writer of the second period, *Beltrami*. As his work is purely mathematical, and contains few controverted points, it need not, despite its great importance, detain us long.
+
+The "*Saggio di Interpretazione della Geometria non-Euclidea* [#efg_fn32]_," which is principally confined to two dimensions, interprets Lobatchewsky's results by the characteristic method of the second period. It shows, by a development of the work of Gauss and Minding [#efg_fn33]_, that all the propositions in plane Geometry, which Lobatchewsky had set forth, hold, within ordinary Euclidean space, on surfaces of constant negative
+
+----
+
+.. [#efg_fn31] *Nicht-Euklid*, I. pp. 258–9.
+
+.. [#efg_fn32] *Giornale di Matematiche*, Vol. VI., 1868. Translated into French by J. Hoüel in the *"Annales Scientifiques de l'École Normale Supérieure,"* Vol. VI. 1869.
+
+.. [#efg_fn33] Crelle's Journal, Vols. XIX. XX., 1839–40.

@@ -19,6 +19,7 @@ dev = [
 
 [project.scripts]
 geometor-bertrand-russell = "geometor.bertrand_russell.compile_codex:main"
+geometor-bertrand-russell-assemble = "geometor.bertrand_russell.assemble:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,0 +1,17 @@
+:folio: 0097
+:page: 73
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann
+:section: ch_02 (p. 73)
+:title: Page 73 (p. 73)
+:language: en
+:kind: body
+:status: transcribed
+
+he said, though their unfamiliarity makes this difficult. From this view it followed, of course, that Kant's argument, even if it were formally valid, could not prove the apriority of Euclidean space in particular, but only of that general space which included Euclid and non-Euclid alike [#efg_fn88]_.
+
+Although I agree with Helmholtz in thinking the distinction between Euclidean and non-Euclidean spaces empirical, I cannot think his argument on the "imaginability" of the latter a very happy one. The validity of any proof must turn, obviously, on the definition of imaginability. The definition which Helmholtz gives in his answer to Land is as follows: Imaginability requires "die vollständige Vorstellbarkeit derjenigen Sinneseindrücke, welche das betreffende Object in uns nach den bekannten Gesetzen unserer Sinnesorgane unter allen denkbaren Bedingungen der Beobachtung erregen, und wodurch es sich von anderen ähnlichen Objecten unterscheiden würde" (Wiss. Abh. II. p. 644). This definition is not very clear, owing to the ambiguity of the word "*Vorstellbarkeit*." The following definition seems less ambiguous: "Wenn die Reihe der Sinneseindrücke vollständig und eindeutig angegeben werden kann, muss man m. E. die Sache für *anschaulich vorstellbar* erklären" (Vorträge und Reden, II. p. 234). This makes clear, what also appears from his manner of proof, that he regards things as imaginable which can be *described* in conceptual terms. Such, as Land remarks (*Mind*, Vol. II. p. 45), "is not the sense required for argumentation in this case." That Land's criticism is just, is shown by Helmholtz's proof for non-Euclidean spaces, for it consists only in an analogy to the volume inside a sphere, which is mathematically obtained thus: We take the symbols representing magnitudes in "pseudo-spherical" (hyperbolic) space, and give them a new Euclidean meaning; thus all our symbolic propositions become capable of two interpretations, one for pseudo-spherical space, and one for the volume inside a sphere. It is, however, sufficiently obvious that this procedure, though it enables us to *describe* our new space, does not enable us to *imagine* it, in the sense of calling up images of the way things would look in it. We really derive, from this analogy, no more knowledge than a man born blind may derive, as to light, from
+
+----
+
+.. [#efg_fn88] See concluding paragraph of Helmholtz's article in *Mind*, Vol. III.

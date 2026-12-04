@@ -1,0 +1,8 @@
+:folio: 0012
+:page: iv
+:kind: frontmatter
+
+Folio 0012 Notes (p. iv)
+========================
+
+Visually transcribed from scan ``0012.png``. Carries the Harvard College Library acquisition stamp ``NOV 6 1897 / Farrar fund`` and manuscript call numbers ``Math 5038.97 A`` / ``Science Center Transfer — Hold in stacks``.

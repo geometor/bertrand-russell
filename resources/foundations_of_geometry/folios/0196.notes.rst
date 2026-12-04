@@ -1,0 +1,8 @@
+:folio: 0196
+:page: 172
+:kind: body
+
+Folio 0196 Notes (p. 172)
+=========================
+
+Verbatim first-edition transcription of printed page 172 (Cambridge University Press, 1897; Harvard College Library scan ``0196.png``, Internet Archive leaf ``n195``), aligned to unit ``ch_03/sec_b4`` (§§ 174–175).

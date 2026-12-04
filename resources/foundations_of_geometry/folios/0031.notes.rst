@@ -1,0 +1,8 @@
+:folio: 0031
+:page: 7
+:kind: body
+
+Folio 0031 Notes (p. 7)
+=======================
+
+Verbatim first-edition transcription of printed page 7 (Cambridge University Press, 1897; Harvard College Library scan ``0031.png``, Internet Archive leaf ``n30``), aligned to unit ``ch_01/sec_01`` (§§ 10–11). Carries authorial footnote(s): [5].

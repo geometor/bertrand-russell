@@ -1,0 +1,13 @@
+:folio: 0129
+:page: 105
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (p. 105)
+:title: Page 105 (p. 105)
+:language: en
+:kind: body
+:status: transcribed
+
+Lotze says: The Flatlanders would find no difficulty in a third dimension, since it would in no way contradict their own Geometry, while the people in Sphereland, from the contradictions in their two-dimensional system, would already have been led to it. The latter contention I have already tried to answer; the former has an odd sound, in view of the attempt, a few pages later, to prove *à priori* that all forms of intuition, in any way analogous to space, *must* have three dimensions. One cannot help suspecting that the Flatlanders, with two instead of three dimensions, would make a similar attempt. But to return to Lotze's argument: Neither analogy can be used, he says, to prove that we ought perhaps to set up a fourth dimension, since, for us, no contradictions or otherwise inexplicable phenomena exist. The only people, so far as I know, who have used this analogy, are Dr Abbot and a few Spiritualists—the former in joke, the latter to explain certain phenomena more simply explained, perhaps, by Maskelyne and Cooke. But although Lotze's conclusion in this matter is sound, and one with which Helmholtz might have agreed, his arguments, to my mind, are irrelevant and unconvincing. There is this difference, he says, between us and the Spherelanders: the latter were logically forced to a new dimension, and found it possible; we are not forced to it, and find it, in our space, impossible. I have contended that, on the contrary, nothing would force the Spherelanders to assume a third dimension, while they would find it impossible exactly as we find a fourth impossible—not logically, that is to say, but only as a presentable construction in given space.
+
+After a somewhat elephantine piece of humour, about socialistic whales in a four-dimensional sea of Fourrier's *eau sucrée*, Lotze proceeds to a proof, by logic, that every form of intuition, which embraces the whole system of ordered relations of a coexisting manifold, *must* have three dimensions. One might object, on *à priori* grounds, to any such attempt: what belongs to pure intuition could hardly, one would have

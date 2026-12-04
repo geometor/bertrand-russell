@@ -1,0 +1,8 @@
+:folio: 0129
+:page: 105
+:kind: body
+
+Folio 0129 Notes (p. 105)
+=========================
+
+Verbatim first-edition transcription of printed page 105 (Cambridge University Press, 1897; Harvard College Library scan ``0129.png``, Internet Archive leaf ``n128``), aligned to unit ``ch_02/sec_05_lotze`` (p. 105).

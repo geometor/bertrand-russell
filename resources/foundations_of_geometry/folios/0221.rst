@@ -1,0 +1,19 @@
+:folio: 0221
+:page: 197
+:book: foundations_of_geometry
+:unit: ch_04/sec_03
+:section: ch_04 (§ 207)
+:title: Page 197 (§ 207)
+:language: en
+:kind: body
+:status: transcribed
+
+of an absolute or empty space [#efg_fn201]_. May we not, then, abandon empty space, and say: Spatial order consists of *felt* relations, and *quâ* felt has, for Psychology, an existence not wholly resolvable into relations, and unavoidably *seeming* to be more than mere relations. But when we examine the information, as to space, which we derive from sense-perception, we find ourselves plunged in contradictions, as soon as we allow this information to consist of more than relations. This leaves spatial order alone in the field, and reduces empty space to a mere name for the logical possibility of spatial relations.
+
+**207.** The apparent divisibility of the relations which constitute spatial order, then, may be explained in two ways, though these are at bottom equivalent. We may take the relation as considered in connection with empty space, in which case it becomes more than a relation; but being falsely hypostatized, it appears as a complex thing, necessarily composed of elements, which elements, however, nowhere emerge until we analyze the pseudo-thing down to nothing, and arrive at the point. In this sense, the divisibility of spatial relations is an unavoidable illusion. Or again, we may take the relation in connection with the material atoms it relates. In this case, other atoms may be imagined, differently localized by different spatial relations. If they are localized on the straight line joining two of the original atoms, this straight line appears as divided by them. But the original relation is not really divided: all that has happened is, that two or more equivalent relations have replaced it, as two compounded relations of father and son may replace the equivalent relation of grandfather and grandson. These two ways of viewing the apparent divisibility are equivalent: for empty space, in so far as it is not illusion, is a name for the aggregate of possible space-relations. To regard a figure in empty space as divided, therefore, means, if it means anything, to regard two or more other possible relations as substituted for it, which gives the second way of viewing the question.
+
+The same reference to matter, then, by which the antinomy of the Point was solved, solves also the antinomy as to the relational nature of space. Space, if it is to be freed from
+
+----
+
+.. [#efg_fn201] Cf. James, *Psychology*, Vol. II., p. 148 ff.

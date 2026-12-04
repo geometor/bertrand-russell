@@ -1,0 +1,8 @@
+:folio: 0166
+:page: 142
+:kind: body
+
+Folio 0166 Notes (p. 142)
+=========================
+
+Verbatim first-edition transcription of printed page 142 (Cambridge University Press, 1897; Harvard College Library scan ``0166.png``, Internet Archive leaf ``n165``), aligned to unit ``ch_03/sec_a4`` (§ 136). Carries authorial footnote(s): [143].

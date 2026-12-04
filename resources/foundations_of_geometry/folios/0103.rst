@@ -1,0 +1,15 @@
+:folio: 0103
+:page: 79
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (p. 79)
+:title: Page 79 (p. 79)
+:language: en
+:kind: body
+:status: transcribed
+
+matter as subject to and as causing motion, as affected by and as exerting *force*. We are therefore concerned with the changes of spatial configuration to which material systems are liable: the description and explanation of these changes is the proper subject-matter of all Dynamics. But in order that such a science may exist, it is obviously necessary that spatial configuration should be already measurable. If this were not the case, motion, acceleration and force would remain perfectly indeterminate. Geometry, therefore, must already exist before Dynamics becomes possible: to make Geometry dependent for its possibility on the laws of motion or any of their consequences, is a gross ὕστερον πρότερον. Nevertheless, as we have seen, some sort of matter is essential to Geometry. But this geometrical matter is a more abstract and wholly different matter from that of Dynamics. In order to study space by itself, we reduce the properties of matter to a bare minimum: we avoid entirely the category of causation, so essential to Dynamics, and retain nothing, in our matter, but its spatial adjectives [#efg_fn91]_. The kind of rigidity affirmed of this abstract matter—a kind which suffices for the theory of our science, though not for its application to the objects of daily life—is purely geometrical, and asserts no more than this: That since our matter is devoid, *ex hypothesi*, of causal properties, there remains nothing, in mere empty space, which is capable of changing the configuration of any geometrical system. A change of absolute position, it asserts, is nothing; therefore the only real change involved in motion is a change of relation to other matter; but such other matter, for the purposes of our science, is regarded as destitute of causal powers; hence no change can occur, in the configuration of our system, by the mere effect of motion through empty space. The necessity of such a principle may be shown by a simple *reductio ad absurdum*, as follows. A motion of translation of the universe as a whole, with constant direction and velocity, is dynamically negligeable; indeed it is, philosophically, no motion at all, for it involves no change in the condition or mutual relations of the things in the universe. But if our geometrical rigidity were denied, the change in the parameter of space might cause all bodies to
+
+----
+
+.. [#efg_fn91] Cf. the opinion of Bolyai, quoted by Erdmann, *Axiome*, p. 26; cf. also ib. p. 60.

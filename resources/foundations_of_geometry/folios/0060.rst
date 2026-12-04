@@ -1,0 +1,13 @@
+:folio: 0060
+:page: 36
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 38)
+:title: Page 36 (§ 38)
+:language: en
+:kind: body
+:status: transcribed
+
+supersede, the ordinary sense, which has given rise to the views of Klein and Poincaré. The question is not one of convention, but of the irreducible metrical properties of space. To sum up: Quantities, as used in projective Geometry, do not stand for spatial magnitudes, but are conventional symbols for purely qualitative spatial relations. But distance, *quâ* quantity, presupposes identity of quality, as the condition of quantitative comparison. Distance in the ordinary sense is, in short, that quantitative relation, between two points on a line, by which their difference from other points can be defined. The projective definition, however, being unable to distinguish a collection of less than four points from any other on the same straight line, makes distance depend on two other points besides those whose relation it defines. No name remains, therefore, for distance in the ordinary sense, and many projective Geometers, having abolished the name, believe the thing to be abolished also, and are inclined to deny that *two* points have a unique relation at all. This confusion, in projective Geometry, shows the importance of a name, and should make us chary of allowing new meanings to obscure one of the fundamental properties of space.
+
+**38.** It remains to discuss the manner in which non-Euclidean Geometries result from the projective definition of distance, as also the true interpretation to be given to this view of Metageometry. It is to be observed that the projective methods which follow Cayley deal throughout with a Euclidean plane, on which they introduce different measures of distance. Hence arises, in any interpretation of these methods, an apparent subordination of the non-Euclidean spaces, as though these were less self-subsistent than Euclid's. This subordination is not intended in what follows; on the contrary, the correlation with Euclidean space is regarded as valuable, first, because Euclidean space has been longer studied and is more familiar, but secondly, because this correlation proves, when truly interpreted, that the other spaces are self-subsistent. We may confine ourselves chiefly, in discussing this interpretation, to distances measured along a single straight line. But we must be careful to remember that the metrical definition of distance—which, according to the view here advocated,

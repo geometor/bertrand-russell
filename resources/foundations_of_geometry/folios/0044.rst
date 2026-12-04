@@ -1,0 +1,21 @@
+:folio: 0044
+:page: 20
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 22)
+:title: Page 20 (§ 22)
+:language: en
+:kind: body
+:status: transcribed
+
+Riemann entirely overlooks. This caution, however, applies only in space, and if we take the coordinate system as presupposed in the conception of a manifold, we may neglect the caution altogether—while remembering that the possibility of a coordinate system in space involves axioms to be investigated later. We can thus see how a meaning might be found, without reference to any higher dimension, for a constant measure of curvature of three-dimensional space, or for any measure of curvature of an *n*-dimensional manifold in general.
+
+**22.** Such a meaning is supplied by Riemann's dissertation, to which, after this long digression, we can now return. We may define a continuous manifold as any continuum of elements, such that a single element is defined by *n* continuously variable magnitudes. This definition does not really include space, for coordinates in space do not define a point, but its relations to the origin, which is itself arbitrary. It includes, however, the analytical conception of space with which Riemann deals, and may, therefore, be allowed to stand for the moment. Riemann then assumes that the difference—or distance, as it may be loosely called—between any two elements is comparable, as regards magnitude, to the difference between any other two. He assumes further, what it is Helmholtz's merit to have proved, that the difference *ds* between two consecutive elements can be expressed as the square root of a quadratic function of the differences of the coordinates: *i.e.*
+
+   :math:`ds^{2}` = :math:`\sum_{1}^{n}` :math:`\sum_{1}^{n}` :math:`a_{ik} dx_{i}.dx_{k}` ,
+
+where the coefficients :math:`a_{ik}` are, in general, functions of the coordinates :math:`x_{1} x_{2} \dots x_{n}`. [#efg_fn28]_ The question is: How are we to obtain a definition of the measure of curvature out of this formula? It is noticeable, in the first place, that, just as in a surface we found an infinite number of *radii* of curvature at a point, so in a manifold of three or more dimensions we must find an infinite number of *measures* of curvature at a point, one for every two-dimensional manifold passing through the point, and contained in the higher manifold. What we have first to do, therefore, is
+
+----
+
+.. [#efg_fn28] In what follows, I have given rather Klein's exposition of Riemann, than Riemann's own account. The former is much clearer and fuller, and not substantially different in any way. V. Klein, *Nicht-Euklid*, I. pp. 206 ff.

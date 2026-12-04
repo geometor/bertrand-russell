@@ -1,0 +1,8 @@
+:folio: 0127
+:page: 103
+:kind: body
+
+Folio 0127 Notes (p. 103)
+=========================
+
+Verbatim first-edition transcription of printed page 103 (Cambridge University Press, 1897; Harvard College Library scan ``0127.png``, Internet Archive leaf ``n126``), aligned to unit ``ch_02/sec_05_lotze`` (p. 103).

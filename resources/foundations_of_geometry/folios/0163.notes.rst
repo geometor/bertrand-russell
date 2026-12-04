@@ -1,0 +1,8 @@
+:folio: 0163
+:page: 139
+:kind: body
+
+Folio 0163 Notes (p. 139)
+=========================
+
+Verbatim first-edition transcription of printed page 139 (Cambridge University Press, 1897; Harvard College Library scan ``0163.png``, Internet Archive leaf ``n162``), aligned to unit ``ch_03/sec_a4`` (§ 132). Carries authorial footnote(s): [139], [140].

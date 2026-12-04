@@ -1,0 +1,15 @@
+:folio: 0052
+:page: 28
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 31)
+:title: Page 28 (§ 31)
+:language: en
+:kind: body
+:status: transcribed
+
+category in Geometry, and dispenses with congruence and the method of superposition. The ideas of this period, unfortunately, have found no exponent so philosophical as Riemann or Helmholtz, but have been set forth only by technical mathematicians. Moreover the change of fundamental ideas, which is immense, has not brought about an equally great change in actual procedure; for though spatial quantity is no longer a part of projective Geometry, quantity is still employed, and we still have equations, algebraic transformations, and so on. This is apt to give rise to confusion, especially in the mind of the student, who fails to realise that the quantities used, so far as the propositions are really projective, are mere names for points, and not, as in metrical Geometry, actual spatial magnitudes.
+
+Nevertheless, the fundamental difference between this period and the former must strike any one at once. Whereas Riemann and Helmholtz dealt with metrical ideas, and took, as their foundations, the measure of curvature and the formula for the linear element—both purely metrical—the new method is erected on the formulae for transformation of coordinates required to express a given collineation. It begins by reducing all so-called metrical notions—distance, angle, etc.—to projective forms, and obtains, from this reduction, a methodological unity and simplicity before impossible. This reduction depends, however, except where the space-constant is negative, upon imaginary figures—in Euclid, the circular points at infinity; it is moreover purely symbolic and analytical, and must be regarded as philosophically irrelevant. As the question concerning the import of this reduction is of fundamental importance to our theory of Geometry, and as Cayley, in his Presidential Address to the British Association in 1883, formally challenged philosophers to discuss the use of imaginaries, on which it depends, I will treat this question at some length. But first let us see how, as a matter of mathematics, the reduction is effected.
+
+**31.** We shall find, throughout this period, that almost every important proposition, though misleading in its obvious interpretation, has nevertheless, when rightly interpreted, a wide philosophical bearing. So it is with the work of *Cayley*, the pioneer of the projective method.

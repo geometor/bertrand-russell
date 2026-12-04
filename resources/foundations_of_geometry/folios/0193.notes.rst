@@ -1,0 +1,8 @@
+:folio: 0193
+:page: 169
+:kind: body
+
+Folio 0193 Notes (p. 169)
+=========================
+
+Verbatim first-edition transcription of printed page 169 (Cambridge University Press, 1897; Harvard College Library scan ``0193.png``, Internet Archive leaf ``n192``), aligned to unit ``ch_03/sec_b4`` (§ 170).

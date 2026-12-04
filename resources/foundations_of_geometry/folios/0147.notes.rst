@@ -1,0 +1,8 @@
+:folio: 0147
+:page: 123
+:kind: body
+
+Folio 0147 Notes (p. 123)
+=========================
+
+Verbatim first-edition transcription of printed page 123 (Cambridge University Press, 1897; Harvard College Library scan ``0147.png``, Internet Archive leaf ``n146``), aligned to unit ``ch_03/sec_a2`` (§ 112). Contains calibrated geometric figure ``0147.g1.svg`` (cropped from ``0147.g1.png``, bbox ``[374, 446, 802, 593]``). Carries authorial footnote(s): [123].

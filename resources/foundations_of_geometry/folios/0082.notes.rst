@@ -1,0 +1,8 @@
+:folio: 0082
+:page: 58
+:kind: body
+
+Folio 0082 Notes (p. 58)
+========================
+
+Verbatim first-edition transcription of printed page 58 (Cambridge University Press, 1897; Harvard College Library scan ``0082.png``, Internet Archive leaf ``n81``), aligned to unit ``ch_02/sec_01_kant`` (p. 58). Carries authorial footnote(s): [72], [73].

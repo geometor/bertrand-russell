@@ -1,0 +1,17 @@
+:folio: 0059
+:page: 35
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 35)
+:title: Page 35 (p. 35)
+:language: en
+:kind: body
+:status: transcribed
+
+some definite function of the coordinates, since these are themselves functions of their points. The function discussed above, therefore, must certainly include distance in the ordinary sense.
+
+But the arbitrary and conventional nature of distance, as maintained by Poincaré and Klein, arises from the fact that the two fixed points, required to determine our distance in the projective sense, may be arbitrarily chosen, and although, when our choice is once made, any two points have a definite distance, yet, according as we make that choice, distance will become a different function of the two variable points. The ambiguity thus introduced is unavoidable on projective principles; but are we to conclude, from this, that it is really unavoidable? Must we not rather conclude that projective Geometry cannot adequately deal with distance? If *A*, *B*, *C*, be three different points on a line, there must be *some* difference between the relation of *A* to *B* and of *A* to *C*, for otherwise, owing to the qualitative identity of all points, *B* and *C* could not be distinguished. But such a difference involves a relation, between *A* and *B*, which is independent of other points on the line; for unless we have such a relation, the other points cannot be distinguished as different. Before we can distinguish the two fixed points, therefore, from which the projective definition starts, we must already suppose some relation, between any two points on our line, in which they are independent of other points; and this relation is distance in the ordinary sense [#efg_fn54]_. When we have measured this quantitative relation by the ordinary methods of metrical Geometry, we can proceed to decide what base-points must be chosen, on our line, in order that the projective function discussed above may have the same value as ordinary distance. But the choice of these base-points, when we are discussing distance in the ordinary sense, is not arbitrary, and their introduction is only a technical device. Distance, in the ordinary sense, remains a relation between *two* points, not between *four*; and it is the failure to perceive that the projective sense differs from, and cannot
+
+----
+
+.. [#efg_fn54] It follows from this, that the reduction of metrical to projective properties, even when, as in hyperbolic Geometry, the Absolute is real, is only apparent, and has a merely technical validity.

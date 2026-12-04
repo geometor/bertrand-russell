@@ -1,0 +1,8 @@
+:folio: 0010
+:page: i
+:kind: frontmatter
+
+Folio 0010 Notes (p. i)
+=======================
+
+Visually transcribed directly from scan ``0010.png`` (half-title leaf bound after title page in the Harvard copy).

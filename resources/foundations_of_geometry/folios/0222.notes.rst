@@ -1,0 +1,8 @@
+:folio: 0222
+:page: 198
+:kind: body
+
+Folio 0222 Notes (p. 198)
+=========================
+
+Verbatim first-edition transcription of printed page 198 (Cambridge University Press, 1897; Harvard College Library scan ``0222.png``, Internet Archive leaf ``n221``), aligned to unit ``ch_04/sec_03`` (§ 208).

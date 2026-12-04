@@ -1,0 +1,19 @@
+:folio: 0112
+:page: 88
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (§ 82)
+:title: Page 88 (§ 82)
+:language: en
+:kind: body
+:status: transcribed
+
+is unmeaning. On this subject I shall have more to say in Chapter III. [#efg_fn96]_
+
+**82.** This hypothesis, however, is not introduced for its own sake, but only to usher in the Helmholtzian *deus ex machina*, Mechanics. For Mechanics proves—so Erdmann confidently continues—that rigidity must hold, not merely as to ratios, in the above restricted geometrical sense, but as to absolute magnitudes (p. 62). Hence we get at last true Congruence, empirical as Mechanics is empirical, and impossible to prove apart from Mechanics. I have already criticized Helmholtz's view of the dependence of Geometry on Mechanics, and need not here speak of it at length. It is a pity that Erdmann has in no way specified the procedure by which Mechanics decides the geometrical alternatives—indeed he seems to rely on the *ipse dixit* of Helmholtz. How, if Geometry would be totally unable to discover a change in dimensions of the kind suggested, the Laws of Motion, which throughout depend on Geometry, should be able to discover it if it existed, I am wholly at a loss to understand. Uniform motion in a straight line, for example, presupposes geometrical measurement; if this measurement is mistaken, what Mechanics imagines to be uniform motion is not really such, but Mechanics can never discover the discrepancy. If the Laws of Motion had been regarded as *à priori*, Geometry might possibly have been reinforced by them; but so long as they are empirical, they presuppose geometrical measurement, and cannot therefore condition or affect it.
+
+Erdmann's conclusion, in the second chapter, is that Congruence is probable, but cannot be verified in the infinitesimal; that its truth involves the actual existence of rigid bodies (though, by the way, we know these to be, strictly speaking, non-existent), that rigid bodies are freely moveable, and do not alter their size in rotation (Helmholtz's Monodromy); that the axiom of three dimensions is certain, since small errors are impossible; and that the remaining axioms of Euclid—those of the straight line and of parallels—are approximately, if not accurately, true of our actual space (pp. 78, 83). He does not
+
+----
+
+.. [#efg_fn96] See :ref:`§§ 146–7. <efg-146>`

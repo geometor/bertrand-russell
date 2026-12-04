@@ -1,0 +1,8 @@
+:folio: 0223
+:page: 199
+:kind: body
+
+Folio 0223 Notes (p. 199)
+=========================
+
+Verbatim first-edition transcription of printed page 199 (Cambridge University Press, 1897; Harvard College Library scan ``0223.png``, Internet Archive leaf ``n222``), aligned to unit ``ch_04/sec_03, ch_04/sec_04`` (§ 209).

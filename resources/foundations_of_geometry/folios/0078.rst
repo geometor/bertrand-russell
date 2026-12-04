@@ -1,0 +1,19 @@
+:folio: 0078
+:page: 54
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 51)
+:title: Page 54 (§ 51)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER II. — CRITICAL ACCOUNT OF SOME PREVIOUS PHILOSOPHICAL THEORIES OF GEOMETRY.
+
+**51.** We have now traced the mathematical development of the theory of geometrical axioms, from the first revolt against Euclid to the present day. We may hope, therefore, to have at our command the technical knowledge required for the philosophy of the subject. The importance of Geometry, in the theories of knowledge which have arisen in the past, can scarcely be exaggerated. In Descartes, we find the whole theory of method dominated by analytical Geometry, of whose fruitfulness he was justly proud. In Spinoza, the paramount influence of Geometry is too obvious to require comment. Among mathematicians, Newton's belief in absolute space was long supreme, and is still responsible for the current formulation of the laws of motion. Against this belief on the one hand, and against Leibnitz's theory of space on the other, and not, as Caird has pointed out [#efg_fn67]_, against Hume's empiricism, was directed that keystone of the Critical Philosophy, the Kantian doctrine of space. Thus Geometry has been, throughout, of supreme importance in the theory of knowledge.
+
+But in a criticism of representative modern theories of Geometry, which is designed to be, not a history of the subject, but an introduction to, and defence of, the views of the author, it will not be necessary to discuss any more ancient theory than that of Kant. Kant's views on this subject, true or false, have so dominated subsequent thought, that whether they were
+
+----
+
+.. [#efg_fn67] *The Critical Philosophy of Kant*, Vol. I. p. 287.

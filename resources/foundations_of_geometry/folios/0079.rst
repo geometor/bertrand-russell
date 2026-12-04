@@ -1,0 +1,23 @@
+:folio: 0079
+:page: 55
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§§ 52–53)
+:title: Page 55 (§§ 52–53)
+:language: en
+:kind: body
+:status: transcribed
+
+accepted or rejected, they seemed equally potent in forming the opinions, and the manner of exposition, of almost all later writers.
+
+.. rubric:: Kant.
+
+**52.** It is not my purpose, in this chapter, to add to the voluminous literature of Kantian criticism, but only to discuss the bearing of Metageometry on the argument of the Transcendental Aesthetic, and the aspect under which this argument must be viewed in a discussion of Geometry [#efg_fn68]_. On this point several misunderstandings seem to me to have had wide prevalence, both among friends and foes, and these misunderstandings I shall endeavour, if I can, to remove.
+
+In the first place, what does Kant's doctrine mean for Geometry? Obviously not the aspect of the doctrine which has been attacked by psychologists, the "Kantian machine-shop" as James calls it—at any rate, if this can be clearly separated from the logical aspect. The question whether space is given in sensation, or whether, as Kant maintained, it is given by an intuition to which no external matter corresponds, may for the present be disregarded. If, indeed, we held the view which seems crudely to sum up the standpoint of the Critique, the view that all certain knowledge is self-knowledge, then we should be committed, if we had decided that Geometry was apodeictic, to the view that space is subjective. But even then, the psychological question could only arise when the epistemological question had been solved, and could not, therefore, be taken into account in our first investigation. The question before us is precisely the question whether, or how far, Geometry is apodeictic, and for the moment we have only to investigate this question, without fear of psychological consequences.
+
+**53.** Now on this question, as on almost all questions in the Aesthetic or the Analytic, Kant's argument is twofold. On the one hand, he says, Geometry is known to have apodeictic certainty: therefore space must be *à priori* and subjective. On the other hand, it follows, from grounds independent of
+
+----
+
+.. [#efg_fn68] For a discussion of Kant from a less purely mathematical standpoint, see Chap. IV.

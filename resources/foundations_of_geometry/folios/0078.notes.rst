@@ -1,0 +1,8 @@
+:folio: 0078
+:page: 54
+:kind: body
+
+Folio 0078 Notes (p. 54)
+========================
+
+Verbatim first-edition transcription of printed page 54 (Cambridge University Press, 1897; Harvard College Library scan ``0078.png``, Internet Archive leaf ``n77``), aligned to unit ``ch_02/sec_01_kant`` (§ 51). Carries authorial footnote(s): [67].

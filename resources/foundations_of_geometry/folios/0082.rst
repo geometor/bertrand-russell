@@ -1,0 +1,21 @@
+:folio: 0082
+:page: 58
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (p. 58)
+:title: Page 58 (p. 58)
+:language: en
+:kind: body
+:status: transcribed
+
+here, but for the fact that an enthusiastic French Kantian, M. Renouvier, has recently appealed to it, with perfect confidence, on the very question of Geometry [#efg_fn72]_. And it must be owned, with M. Renouvier, that if such judgments existed, in the Kantian sense, non-Euclidean Geometry, which makes no appeal to intuition, could have nothing to say against them. M. Renouvier's contention, therefore, forces us briefly to review the arguments against Kant's doctrine, and briefly to discuss what logical canon is to replace it.
+
+Every judgment—so modern logic contends—is both synthetic and analytic; it combines parts into a whole, and analyses a whole into parts [#efg_fn73]_. If this be so, the distinction of analysis and synthesis, whatever may be its importance in pure Logic, can have no value in Epistemology. But such a doctrine, it must be observed, allows full scope to the principle of contradiction: this criterion, since all judgments, in one aspect at least, are analytic, is applicable to all judgments alike. On the other hand, the whole which is analysed must be supposed already given, before the parts can be mutually contradictory: for only by connection in a given whole can two parts or adjectives be incompatible. Thus the principle of contradiction remains barren until we already have some judgments, and even some inference: for the parts may be regarded, to some extent, as an inference from the whole, or *vice versâ*. When once the arch of knowledge is constructed, the parts support one another, and the principle of contradiction is the keystone: but until the arch is built, the keystone remains suspended, unsupported and unsupporting, in the empty air. In other words, knowledge once existent can be analysed, but knowledge which should have to win every inch of the way against a critical scepticism, could never begin, and could never attain that circular condition in which alone it can stand.
+
+But Kant's doctrine, if true, is designed to restrain a critical scepticism even where it might be effective. Certain fundamental propositions, he says, are not deducible from logic,
+
+----
+
+.. [#efg_fn72] *Philosophie de la Règle et du Compas, Année Philosophique*, II. pp. 1–66.
+
+.. [#efg_fn73] I have stated this doctrine dogmatically, as a proof would require a whole treatise on Logic. I accept the proofs offered by Bradley and Bosanquet, to which the reader is referred.

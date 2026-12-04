@@ -1,0 +1,25 @@
+:folio: 0160
+:page: 136
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 128–129)
+:title: Page 136 (§§ 128–129)
+:language: en
+:kind: body
+:status: transcribed
+
+those who admit experience of a world of diverse but interrelated things. But this is a question which belongs to the next Chapter.
+
+What we have to do here is, not to discuss whether there is a form of externality, but whether, if there be such a form, it must possess the properties embodied in the axioms of projective Geometry. Now first of all, what do we mean by such a form?
+
+**128.** In any world in which perception presents us with various things, with discriminated and differentiated contents, there must be, in perception, at least one "principle of differentiation [#efg_fn134]_," an element, that is, by which the things presented are distinguished as various. This element, taken in isolation, and abstracted from the content which it differentiates, we may call a form of externality. That it must, when taken in isolation, appear as a form, and not as a mere diversity of material content, is, I think, fairly obvious. For a diversity of material content cannot be studied apart from that material content; what we wish to study here, on the contrary, is the bare possibility of such diversity, which forms the residuum, as I shall try to prove hereafter [#efg_fn135]_, when we abstract from any sense-perception all that is distinctive of its particular matter. This possibility, then, this principle of bare diversity, is our form of externality. How far it is necessary to assume such a form, as distinct from interrelated things, I shall consider later on [#efg_fn136]_. For the present, since space, as dealt with by Geometry, is certainly a form of this kind, we have only to ask: What properties must such a form, when studied in abstraction, necessarily possess?
+
+**129.** In the first place, externality is an essentially relative conception—nothing can be external to itself. To be external to something is to be another with some relation to that thing. Hence, when we abstract a form of externality from all material content, and study it in isolation, position will appear, of
+
+----
+
+.. [#efg_fn134] Cf. Bradley's *Logic*, p. 63. It will be seen that the sense in which I have spoken of space as a principle of differentiation is not the sense of a "principle of individuation" which Bradley objects to.
+
+.. [#efg_fn135] :ref:`Chap. IV. §§ 186–191. <efg-186>`
+
+.. [#efg_fn136] :ref:`Chap. IV. § 201 ff. <efg-201>`

@@ -1,0 +1,19 @@
+:folio: 0080
+:page: 56
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 54)
+:title: Page 56 (§ 54)
+:language: en
+:kind: body
+:status: transcribed
+
+Geometry, that space is subjective and *à priori*; therefore Geometry must have apodeictic certainty. These two arguments are not clearly distinguished in the Aesthetic, but a little analysis, I think, will disentangle them. Thus in the first edition, the first two arguments deduce, from non-geometrical grounds, the apriority of space; the third deduces the apodeictic certainty of Geometry, and maintains, conversely, that no other view can account for this certainty [#efg_fn69]_; the last two arguments only maintain that space is an intuition, not a concept. In the second edition, the double argument is clearer, the apriority of space being proved independently of Geometry in the metaphysical deduction, and deduced from the certainty of Geometry, as the only possible explanation of this, in the transcendental deduction. In the Prolegomena, the latter argument alone is used, but in the Critique both are employed.
+
+**54.** Now it must be admitted, I think, that Metageometry has destroyed the legitimacy of the argument from Geometry to space; we can no longer affirm, on purely geometrical grounds, the apodeictic certainty of Euclid. But unless Metageometry has done more than this—unless it has proved, what I believe it alone cannot prove, that Euclid has *not* apodeictic certainty—then Kant's other line of argument retains what force it may ever have had. The actual space we know, it may say, is admittedly Euclidean, and is proved, without any reference to Geometry, to be *à priori*; *hence* Euclid has apodeictic certainty, and non-Euclid stands condemned. To this it is no answer to urge, with the Metageometers, that non-Euclidean systems are *logically* self-consistent; for Kant is careful to argue that geometrical reasoning, by virtue of our intuition of space, is synthetic, and cannot, though *à priori*, be upheld by the principle of contradiction alone [#efg_fn70]_. Unless non-Euclideans can prove, what they have certainly failed to prove up to the present, that we can frame an *intuition* of non-Euclidean spaces,
+
+----
+
+.. [#efg_fn69] Cf. Vaihinger's *Commentar*, II. pp. 202, 265. Also p. 336 ff.
+
+.. [#efg_fn70] E.g. second edition, p. 39: *"So werden auch alle geometrischen Grundsätze, z. B. dass in einem Triangel zwei Seiten zusammen grösser sind als die dritte, niemals aus allgemeinen Begriffen von Linie und Triangel, sondern aus der Anschauung, und zwar à priori* mit apodiktischer Gewissheit abgeleitet."

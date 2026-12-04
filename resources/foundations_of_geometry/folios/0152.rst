@@ -1,0 +1,21 @@
+:folio: 0152
+:page: 128
+:book: foundations_of_geometry
+:unit: ch_03/sec_a3
+:section: ch_03 (§§ 116–117)
+:title: Page 128 (§§ 116–117)
+:language: en
+:kind: body
+:status: transcribed
+
+**116.** How are we to get outside this circle? The fact is that, in pure Geometry, we cannot get outside it. For space, as we shall see more fully hereafter, is nothing but relations; if, therefore, we take any spatial figure, and seek for the terms between which it is a relation, we are compelled, in Geometry, to seek these terms within space, since we have nowhere else to seek them, but we are doomed, since anything purely spatial is a mere relation, to find our terms melting away as we grasp them.
+
+Thus the relativity of space, while it is the essence of the principle of duality, at the same time renders impossible the expression of that principle, or of any other principle of pure Geometry, in a manner which shall be free from contradictions. Nevertheless, if we are to advance at all with our analysis of geometrical reasoning and with our definitions of lines and points, we must, for a while, ignore this contradiction; we must argue as though it did not exist, so as to free our science from any contradictions which are not inevitable.
+
+**117.** In accordance with this procedure, then, let us define our points as the terms of spatial relations, regarding whatever is not a point as a relation between points. What, on this view, must our points be taken to be? Obviously, if extension is mere relativity, they must be taken to contain no extension; but if they are to supply the terms for spatial relations, *e.g.* for straight lines, these relations must exhibit them as the terms of the figures they relate. In other words, since what can really be taken, without contradiction, as the term of a spatial relation, is unextended, we must take, as the term to be used in Geometry, where we cannot go outside space, the least spatial thing which Geometry can deal with, the thing which, though *in* space, *contains* no space; and this thing we define as the point [#efg_fn127]_.
+
+Neglecting, then, the fundamental contradiction in this definition, the rest of our definitions follow without difficulty.
+
+----
+
+.. [#efg_fn127] It is important to observe that this definition of the Point introduces metrical ideas. Without metrical ideas, we saw, nothing appears to give the Point precedence of the straight line, or indeed to distinguish it conceptually from the straight line. A reference to quantity is therefore inevitable in defining the Point, if the definition is to be geometrical. A non-metrical definition would have to be also non-geometrical. See :ref:`Chap. IV. §§ 196–199. <efg-196>`

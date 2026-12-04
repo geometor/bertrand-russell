@@ -1,0 +1,8 @@
+:folio: 0189
+:page: 165
+:kind: body
+
+Folio 0189 Notes (p. 165)
+=========================
+
+Verbatim first-edition transcription of printed page 165 (Cambridge University Press, 1897; Harvard College Library scan ``0189.png``, Internet Archive leaf ``n188``), aligned to unit ``ch_03/sec_b4`` (§ 164). Carries authorial footnote(s): [170], [171].

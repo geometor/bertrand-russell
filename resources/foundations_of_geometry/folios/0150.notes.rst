@@ -1,0 +1,8 @@
+:folio: 0150
+:page: 126
+:kind: body
+
+Folio 0150 Notes (p. 126)
+=========================
+
+Verbatim first-edition transcription of printed page 126 (Cambridge University Press, 1897; Harvard College Library scan ``0150.png``, Internet Archive leaf ``n149``), aligned to unit ``ch_03/sec_a2`` (§ 114). Carries authorial footnote(s): [126].

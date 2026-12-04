@@ -2,8 +2,8 @@
 :type: section
 :order: 4
 :canonical_id: III.A.4
-:folio: §123
-:folios: §123, §124, §125, §126, §127, §128, §129, §130, §131, §132, §133, §134, §135, §136, §137, §138, §139, §140
+:folio: 0156
+:folios: 0156, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169, 0170, 0171
 :page: 132
 :title: Transcendental Deduction of the Projective Axioms
 :excerpt: Deduces the projective axioms transcendentally from the general form of externality required for any experience of mutually external differentiated positions.
@@ -31,9 +31,11 @@ Transcendental Deduction of the Projective Axioms
 
 **124.** Now when we consider what is involved in such absolute qualitative equivalence, we find at once, as its most obvious prerequisite, the perfect homogeneity of space. For it is assumed that a figure can be completely defined by its internal relations, and that the external relations, which constitute its position, though they suffice to distinguish it from other figures, in no way affect its internal properties, which are regarded as qualitatively identical with those of figures with quite different external relations. If this were not the case, anything analogous to projective transformation would be impossible. For such transformation always alters the position, *i.e.* the external relations, of a figure, and could not, therefore, if figures were dependent on their relations to other figures or to empty space, be studied without reference to other figures, or to the absolute position of the original figure. We require for our principle, in short, what may be called the mutual passivity and reciprocal independence of two parts or figures of space.
 
+This passivity and this independence involve the homogeneity of space, or its equivalent, the relativity of position.
+
 .. _efg-p134:
 
-This passivity and this independence involve the homogeneity of space, or its equivalent, the relativity of position. For if the internal properties of a figure are the same, whatever its external relations may be, it follows that all parts of space are qualitatively similar, since a change of external relation is a change in the part of space occupied. It follows, also, that all position is relative and extrinsic, *i.e.*, that the position of a point, or the part of space occupied by a figure, is not, and has no effect upon, any intrinsic property of the point or figure, but is exclusively a relation to other points or figures in space, and remains without effect except where such relations are considered.
+For if the internal properties of a figure are the same, whatever its external relations may be, it follows that all parts of space are qualitatively similar, since a change of external relation is a change in the part of space occupied. It follows, also, that all position is relative and extrinsic, *i.e.*, that the position of a point, or the part of space occupied by a figure, is not, and has no effect upon, any intrinsic property of the point or figure, but is exclusively a relation to other points or figures in space, and remains without effect except where such relations are considered.
 
 .. _efg-125:
 
@@ -225,12 +227,10 @@ To sum up: Since position is relative, two positions must have *some* relation t
 
 .. [#efg_fn144] Geometrically, the axiom of the plane is, not that three points determine a figure at all, which follows from the axiom of the straight line, but that the straight line joining two casual points of the plane lies wholly in the plane. This axiom requires a projective method of constructing the plane, *i.e.* of finding all the triads of points which determine the same projective figure as the given triad. The required construction will be obtained if we can find any projective figure determined by three points, and any projective method of reaching other points which determine the same figure.
 
-   .. figure:: /_static/diagrams/efg-fig-09-p145.svg
-      :align: center
-      :alt: efg-fig-09-p145.svg
+   .. picture:: 0169.g1.svg
+      :alt: Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad O, P, Q
+      :caption: Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad :math:`O, P, Q` via :math:`p, q` and :math:`P', Q'`.
 
-      Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad :math:`O, P, Q` via :math:`p, q` and :math:`P', Q'`.
-
-   Let *O*, *P*, *Q* be the three points whose projective relation is required. Then we have given us the three straight lines *PQ*, *QO*, *OP*. Metrically, the relation between these points is made up of the area, and the magnitude of the sides and angles, of the triangle *OPQ*, just as the relation between two points is distance. But projectively, the figure is unchanged when *P* and *Q* travel along *OP* and *OQ*, or when *OP* and *OQ* turn about *O* in such a way as still to meet *PQ*. This is a result of the general principle of projective equivalence enunciated above (:ref:`§§ 108 <efg-108>`, :ref:`109 <efg-109>`). Hence the projective relation between *O*, *P*, *Q* is the same as that between *O*, *p*, *q* or *O*, *P′*, *Q′*; that is, *p*, *q* and *P′*, *Q′* lie in the plane *OPQ*. In this way, any number of points on the plane may be obtained, and by repeating the construction with fresh triads, every point of the plane can be reached. We have to prove that, when the plane is so constructed, the straight line joining any two points of the plane lies wholly in the plane.
+   Let :g:`O <0169.g1:O>`, :g:`P <0169.g1:P>`, :g:`Q <0169.g1:Q>` be the three points whose projective relation is required. Then we have given us the three straight lines :g:`PQ <0169.g1:[ P Q ]>`, :g:`QO <0169.g1:[ O Q ]>`, :g:`OP <0169.g1:[ O P ]>`. Metrically, the relation between these points is made up of the area, and the magnitude of the sides and angles, of the triangle :g:`OPQ <0169.g1:< O P Q >>`, just as the relation between two points is distance. But projectively, the figure is unchanged when :g:`P <0169.g1:P>` and :g:`Q <0169.g1:Q>` travel along :g:`OP <0169.g1:[ O P ]>` and :g:`OQ <0169.g1:[ O Q ]>`, or when :g:`OP <0169.g1:[ O P ]>` and :g:`OQ <0169.g1:[ O Q ]>` turn about :g:`O <0169.g1:O>` in such a way as still to meet :g:`PQ <0169.g1:[ P Q ]>`. This is a result of the general principle of projective equivalence enunciated above (:ref:`§§ 108 <efg-108>`, :ref:`109 <efg-109>`). Hence the projective relation between *O*, *P*, *Q* is the same as that between *O*, *p*, *q* or *O*, *P′*, *Q′*; that is, :g:`p <0169.g1:p>`, :g:`q <0169.g1:q>` and :g:`P′ <0169.g1:P1>`, :g:`Q′ <0169.g1:Q1>` lie in the plane :g:`OPQ <0169.g1:< O P Q >>`. In this way, any number of points on the plane may be obtained, and by repeating the construction with fresh triads, every point of the plane can be reached. We have to prove that, when the plane is so constructed, the straight line joining any two points of the plane lies wholly in the plane.
 
    It is evident, from the manner of construction, that any point of *PQ*, *OP*, *OQ*, *OP′* or *OQ′* lies in the plane. If we can prove that any point of *pq* lies in the plane, we shall have proved all that is required, since *pq* may be transformed, by successive repetitions of the same construction, into any straight line joining two points of the plane. But we have seen that the same plane is determined by *O*, *p*, *q* and by *O*, *P*, *Q*. The straight lines *PQ*, *pq* have, therefore, the same relation to the plane. But *PQ* lies wholly in the plane; therefore *pq* also lies wholly in the plane. Hence our axiom is proved.

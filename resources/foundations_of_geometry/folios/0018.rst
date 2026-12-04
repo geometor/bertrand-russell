@@ -1,0 +1,34 @@
+:folio: 0018
+:page: x
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. x)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. x)
+
+* **53.** Kant contends that since Geometry is apodeictic, space must be à priori and subjective, while since space is à priori and subjective, Geometry must be apodeictic — p. 55
+* **54.** Metageometry has upset the first line of argument, not the second — p. 56
+* **55.** The second may be attacked by criticizing either the distinction of synthetic and analytic judgments, or the first two arguments of the metaphysical deduction of space — p. 57
+* **56.** Modern Logic regards every judgment as both synthetic and analytic, — p. 57
+* **57.** But leaves the à priori, as that which is presupposed in the possibility of experience — p. 59
+* **58.** Kant's first two arguments as to space suffice to prove some form of externality, but not necessarily Euclidean space, a necessary condition of experience — p. 60
+* **59.** Among the successors of Kant, Herbart alone advanced the theory of Geometry, by influencing Riemann — p. 62
+* **60.** Riemann regarded space as a particular kind of manifold, i.e. wholly quantitatively — p. 63
+* **61.** He therefore unduly neglected the qualitative adjectives of space — p. 64
+* **62.** His philosophy rests on a vicious disjunction — p. 65
+* **63.** His definition of a manifold is obscure, — p. 66
+* **64.** And his definition of measurement applies only to space — p. 67
+* **65.** Though mathematically invaluable, his view of space as a manifold is philosophically misleading — p. 69
+* **66.** Helmholtz attacked Kant both on the mathematical and on the psychological side; — p. 70
+* **67.** But his criterion of apriority is changeable and often invalid; — p. 71
+* **68.** His proof that non-Euclidean spaces are imaginable is inconclusive; — p. 72
+* **69.** And his assertion of the dependence of measurement on rigid bodies, which may be taken in three senses, — p. 74
+* **70.** Is wholly false if it means that the axiom of Congruence actually asserts the existence of rigid bodies, — p. 75
+* **71.** Is untrue if it means that the necessary reference of geometrical propositions to matter renders pure Geometry empirical, — p. 76
+* **72.** And is inadequate to his conclusion if it means, what is true, that actual measurement involves approximately rigid bodies — p. 78
+* **73.** Geometry deals with an abstract matter, whose physical properties are disregarded; and Physics must presuppose Geometry — p. 80
+* **74.** Erdmann accepted the conclusions of Riemann and Helmholtz, — p. 81

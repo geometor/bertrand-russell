@@ -1,0 +1,8 @@
+:folio: 0087
+:page: 63
+:kind: body
+
+Folio 0087 Notes (p. 63)
+========================
+
+Verbatim first-edition transcription of printed page 63 (Cambridge University Press, 1897; Harvard College Library scan ``0087.png``, Internet Archive leaf ``n86``), aligned to unit ``ch_02/sec_01_kant`` (§ 60). Carries authorial footnote(s): [79], [80].

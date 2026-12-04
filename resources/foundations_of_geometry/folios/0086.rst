@@ -1,0 +1,21 @@
+:folio: 0086
+:page: 62
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 59)
+:title: Page 62 (§ 59)
+:language: en
+:kind: body
+:status: transcribed
+
+or non-Euclidean. Whatever may be true of the *psychological* scope of this argument—whose validity is here irrelevant—the *logical* scope extends, not to Euclidean space, but only to any form of externality which could exist intuitively, and permit knowledge, in beings with our laws of thought, of a world of diverse but interrelated things.
+
+Moreover externality, to render the scope of the argument wholly logical, must not be left with a sensational or intuitional meaning, though it must be supposed given in sensation or intuition. It must mean, in this argument, the fact of Otherness [#efg_fn77]_, the fact of being different from some other thing: it must involve the distinction between different things, and must be that element, in a cognitive state, which leads us to discriminate constituent parts in its object. So much, then, would appear to result from Kant's argument, that experience of diverse but interrelated things demands, as a necessary prerequisite, some sensational or intuitional element, in perception, by which we are led to attribute complexity to objects of perception [#efg_fn78]_; that this element, in its isolation may be called a form of externality; and that those properties of this form, if any such be found, which can be deduced from its mere function of rendering experience of interrelated diversity possible, are to be regarded as *à priori*. What these properties are, and how the various lines of argument here suggested converge to a single result, we shall see in Chapters III. and IV.
+
+**59.** In the philosophers who followed Kant, Metaphysics, for the most part, so predominated over Epistemology, that little was added to the theory of Geometry. What was added, came indirectly from the one philosopher who stood out against the purely ontological speculations of his time, namely *Herbart*. Herbart's actual views on Geometry, which are to be found chiefly in the first section of his *Synechologie*, are not of any great value, and have borne no great fruit in the development of the subject. But his psychological theory of space, his construction of extension out of series of points, his comparison of space with the tone and colour-series, his general preference
+
+----
+
+.. [#efg_fn77] An Otherness of substance, rather than of attribute, is here intended; an Otherness which may perhaps be called real as opposed to logical diversity.
+
+.. [#efg_fn78] This proposition will be argued at length in Chap. IV.

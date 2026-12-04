@@ -1,0 +1,46 @@
+:folio: 0022
+:page: xiv
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xiv)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xiv)
+
+* **149.** Some objections remain to be answered, concerning— — p. 154
+* **150.** (1) The comparison of volumes and of Kant's symmetrical objects — p. 154
+* **151.** (2) The measurement of time, where congruence is impossible — p. 156
+* **152.** (3) The immediate perception of spatial magnitude; and — p. 157
+* **153.** (4) The Geometry of non-congruent surfaces — p. 158
+* **154.** Free Mobility includes Helmholtz's Monodromy — p. 159
+* **155.** Free Mobility involves the relativity of space — p. 159
+* **156.** From which, reciprocally, it can be deduced — p. 160
+* **157.** Our axiom is therefore à priori in a double sense — p. 160
+
+**II. The Axiom of Dimensions.**
+
+
+* **158.** Space must have a finite integral number of dimensions — p. 161
+* **159.** But the restriction to three is empirical — p. 162
+* **160.** The general axiom follows from the relativity of position — p. 162
+* **161.** The limitation to three dimensions, unlike most empirical knowledge, is accurate and certain — p. 163
+
+**III. The Axiom of Distance.**
+
+
+* **162.** The axiom of distance corresponds, here, to that of the straight line in projective Geometry — p. 164
+* **163.** The possibility of spatial measurement involves a magnitude uniquely determined by two points, — p. 164
+* **164.** Since two points must have some relation, and the passivity of space proves this to be independent of external reference — p. 165
+* **165.** There can be only one such relation — p. 166
+* **166.** This must be measured by a curve joining the two points, — p. 166
+* **167.** And the curve must be uniquely determined by the two points — p. 167
+* **168.** Spherical Geometry contains an exception to this axiom, — p. 168
+* **169.** Which, however, is not quite equivalent to Euclid's — p. 168
+* **170.** The exception is due to the fact that two points, in spherical space, may have an external relation unaltered by motion, — p. 169
+* **171.** Which, however, being a relation of linear magnitude, presupposes the possibility of linear magnitude — p. 170
+* **172.** A relation between two points must be a line joining them — p. 170
+* **173.** Conversely, the existence of a unique line between two points can be deduced from the nature of a form of externality, — p. 171
+* **174.** And necessarily leads to distance, when quantity is applied to it — p. 172

@@ -1,0 +1,17 @@
+:folio: 0014
+:page: vi
+:book: foundations_of_geometry
+:unit: preface/sec_01
+:section: Dedication
+:title: Dedication to J. McT. E. McTaggart
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+TO
+
+JOHN McTAGGART ELLIS McTAGGART
+
+TO WHOSE DISCOURSE AND FRIENDSHIP IS OWING
+
+THE EXISTENCE OF THIS BOOK.

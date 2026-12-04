@@ -1,0 +1,15 @@
+:folio: 0154
+:page: 130
+:book: foundations_of_geometry
+:unit: ch_03/sec_a3
+:section: ch_03 (§ 120)
+:title: Page 130 (§ 120)
+:language: en
+:kind: body
+:status: transcribed
+
+is the straight line on which they lie. This gives that identity of quality for all pairs of points on the same straight line, which is required both by our projective principle and by metrical Geometry. (For only where there is identity of quality can quantity be properly applied.) If only two points are given, they cannot, without the use of quantity, be distinguished from any two other points on the same straight line; for the qualitative relation between any two such points is the same as for the original pair, and only by a difference of relation can points be distinguished from one another.
+
+But conversely, one straight line is nothing but the relation between two of its points, and all points are qualitatively alike. Hence there can be nothing to distinguish one straight line from another except the points through which it passes, and these are distinguished from other points only by the fact that it passes through them. Thus we get the reciprocal transformation: if we are given only one point, any pair of straight lines through that point is qualitatively indistinguishable from any other. This again is, on the one hand, the basis of the second part of our general projective principle, and on the other hand the condition of applying quantity, in the measurement of angles, to the departure of two intersecting straight lines.
+
+**120.** We can now see the reason for what may have hitherto seemed a somewhat arbitrary fact, namely, the necessity of *four* collinear points for anharmonic ratio. Recurring to the quadrilateral construction and the consequent introduction of number, we see that anharmonic ratio is an intrinsic projective relation of four collinear points or concurrent straight lines, such that given three terms and the relation, the fourth term can be uniquely determined by projective methods. Now consider first a pair of points. Since all straight lines are projectively equivalent, the relation between one pair of points is precisely equivalent to that between another pair. Given one point only, therefore, no projective relation, to any second point, can be assigned, which shall in any way limit our choice of the second point. Given two points, however, there is such a relation—the third point may be given collinear with the first two. This limits its position to one straight line, but

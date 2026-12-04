@@ -1,0 +1,19 @@
+:folio: 0135
+:page: 111
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (§ 99)
+:title: Page 111 (§ 99)
+:language: en
+:kind: body
+:status: transcribed
+
+in his articles. As a result of experience, every one would admit, similarity is known to be possible within the limits of observation; but the fact that this possibility extends to Ordnance maps, which deal with a spherical surface, should make us chary of inferring, from such a datum, the certainty of Euclid for large spaces. Moreover if homogeneity be empirical, Metageometry, which dispenses with it, is not necessarily in *logical* dependence upon Euclid, since homogeneity and isogeneity are *logically* separable. I shall assume, therefore, as the only contention which can be interesting to our argument, that homogeneity is regarded as *à priori*, and as logically essential to Geometry.
+
+**99.** Now we saw, in discussing Erdmann's views of the judgment of quantity, that in non-Euclidean space, as in Euclidean, a change of all spatial magnitudes, in the same ratio, would be no change at all; the ratios of all magnitudes to the space-constant would be unchanged, and the space-constant, as the ultimate standard of comparison, cannot, in any intelligible sense, be said to have any particular magnitude. The absolute magnitudes of Metageometry, therefore, are absolute only as against any other *particular* magnitude, not as against other magnitudes in general. If this were not the case, the comparative nature of the judgment of magnitude would be contradicted, and metrical Metageometry would become absurd. But as it is, the difference from Euclid consists only in this: that in Metageometry we have, while in Euclid we have not, a standard of comparison involved in the nature of our space as a whole, which we call the space-constant. We have to discuss whether the assertion of such a standard involves an undue reification of space.
+
+I do not believe that this is the case. For an undue reification of space would only arise, if we were no longer able to regard position as wholly relative, and as geometrically definable only by departure from other positions. But the relativity of position, as we have abundantly seen, is preserved by all spaces of constant curvature—in all of these, positions can only be defined, geometrically, by relations to fresh positions [#efg_fn111]_. This series of definitions may lead to an infinite regress, but it may
+
+----
+
+.. [#efg_fn111] For a full proof of this proposition, see Chap. III.

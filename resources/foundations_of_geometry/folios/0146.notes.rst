@@ -1,0 +1,8 @@
+:folio: 0146
+:page: 122
+:kind: body
+
+Folio 0146 Notes (p. 122)
+=========================
+
+Verbatim first-edition transcription of printed page 122 (Cambridge University Press, 1897; Harvard College Library scan ``0146.png``, Internet Archive leaf ``n145``), aligned to unit ``ch_03/sec_a1, ch_03/sec_a2`` (§§ 110–111). Carries authorial footnote(s): [122].

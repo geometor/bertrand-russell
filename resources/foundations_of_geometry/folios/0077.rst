@@ -1,0 +1,15 @@
+:folio: 0077
+:page: 53
+:book: foundations_of_geometry
+:unit: ch_01/sec_04
+:section: ch_01 (p. 53)
+:title: Page 53 (p. 53)
+:language: en
+:kind: body
+:status: transcribed
+
+system of Euclid; with the exception of Zöllner, for example, I know of no one who has regarded the fourth dimension as required to explain phenomena. As regards the space-constant again, though a *small* space-constant is regarded as empirically possible, it is not usually regarded as probable; and the finite space-constants, with which Metageometry is equally conversant, are not usually thought even possible, as explanations of empirical fact [#efg_fn66]_. Thus the motive has been throughout not one of fact, but one of logic. Does not this give a strong presumption, that those axioms which are retained, are retained because they are logically indispensable? If this be so, the axioms common to Euclid and Metageometry will be *à priori*, while those peculiar to Euclid will be empirical. After a criticism of some differing theories of Geometry, I shall proceed, in Chapters III. and IV., to the proof and consequences of this thesis, which will form the remainder of the present work.
+
+----
+
+.. [#efg_fn66] Cf. Helmholtz, Wiss. Abh. Vol. II. p. 640, note: *"Die Bearbeiter der Nicht-Euklidischen Geometrie (haben) deren objective Wahrheit nie behauptet."*

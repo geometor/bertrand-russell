@@ -1,0 +1,8 @@
+:folio: 0143
+:page: 119
+:kind: body
+
+Folio 0143 Notes (p. 119)
+=========================
+
+Verbatim first-edition transcription of printed page 119 (Cambridge University Press, 1897; Harvard College Library scan ``0143.png``, Internet Archive leaf ``n142``), aligned to unit ``ch_03/sec_a1`` (§§ 106–107). Carries authorial footnote(s): [119].

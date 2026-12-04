@@ -1,0 +1,25 @@
+:folio: 0206
+:page: 182
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§§ 186–187)
+:title: Page 182 (§§ 186–187)
+:language: en
+:kind: body
+:status: transcribed
+
+two functions, though often treated as coordinate and almost equivalent [#efg_fn185]_, seem to me widely different. Before we discuss the apriority of space, we must carefully distinguish, I think, between these two functions, and decide which of them we are to argue about.
+
+Now externality to the Self, it would seem, must necessarily raise the whole question of the nature and limits of the Ego, and what is more, it cannot be derived from spatial presentation, unless we give the Self a definite position in space. But things acquire a position in space only when they can appear in sense-perception; we are forced, therefore, if we adopt this view of the function of space, to regard the Self as a phenomenon presented to sense-perception. But this reduces externality to the Self to externality to the body. The body, however, is a presented object like any other, and externality of objects to it is, therefore, a special case of the mutual externality of presented things. Hence we cannot regard space as giving, primarily at any rate, externality to the Self, but only the mutual externality of the things presented to sense-perception [#efg_fn186]_.
+
+**186.** This, then, is the kind of externality we are to expect from space, and our question must be: Would the existence of diverse but interrelated things be unknowable, if there were not, in sense-perception, some form of externality? This is the crucial question, on which turns the apriority of our form, and hence of the necessary axioms of Geometry.
+
+**187.** The converse argument to mine, the argument from the spatio-temporal element in perception to a world of interrelated but diverse things, is developed at length in Bradley's Logic. It is put briefly in the following sentence (p. 44, note): "If space and time are continuous, and if all appearance must occupy some time or space—and it is not hard to support both these *theses*—we can at once proceed to the conclusion, no mere particular exists. Every phenomenon will exist in more times or spaces than one; and against that diversity will be itself an universal [#efg_fn187]_." The importance of this fact appears, when we
+
+----
+
+.. [#efg_fn185] *E.g.* by Caird, *op. cit.* Vol. I. p. 286.
+
+.. [#efg_fn186] I have no wish to deny, however, that space is essential in the subsequent distinction of Self and not-Self.
+
+.. [#efg_fn187] See also Book I. Chap II. passim; especially p. 51 ff. and pp. 70–1.

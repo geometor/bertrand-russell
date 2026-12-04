@@ -1,0 +1,23 @@
+:folio: 0214
+:page: 190
+:book: foundations_of_geometry
+:unit: ch_04/sec_02
+:section: ch_04 (§ 197)
+:title: Page 190 (§ 197)
+:language: en
+:kind: body
+:status: transcribed
+
+out of the need of terms between which spatial relations can hold. If space be more than relativity, spatial relations must involve spatial relata; but no relata appear, until we have analyzed our spatial data down to nothing. The contradictory notion of the point, as a thing in space without spatial magnitude, is the only outcome of our search for spatial relata. This *reductio ad absurdum* surely suffices, by itself, to prove the essential relativity of space.
+
+**197.** Thus Geometry is forced, since it wishes to regard space as independent, to hypostatize its abstractions, and therefore to invent a self-contradictory notion as the spatial element. A similar absurdity appears, even more obviously, in the notion of a whole of space. The antinomy may, therefore, be stated thus: Space, as we have seen throughout, must, if knowledge of it is to be possible, be mere relativity; but it must also, if *independent* knowledge of it, such as Geometry seeks, is to be possible, be something more than mere relativity, since it is divisible and has parts. But we saw, in :ref:`Chap. III., Section A (§ 133) <efg-133>` that knowledge of a form of externality must be logically independent of the particular matter filling the form. How then are we to extricate ourselves from this dilemma?
+
+The only way, I think, is, not to make Geometry dependent on Physics, which we have seen to be erroneous [#efg_fn192]_, but to give every geometrical proposition a certain reference to matter in general. And at this point an important distinction must be made. We have hitherto spoken of space as relational, and of spatial figures as relations. But space, it would seem, is rather relativity than relations—itself not a relation, it gives the bare possibility of relations between diverse things [#efg_fn193]_. As applied to a spatial figure, which can only arise by a differentiation of space, and hence by the introduction of some differentiating matter, the word relation is, perhaps, less misleading than any other; as applied to empty undifferentiated space, it seems by no means an accurate description.
+
+But a bare possibility cannot exist, or be given in sense-perception! What becomes, then, of the arguments of the
+
+----
+
+.. [#efg_fn192] See :ref:`Chapter II. § 69 ff. <efg-69>`
+
+.. [#efg_fn193] See third antinomy below, :ref:`§ 201 ff. <efg-201>`

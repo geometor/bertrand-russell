@@ -1,0 +1,8 @@
+:folio: 0043
+:page: 19
+:kind: body
+
+Folio 0043 Notes (p. 19)
+========================
+
+Verbatim first-edition transcription of printed page 19 (Cambridge University Press, 1897; Harvard College Library scan ``0043.png``, Internet Archive leaf ``n42``), aligned to unit ``ch_01/sec_02`` (§ 21). Carries authorial footnote(s): [25], [26], [27].

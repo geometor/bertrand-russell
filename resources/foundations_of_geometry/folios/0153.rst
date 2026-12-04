@@ -1,0 +1,21 @@
+:folio: 0153
+:page: 129
+:book: foundations_of_geometry
+:unit: ch_03/sec_a3
+:section: ch_03 (§§ 118–119)
+:title: Page 129 (§§ 118–119)
+:language: en
+:kind: body
+:status: transcribed
+
+The straight line is the relation between two points, and the plane is the relation between three. These definitions will be argued and defended at length in section B of this Chapter [#efg_fn128]_, where we can discuss at the same time the alternative metrical definitions; for our present purpose, it is sufficient to observe that projective Geometry, from the first, regards the straight line as determined by two points, and the plane as determined by three, from which it follows, if we take points as possible terms for spatial relations, that the straight line and the plane may be regarded as relations between two and three points respectively. If we agree on these definitions, we can proceed to discuss the fundamental principle of projective Geometry, and to analyse the axioms implicated in its truth.
+
+**118.** Projective Geometry, we have seen, does not deal with quantity, and therefore recognizes no difference where the difference is purely quantitative. Now quantitative comparison depends on a recognized identity of quality; the recognition of qualitative identity, therefore, is logically prior to quantity, and presupposed by every judgment of quantity. Hence all figures, whose differences can be exhaustively described by quantity, *i.e.* by pure measurement, must have an identity of quality, and this must be recognizable without appeal to quantity. It follows that, by defining the word quality in geometrical matters, we shall discover what sets of figures are projectively indiscernible. If our definition is correct, it ought to yield the general projective principle with which we set out.
+
+**119.** We agreed to regard points as the terms of spatial relations, and we agreed that different points could be distinguished. But we postponed the discussion of the conditions under which this distinction could be effected. This discussion will yield us the definition of quality and the proof of our general projective principle.
+
+Points, to begin with, have been defined as nothing but the terms for spatial relations. They have, therefore, no intrinsic properties; but are distinguished solely by means of their relations. Now the relation between two points, we said,
+
+----
+
+.. [#efg_fn128] :ref:`§§ 163–175. <efg-163>`

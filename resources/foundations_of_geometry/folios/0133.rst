@@ -1,0 +1,29 @@
+:folio: 0133
+:page: 109
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§ 97)
+:title: Page 109 (§ 97)
+:language: en
+:kind: body
+:status: transcribed
+
+II. They involve a reference to a fourth dimension.
+
+III. They cannot be set up without an implicit reference to Euclidean space, or to the Euclidean straight line, on which they are therefore dependent.
+
+IV. They are self-contradictory in one or more ways.
+
+The reader who has followed me in regarding these four objections as fallacious, will have no difficulty in disposing of any other critic of Metageometry, as these are the only mathematical arguments, so far as I know, ever urged against non-Euclideans [#efg_fn108]_. The logical validity of Metageometry, and the mathematical possibility of three-dimensional non-Euclidean spaces, will therefore be regarded, throughout the remainder of the work, as sufficiently established.
+
+**97.** Two other objections may, indeed, be urged against Metageometry, but these are rather of a philosophical than of a strictly mathematical import. The first of these, which has been made the base of operations by Delbœuf, applies equally to all non-Euclidean spaces. The second, which has not, so far as I know, been much employed, but yet seems to me deserving of notice, bears directly against spaces of positive curvature alone; but if it could discredit these, it might throw doubt on the method by which all alike are obtained. The two objections are:
+
+I. Space must be such as to allow of similarity, *i.e.* of the increase or diminution, in a constant ratio, of all the lines in a figure, without change of angles; whereas in non-Euclid, lines, like angles, have absolute magnitude.
+
+II. Space must be infinite, whereas spherical and elliptic spaces are finite.
+
+I will discuss the first objection in connection with Delbœuf's articles referred to above. The second, which has not, to my knowledge, been widely used in criticism, will be better deferred to Chapter III.
+
+----
+
+.. [#efg_fn108] See especially Stallo, *Concepts of Modern Physics, International Science Series*, Vol. XLII. Chaps. XIII. and XIV.; Renouvier, *"Philosophie de la règle et du compas," Année Philosophique, II.; Delbœuf, "L'ancienne et les nouvelles géométries," Revue Philosophique,* Vols. XXXVI.-XXXIX.

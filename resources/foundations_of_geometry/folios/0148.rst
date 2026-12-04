@@ -1,0 +1,23 @@
+:folio: 0148
+:page: 124
+:book: foundations_of_geometry
+:unit: ch_03/sec_a2
+:section: ch_03 (§ 113)
+:title: Page 124 (§ 113)
+:language: en
+:kind: body
+:status: transcribed
+
+construction [#efg_fn124]_. This has a double purpose: first, to define the important special case known as a harmonic range; and secondly, to afford an unambiguous and exhaustive method of assigning different numbers to different points. This last method has, again, a double purpose: first, the purpose of giving a convenient symbolism for describing and distinguishing different points, and of thus affording a means for the introduction of analysis; and secondly, of so assigning these numbers that, if they had the ordinary metrical significance, as distances from some point on the numbered straight line, they would yield –1 as the anharmonic ratio of a harmonic range, and that, if four points have the same anharmonic ratio as four others, so have the corresponding numbers. This last purpose is due to purely technical motives: it avoids the confusion with our preconceptions which would result from any other value for a harmonic range; it allows us, when metrical interpretations of projective results are desired, to make these interpretations without tedious numerical transformations, and it enables us to perform projective transformations by algebraical methods. At the same time, from the strictly projective point of view, as observed above, the numbers introduced have a purely conventional meaning; and until we pass to metrical Geometry, no reason can be shown for assigning the value –1 to a harmonic range. With this preliminary, let us see in what the quadrilateral construction consists.
+
+.. picture:: 0148.g1.svg
+   :alt: Fig. 7 (p. 124, § 113) — Collinear harmonic range a, b, c, d
+   :caption: Fig. 7 (p. 124, § 113) — Collinear harmonic range of four points :math:`a, b, c, d`.
+
+**113.** A harmonic range, in elementary Geometry, is one whose anharmonic ratio is –1, or one in which the three segments formed by the four points are in harmonic progression, or again, one in which the ratio of the two internal segments is equal to the ratio of the two external segments. If :g:`a <0148.g1:a>`, :g:`b <0148.g1:b>`, :g:`c <0148.g1:c>`, :g:`d <0148.g1:d>` be the four points, it is easily seen that these definitions are equivalent to one another: they give respectively:
+
+   :math:`\frac{ab}{bc}` / :math:`\frac{ad}{dc}` = – 1 , :math:`\frac{1}{ab}` – :math:`\frac{1}{ac}` = :math:`\frac{1}{ac}` – :math:`\frac{1}{ad}` , and :math:`\frac{ab}{bc}` = :math:`\frac{ad}{cd}` .
+
+----
+
+.. [#efg_fn124] Due to v. Staudt's *"Geometrie der Lage."*

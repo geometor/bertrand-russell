@@ -1,0 +1,8 @@
+:folio: 0221
+:page: 197
+:kind: body
+
+Folio 0221 Notes (p. 197)
+=========================
+
+Verbatim first-edition transcription of printed page 197 (Cambridge University Press, 1897; Harvard College Library scan ``0221.png``, Internet Archive leaf ``n220``), aligned to unit ``ch_04/sec_03`` (§ 207). Carries authorial footnote(s): [201].

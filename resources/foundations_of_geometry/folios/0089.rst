@@ -1,0 +1,15 @@
+:folio: 0089
+:page: 65
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 62)
+:title: Page 65 (§ 62)
+:language: en
+:kind: body
+:status: transcribed
+
+the possibility of comparison. To know whether, or by what means, comparison is possible, we must know the qualities of the things compared and of the medium in which comparison is effected; while to know that *quantitative* comparison is possible, we must know that there is a qualitative identity between the things compared, which again involves a previous qualitative knowledge. When spatial figures have once been reduced to quantity, their quality has already been neglected, as known and similar to the quality of other figures. To hope, therefore, for the qualities of space, from a comparison of its expression as pure quantity with other pure quantities, is an error natural to an analytical geometer, but an error, none the less, from which there is no return to the qualitative basis of spatial quantity.
+
+**62.** We must entirely dissent, therefore, from the disjunction which underlies Riemann's philosophy of space. Either the axioms must be consequences of general conceptions of magnitude, he thinks, or else they can only be proved by experience (p. 255). Whatever *can* be derived from general conceptions of magnitude, we may retort, cannot be an *à priori* adjective of space: for all the necessary adjectives of space are presupposed in any judgment of spatial quantity, and cannot, therefore, be consequences of such a judgment. Riemann's disjunction, accordingly, since one of its alternatives is obviously impossible, really begs the question. In formulating the axioms of metrical Geometry, our question should be: What axioms, *i.e.* what adjectives of space, must be presupposed, in order that quantitative comparison of the parts of space may be possible at all? And only when we have determined these conditions, which are *à priori* necessary to any quantitative science of space, does the second question arise: what inferences can we draw, as to space, from the observed results of this quantitative science, *i.e.* of this measurement of spatial figures? The conditions of measurement themselves, though not results of any conception of magnitude, will be *à priori*, if it can be shown that, without them, experience of externality would be impossible.
+
+After this initial protest against Riemann's general philosophical position, let us proceed to examine, in detail, his use of the notion of a manifold.

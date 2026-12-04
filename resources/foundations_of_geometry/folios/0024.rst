@@ -1,0 +1,28 @@
+:folio: 0024
+:page: xvi
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xvi)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xvi)
+
+* **194.** What are we to do with the contradictions in space? — p. 188
+* **195.** Three contradictions will be discussed in what follows — p. 188
+* **196.** (1) The antinomy of the Point proves the relativity of space, — p. 189
+* **197.** And shows that Geometry must have some reference to matter, — p. 190
+* **198.** By which means it is made to refer to spatial order, not to empty space — p. 191
+* **199.** The causal properties of matter are irrelevant to Geometry, which must regard it as composed of unextended atoms, by which points are replaced — p. 191
+* **200.** (2) The circle in defining straight lines and planes is overcome by the same reference to matter — p. 192
+* **201.** (3) The antinomy that space is relational and yet more than relational, — p. 193
+* **202.** Seems to depend on the confusion of empty space with spatial order — p. 193
+* **203.** Kant regarded empty space as the subject-matter of Geometry, — p. 194
+* **204.** But the arguments of the Aesthetic are inconclusive on this point, — p. 195
+* **205.** And are upset by the mathematical antinomies, which prove that spatial order should be the subject-matter of Geometry — p. 196
+* **206.** The apparent thinghood of space is a psychological illusion, due to the fact that spatial relations are immediately given — p. 196
+* **207.** The apparent divisibility of spatial relations is either an illusion, arising out of empty space, or the expression of the possibility of quantitatively different spatial relations — p. 197
+* **208.** Externality is not a relation, but an aspect of relations. Spatial order, owing to its reference to matter, is a real relation — p. 198
+* **209.** Conclusion — p. 199

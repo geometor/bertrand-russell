@@ -1,0 +1,8 @@
+:folio: 0218
+:page: 194
+:kind: body
+
+Folio 0218 Notes (p. 194)
+=========================
+
+Verbatim first-edition transcription of printed page 194 (Cambridge University Press, 1897; Harvard College Library scan ``0218.png``, Internet Archive leaf ``n217``), aligned to unit ``ch_04/sec_03`` (§ 203).

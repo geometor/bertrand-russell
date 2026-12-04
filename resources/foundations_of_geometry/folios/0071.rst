@@ -1,0 +1,21 @@
+:folio: 0071
+:page: 47
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 47)
+:title: Page 47 (p. 47)
+:language: en
+:kind: body
+:status: transcribed
+
+theory of continuous groups applies, but its application to Geometry has made a revolution in method, and has rendered possible, in such problems as Helmholtz's, a treatment infinitely more precise and exhaustive than any which was possible before.
+
+The general definition of a group is as follows: If we have any number of independent variables :math:`x_{1}` :math:`x_{2}`...\ :math:`x_{n}`, and any series of transformations of these into new variables—the transformations being defined by equations of specified forms, with parameters varying from one transformation to another—then the series of transformations form a *group*, if the successive application of any two is equivalent to a single member of the original series of transformations. The group is *continuous*, when we can pass, by infinitesimal gradations within the group, from any one of the transformations to any other.
+
+Now, in Geometry, the result of two successive motions or collineations of a figure can always be obtained by a single motion or collineation, and any motion or collineation can be built up of a series of infinitesimal motions or collineations. Moreover the analytical expression of either is a certain transformation of the coordinates of all the points of the figure [#efg_fn61]_. Hence the transformations determining a motion or a collineation are such as to form a continuous group. But the question of the projective equivalence of two figures, to which all projective Geometry is reducible, must always be dealt with by a collineation; and the question of the equality of two figures, to which all metrical Geometry is reducible, must always be decided by a motion such as to cause superposition; hence the whole subject of Geometry may be regarded as a theory of the continuous groups which define all possible collineations and motions.
+
+Now Sophus Lie has developed, at great length, the purely analytical theory of groups; he has therefore, by this method of formulating the problem, a very powerful weapon ready for
+
+----
+
+.. [#efg_fn61] Mathematicians of Lie's school have a habit, at first somewhat confusing, of speaking of motions of space instead of motions of bodies, as though space as a whole could move. All that is meant is, of course, the equivalent motion of the coordinate axes, *i.e.* a change of axes in the usual elementary sense.

@@ -1,0 +1,17 @@
+:folio: 0187
+:page: 163
+:book: foundations_of_geometry
+:unit: ch_03/sec_b3
+:section: ch_03 (§ 161)
+:title: Page 163 (§ 161)
+:language: en
+:kind: body
+:status: transcribed
+
+course, no changes occur except changes of mere position, *i.e.*, positions do not differ from one another in any qualitative way. (This absence of qualitative difference is the distinguishing mark of space as opposed to other manifolds, such as the colour- and tone-systems: in these, every element has a definite qualitative sensational value, whereas in space, the sensational value of a position depends wholly on its spatial relation to our own body, and is thus not intrinsic, but relative.) From the absence of qualitative differences among positions, it follows logically that positions exist only by virtue of other positions; one position differs from another just because they are two, not because of anything intrinsic in either. Position is thus defined simply and solely by relation to other positions. Any position, therefore, is completely defined when, and only when, enough such relations have been given to enable us to determine its relation to any new position, this new position being defined by the same number of relations. Now, in order that such definition may be at all possible, a finite number of relations must suffice. But every such relation constitutes a dimension. Therefore, if Geometry is to be possible, it is *à priori* necessary that space should have a finite integral number of dimensions.
+
+**161.** The limitation of the dimensions to three is, as we have seen, empirical; nevertheless, it is not liable to the inaccuracy and uncertainty which usually belong to empirical knowledge. For the alternatives which logic leaves to sense are discrete—if the dimensions are not three, they must be two or four or some other number—so that *small* errors are out of the question [#efg_fn169]_. Hence the final certainty of the axiom of three dimensions, though in part due to experience, is of quite a different order from that of (say) the law of Gravitation. In the latter, a small inaccuracy might exist and remain undetected; in the former, an error would have to be so considerable as to be utterly impossible to overlook. It follows that the certainty of our whole axiom, that the number of dimensions is three, is almost as great as that of the *à priori* element,
+
+----
+
+.. [#efg_fn169] Cf. Riemann, *Hypothesen welche der Geometrie zu Grunde liegen, Gesammelte Werke,* p. 266; also Erdmann, op. cit. p. 154.

@@ -2,8 +2,8 @@
 :type: section
 :order: 1
 :canonical_id: IV.1
-:folio: §180
-:folios: §180, §181, §182, §183, §184, §185, §186, §187, §188, §189, §190, §191, §192, §193
+:folio: 0202
+:folios: 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211
 :page: 178
 :title: Relativity of Space and the Form of Externality
 :excerpt: Explains why space as a pure form of externality is wholly relational, lacking intrinsic qualitative differences between distinct positions.
@@ -22,14 +22,16 @@ Relativity of Space and the Form of Externality
 .. _efg-180:
 
 § 180. What is the relation to experience of a form of externality in general?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------
+
+.. _efg-p178:
 
 **180.** In the present chapter, we have to discuss two questions which, though scarcely geometrical, are of fundamental importance to the theory of Geometry propounded above. The first of these questions is this: What relation can a purely logical and deductive proof, like that from the nature of a form of externality, bear to an experienced subject-matter such as space? You have merely framed a general conception, I may be told, containing space as a particular species, and you have then shown, what should have been obvious from the beginning, that this general conception contained some of the attributes of space. But what ground does this give for regarding these attributes as *à priori*? The conception Mammal has some of the attributes of a horse; but are these attributes therefore *à priori* adjectives of the horse? The answer to this obvious objection is so difficult, and involves so much general philosophy, that I have kept it for a final chapter, in order not to interrupt the argument on specially geometrical topics.
 
 .. _efg-181:
 
 § 181. This form is the class-conception, containing every possible intuition of externality; and some such intuition is necessary to experience
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p179:
 
@@ -40,7 +42,7 @@ Such, in outline, will be the argument of the first half of this chapter, and su
 .. _efg-182:
 
 § 182. What relation does this view bear to Kant's?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------
 
 .. _efg-p180:
 
@@ -49,7 +51,7 @@ Such, in outline, will be the argument of the first half of this chapter, and su
 .. _efg-183:
 
 § 183. It is less psychological, since it does not discuss whether space is given in sensation,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------
 
 **183.** In the first place, the psychological element is much larger in Kant's thesis than in mine. I shall contend, it is true, that a form of externality, if it is to do its work, must not be a mere conception or a mere inference, but must be a given element in sense-perception—not, of course, originally given in isolation, but discoverable, through analysis, by attention to the object of sense-perception [#efg_fn179]_. But Kant contended, not only that this element is given, but also that it is subjective. Space, for him, is, on the one hand, not conceptual, but on the other hand, not sensational. It forms, for him, no part of the data of sense, but is added by a subjective intuition, which he regards as not only logically, but psychologically, prior to objects in space [#efg_fn180]_.
 
@@ -62,14 +64,14 @@ That the non-sensational nature of space is no essential part of Kant's *logical
 .. _efg-184:
 
 § 184. And maintains that not only space, but any form of externality which renders experience possible, must be given in sense-perception
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------------------------
 
 **184.** We have a right, therefore, in an epistemological inquiry, to neglect Kant's psychological teaching—in so far, at any rate, as it distinguishes spatial intuition from sensation—and attend rather to the logical aspect alone. That part of his psychological teaching, which maintains that space is not a mere conception, is, with certain limitations, sufficiently evident as applied to actual space; but for us, it must be transformed into a much more difficult thesis, namely, that *no* form of externality, which renders experience of diversity in relation possible, can be merely conceptual. This question, to which we must return later, is no longer psychological, but belongs wholly to Epistemology.
 
 .. _efg-185:
 
 § 185. Externality should mean, not externality to the Self, but the mutual externality of presented things
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------
 
 **185.** What, then, remains the kernel, for our purposes, of Kant's first argument for the apriority of space? His argument, in the form in which he gave it, is concerned with the eccentric projection of sensations. In order that I may refer sensations, he says, to something outside myself, I must already have the subjective space-form in the mind. In this shape, as Vaihinger points out (*Commentar*, II. pp. 69, 165), the argument rests on a *petitio principii*, for only if sensations are necessarily non-spatial does their projection demand a subjective space-form. But, further, is the logical apriority of space concerned with the externality of things to ourselves?
 
@@ -82,14 +84,14 @@ Now externality to the Self, it would seem, must necessarily raise the whole que
 .. _efg-186:
 
 § 186. Would this be unknowable without a given form of externality?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------
 
 **186.** This, then, is the kind of externality we are to expect from space, and our question must be: Would the existence of diverse but interrelated things be unknowable, if there were not, in sense-perception, some form of externality? This is the crucial question, on which turns the apriority of our form, and hence of the necessary axioms of Geometry.
 
 .. _efg-187:
 
 § 187. Bradley has proved that space and time preclude the existence of mere particulars,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------
 
 .. _efg-p183:
 
@@ -98,7 +100,7 @@ Now externality to the Self, it would seem, must necessarily raise the whole que
 .. _efg-188:
 
 § 188. And that knowledge requires the This to be neither simple nor self-subsistent
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------
 
 .. _efg-p184:
 
@@ -107,7 +109,7 @@ Now externality to the Self, it would seem, must necessarily raise the whole que
 .. _efg-189:
 
 § 189. To prove that experience requires a form of externality, I assume that all knowledge requires the recognition of identity in difference
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------------------------------------------------------
 
 **189.** The essence of my contention is that, if experience is to be possible, every sensational *This* must, when attended to, be found, on the one hand, resolvable into *Thises*, and on the other hand dependent, for some of its adjectives, on external reference. The second of these theses follows from the first, for if we take one of the *Thises* contained in the first *This*, we get a new *This* necessarily related to the other *Thises* which make up the original *This*. I may, therefore, confine myself to the first proposition, which affirms that the object of perception must contain a diversity, not only of conceptual content, but of existence, and that this can only be known if sense-perception contains, as an element, some form of externality.
 
@@ -116,7 +118,7 @@ My premiss, in this argument, is that all knowledge involves a recognition of di
 .. _efg-190:
 
 § 190. Such recognition involves time
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------
 
 .. _efg-p185:
 
@@ -125,7 +127,7 @@ My premiss, in this argument, is that all knowledge involves a recognition of di
 .. _efg-191:
 
 § 191. And some other form giving simultaneous diversity
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------
 
 **191.** But we have derived, from all this, no ground for affirming a multiplicity of real things, or a form of externality of more than one dimension, which, we saw, was necessary for the truth of two out of our three axioms. This brings us to the question: Have we enough, with time alone as a form of externality, for the possibility of knowledge?
 
@@ -140,7 +142,7 @@ This argument may be briefly summed up, by assuming the doctrine of Bradley, tha
 .. _efg-192:
 
 § 192. The above argument has not deduced sense-perception from the categories, but has shown the former, unless it contains a certain element, to be unintelligible to the latter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **192.** The above argument, I hope, has explained why I hold it possible to deduce, from a mere conception like that of a form of externality, the logical apriority of certain axioms as to experienced space. The Kantian argument—which was correct, if our reasoning has been sound, in asserting that real diversity, in our actual world, could only be known by the help of space—was only mistaken, so far as its purely logical scope extends, in overlooking the possibility of other forms of externality, which could, if they existed, perform the same task with equal efficiency. In so far as space differs, therefore, from these other conceptions of possible intuitional forms, it is a mere experienced fact, while in so far as its properties are those which all such forms must have, it is *à priori* necessary to the possibility of experience.
 
@@ -151,7 +153,7 @@ I cannot hope, however, that no difficulty will remain, for the reader, in such 
 .. _efg-193:
 
 § 193. How to account for the realization of this element, is a question for metaphysics
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------
 
 **193.** How we are to account for the fortunate realization of these requirements—whether by a pre-established harmony, by Darwinian adaptation to our environment, by the subjectivity of the necessary element in sense-perception, or by a fundamental identity and unity between ourselves and the rest of reality—is a further question, belonging rather to metaphysics than to our present line of argument. The *à priori*, we have said throughout, is that which is necessary for the possibility of experience, and in this we have a purely logical criterion, giving results which only Logic and Epistemology can prove or disprove. What is subjective in experience, on the contrary, is primarily a question for psychology, and should be decided on psychological grounds alone. When these two questions have been separately answered, but not till then, we may frame theories as to the connection of the *à priori* and the subjective; to allow such theories to influence our decision, on either of the two previous questions, is liable, surely, to confuse the issue, and prevent a clear discrimination between fundamentally different points of view.
 

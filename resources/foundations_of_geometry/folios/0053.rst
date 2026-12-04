@@ -1,0 +1,25 @@
+:folio: 0053
+:page: 29
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 32)
+:title: Page 29 (§ 32)
+:language: en
+:kind: body
+:status: transcribed
+
+The projective formula for angles, in Euclidean Geometry, was first obtained by Laguerre, in 1853. This formula had, however, a perfectly Euclidean character, and it was left for Cayley to generalize it so as to include both angles and distances in Euclidean and non-Euclidean systems alike [#efg_fn38]_.
+
+*Cayley* was, to the last, a staunch supporter of Euclidean *space*, though he believed that non-Euclidean *Geometries* could be applied, within Euclidean space, by a change in the definition of distance [#efg_fn39]_. He has thus, in spite of his Euclidean orthodoxy, provided the believers in the possibility of non-Euclidean spaces with one of their most powerful weapons. In his "Sixth Memoir upon Quantics" (1859), he set himself the task of "establishing the notion of distance upon purely descriptive principles." He showed that, with the ordinary notion of distance, it can be rendered projective by reference to the circular points and the line at infinity, and that the same is true of angles [#efg_fn40]_. Not content with this, he suggested a new definition of distance, as the inverse sine or cosine of a certain function of the coordinates; with this definition, the properties usually known as metrical become projective properties, having reference to a certain conic, called by Cayley the Absolute. (The circular points are, analytically, a degenerate conic, so that ordinary Geometry forms a particular case of the above.) He proves that, when the Absolute is an *imaginary* conic, the Geometry so obtained for two dimensions is spherical Geometry. The correspondence with Lobatchewsky, in the case where the Absolute is *real*, is not worked out: indeed there is, throughout, no evidence of acquaintance with non-Euclidean systems. The importance of the memoir, to Cayley, lies entirely in its proof that metrical is only a branch of descriptive Geometry.
+
+**32.** The connection of Cayley's Theory of Distance with Metageometry was first pointed out by Klein [#efg_fn41]_. Klein showed in detail that, if the Absolute be real, we get Lobatchewsky's
+
+----
+
+.. [#efg_fn38] See Klein, *Nicht-Euklid*, I. p. 47 ff., and the references there given.
+
+.. [#efg_fn39] See quotation below, from his British Association Address.
+
+.. [#efg_fn40] Compare the opening sentence, due to Cayley, of Salmon's Higher Plane Curves.
+
+.. [#efg_fn41] V. *Nicht-Euklid*, I. Chaps. I. and II.

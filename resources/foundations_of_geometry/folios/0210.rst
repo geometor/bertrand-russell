@@ -1,0 +1,17 @@
+:folio: 0210
+:page: 186
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§ 192)
+:title: Page 186 (§ 192)
+:language: en
+:kind: body
+:status: transcribed
+
+Hence we require also the possibility of a diversity of simultaneously existing things, not merely of successive adjectives; and this, we have seen, cannot be given by time alone, but only by a form of externality for simultaneous parts of one presentation. We could never, in other words, infer the existence of diverse but interrelated things, unless the object of sense-perception could have substantival complexity, and for such complexity we require a form of externality other than time. Such a form, moreover, as was shown in :ref:`Chapter III., Section A (§ 135) <efg-135>`, can only fulfil its functions if it has more than one dimension. In our actual world, this form is given by space; in any world, knowable to beings with our laws of thought, some such form, as we have now seen, must be given in sense-perception.
+
+This argument may be briefly summed up, by assuming the doctrine of Bradley, that all knowledge is obtained by inference from the *This* of sense-perception. For, if this be so, the *This*—in order that inference, which depends on identity in difference, may be possible at all—must itself be complex, and must, on analysis, reveal adjectives having a reference beyond itself. But this, as was shown above, can only happen by means of a form of externality. This establishes the à priori axioms of Geometry, as necessarily having existential import and validity in any intelligible world.
+
+**192.** The above argument, I hope, has explained why I hold it possible to deduce, from a mere conception like that of a form of externality, the logical apriority of certain axioms as to experienced space. The Kantian argument—which was correct, if our reasoning has been sound, in asserting that real diversity, in our actual world, could only be known by the help of space—was only mistaken, so far as its purely logical scope extends, in overlooking the possibility of other forms of externality, which could, if they existed, perform the same task with equal efficiency. In so far as space differs, therefore, from these other conceptions of possible intuitional forms, it is a mere experienced fact, while in so far as its properties are those which all such forms must have, it is *à priori* necessary to the possibility of experience.
+
+I cannot hope, however, that no difficulty will remain, for

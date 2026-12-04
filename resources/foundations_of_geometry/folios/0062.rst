@@ -1,0 +1,17 @@
+:folio: 0062
+:page: 38
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 39)
+:title: Page 38 (§ 39)
+:language: en
+:kind: body
+:status: transcribed
+
+hyperbolic or spherical measure of distance for the corresponding points of Euclidean space.
+
+**39.** On the whole, then, a modification of Sir R. Ball's view, which is practically a generalized statement of Beltrami's method, seems the most tenable. He imagines what, with Grassmann, he calls a Content, *i.e.* a perfectly general three-dimensional manifold, and then correlates its elements, one by one, with points in Euclidean space. Thus every element of the Content acquires, as its coordinates, the ordinary Euclidean coordinates of the corresponding point in Euclidean space. By means of this correlation, our calculations, though they refer to the Content, are carried on, as in Beltrami's Saggio, in ordinary Euclidean space. Thus the confusion disappears, but with it, the supposed Euclidean interpretation also disappears. Sir R. Ball's Content, if it is to be a space at all, must be a space radically different from Euclid's [#efg_fn55]_; to speak, as Klein does, of ordinary planes with hyperbolic or elliptic measures of distance, is either to incur a contradiction, or to forego any metrical meaning of distance. Instead of ordinary planes, we have surfaces like Beltrami's, of constant measure of curvature; instead of Euclid's space, we have hyperbolic or spherical space. At the same time, it remains true that we can, by Klein's method, give a Euclidean meaning to every symbolic proposition in non-Euclidean Geometry. For by substituting, for distance, the logarithm above alluded to, we obtain, from the non-Euclidean result, a result which follows from the ordinary Euclidean axioms. This correspondence removes, once for all, the possibility of a lurking contradiction in Metageometry, since, to a proposition in the one, corresponds one and only one proposition in the other, and contradictory results in one system, therefore, would correspond to contradictory results in the other. Hence Metageometry cannot lead to contradictions, unless Euclidean Geometry, at the same moment, leads to corresponding contradictions. Thus the Euclidean plane with hyperbolic or elliptic measure of distance, though either contradictory or not metrical
+
+----
+
+.. [#efg_fn55] Sir R. Ball does not regard his non-Euclidean content as a possible space (*v. op. cit.* p. 151). In this important point I disagree with his interpretation, holding such a content to be a space as possible, *à priori*, as Euclid's, and perhaps actually true within the margin due to errors of observation.

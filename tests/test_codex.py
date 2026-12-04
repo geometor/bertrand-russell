@@ -18,7 +18,7 @@ from geometor.bertrand_russell import (
 )
 from geometor.bertrand_russell.commentary import EFG_APPARATUS, POM_APPARATUS
 from geometor.bertrand_russell.compile_codex import EFG_CHAPTER_SPECS, POM_CHAPTER_SPECS
-from geometor.bertrand_russell.diagrams import DIAGRAM_SPECS
+from geometor.bertrand_russell.diagrams import DIAGRAM_SPECS, FOLIO_DIAGRAM_SPECS
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DOCSRC = REPO_ROOT / "docsrc"
@@ -27,7 +27,7 @@ DOCSRC = REPO_ROOT / "docsrc"
 def _strip_rst_inline_markup(text: str) -> str:
     """Normalize compiled RST text to plain prose for verbatim substring comparison."""
     s = text
-    s = re.sub(r":(?:ref|cite|person|term):`([^`<]+?)\s*<[^>]+>`", r"\1", s)
+    s = re.sub(r":(?:ref|cite|person|term|g|eq|just):`([^`<]+?)\s*<[^>]+>`", r"\1", s)
     s = re.sub(r"\s*\[#[A-Za-z0-9_]+\]_", "", s)
     s = s.replace(r"\ ", "")
     s = s.replace("**", "").replace("*", "").replace("$", "")
@@ -36,7 +36,7 @@ def _strip_rst_inline_markup(text: str) -> str:
 
 def test_package_version_and_source_checksums() -> None:
     """All archived 1897 and 1903 primary source files match SHA-256 checksums and byte counts."""
-    assert __version__ == "0.1.4"
+    assert __version__ == "0.2.0"
     manifest = load_sources_manifest(REPO_ROOT)
     assert len(manifest.get("works", [])) == 2
     verification = verify_source_checksums(REPO_ROOT)
@@ -178,24 +178,34 @@ def test_verbatim_passages_and_concordance_excerpts() -> None:
 
 
 def test_svg_diagrams_well_formed_and_embedded() -> None:
-    """All 9 analytical SVG diagrams parse as valid XML/SVG and are embedded in Codex II."""
+    """All 9 calibrated .euclid-graphic SVGs parse cleanly and are co-located/embedded in Codex II."""
     diag_dir = DOCSRC / "_static" / "diagrams"
     assert len(DIAGRAM_SPECS) == 9
+    assert len(FOLIO_DIAGRAM_SPECS) == 9
 
+    efg_dir = DOCSRC / "foundations_of_geometry"
     efg_all_rst = "\n".join(
         p.read_text(encoding="utf-8")
-        for p in sorted((DOCSRC / "foundations_of_geometry").rglob("*/index.rst"))
+        for p in sorted(efg_dir.rglob("*/index.rst"))
     )
+    colocated_svgs = {p.name: p for p in efg_dir.rglob("*.g1.svg")}
 
-    for svg_name, _builder_fn in DIAGRAM_SPECS.values():
-        svg_path = diag_dir / svg_name
-        assert svg_path.is_file(), f"Missing diagram SVG: {svg_path}"
-        raw_svg = svg_path.read_text(encoding="utf-8")
+    for fid, (folio_svg, static_svg, _builder_fn) in FOLIO_DIAGRAM_SPECS.items():
+        # Verify static mirror
+        static_path = diag_dir / static_svg
+        assert static_path.is_file(), f"Missing static diagram SVG: {static_path}"
+        # Verify co-located unit SVG synced from resources/foundations_of_geometry/folios/
+        assert folio_svg in colocated_svgs, f"Missing co-located SVG {folio_svg} under docsrc/"
+        raw_svg = colocated_svgs[folio_svg].read_text(encoding="utf-8")
         assert len(raw_svg) > 400
+        assert "<script" not in raw_svg.lower()
         root = ET.fromstring(raw_svg)
         assert root.tag.endswith("svg")
         assert root.attrib.get("viewBox")
-        assert f"/_static/diagrams/{svg_name}" in efg_all_rst, f"SVG {svg_name} not referenced in EFG"
+        assert "euclid-graphic" in root.attrib.get("class", "")
+        assert root.attrib.get("data-coord-space") == "pixel"
+        assert root.attrib.get("data-folio") == fid
+        assert f".. picture:: {folio_svg}" in efg_all_rst, f"SVG {folio_svg} not embedded via .. picture::"
 
 
 def test_concordance_queries_and_apparatus_role_integrity() -> None:

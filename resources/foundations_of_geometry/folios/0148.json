@@ -1,0 +1,28 @@
+{
+  "folio": "0148",
+  "page": "124",
+  "leaf": 147,
+  "kind": "body",
+  "unit": "ch_03/sec_a2",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n147/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0148.g1.png",
+      "svg_file": "0148.g1.svg",
+      "svg": "0148.g1.svg",
+      "bbox": [
+        398,
+        1589,
+        944,
+        100
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 7 (p. 124, \u00a7 113) \u2014 Collinear harmonic range of four points :math:`a, b, c, d`.",
+      "alt": "Fig. 7 (p. 124, \u00a7 113) \u2014 Collinear harmonic range a, b, c, d"
+    }
+  ]
+}

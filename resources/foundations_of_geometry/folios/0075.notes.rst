@@ -1,0 +1,8 @@
+:folio: 0075
+:page: 51
+:kind: body
+
+Folio 0075 Notes (p. 51)
+========================
+
+Verbatim first-edition transcription of printed page 51 (Cambridge University Press, 1897; Harvard College Library scan ``0075.png``, Internet Archive leaf ``n74``), aligned to unit ``ch_01/sec_04`` (§ 48).

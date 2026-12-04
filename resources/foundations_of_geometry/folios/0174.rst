@@ -1,0 +1,23 @@
+:folio: 0174
+:page: 150
+:book: foundations_of_geometry
+:unit: ch_03/sec_b1, ch_03/sec_b2
+:section: ch_03 (§ 144)
+:title: Page 150 (§ 144)
+:language: en
+:kind: body
+:status: transcribed
+
+reduces itself to a definition of spatial equality, for, as soon as we have this last, we can compare two spatial magnitudes by dividing each into a number of equal units, and counting the number of such units in each [#efg_fn149]_. The ratio of the number of units is, of course, the ratio of the two magnitudes.
+
+**144.** We require, then, at the very outset, some criterion of spatial equality: without such a criterion metrical Geometry would become wholly impossible. It might appear, at first sight, as though this need not be an axiom, but might be a mere definition. In part this is true, but not wholly. The part which is merely a definition is given in Euclid's eighth axiom: "Magnitudes which exactly coincide are equal." But this gives a sufficient criterion only when the magnitudes to be compared already occupy the same position. When, as will normally be the case, the two spatial magnitudes are external to one another—as, indeed, must be the case, if they are distinct, and not whole and part—the two magnitudes can only be made to coincide by a motion of one or both of them. In order, therefore, that our definition of spatial magnitude may give unambiguous results, coincidence when superposed, if it can ever occur, must occur always, whatever path be pursued in bringing it about. Hence, if mere motion could alter shapes, our criterion of equality would break down. It follows that the application of the conception of magnitude to figures in space involves the following axiom [#efg_fn150]_\ : *Spatial magnitudes can be moved from place to place without distortion*; or, as it may be put, *Shapes do not in any way depend upon absolute position in space*.
+
+The above axiom is the axiom of Free Mobility [#efg_fn151]_. I propose to prove (1) that the denial of this axiom would involve logical and philosophical absurdities, so that it must be classed as
+
+----
+
+.. [#efg_fn149] Strictly speaking, this method is only applicable where the two magnitudes are commensurable. But if we take infinite divisibility rigidly, the units can theoretically be taken so small as to obtain any required degree of approximation. The difficulty is the universal one of applying to continua the essentially discrete conception of number.
+
+.. [#efg_fn150] Cf. Erdmann, op. cit. p. 50.
+
+.. [#efg_fn151] Also called the axiom of congruence. I have taken congruence to be the *definition* of spatial equality by superposition, and shall therefore generally speak of the *axiom* as Free Mobility.

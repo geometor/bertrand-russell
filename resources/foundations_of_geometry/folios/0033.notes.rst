@@ -1,0 +1,8 @@
+:folio: 0033
+:page: 9
+:kind: body
+
+Folio 0033 Notes (p. 9)
+=======================
+
+Verbatim first-edition transcription of printed page 9 (Cambridge University Press, 1897; Harvard College Library scan ``0033.png``, Internet Archive leaf ``n32``), aligned to unit ``ch_01/sec_01`` (p. 9). Carries authorial footnote(s): [7].

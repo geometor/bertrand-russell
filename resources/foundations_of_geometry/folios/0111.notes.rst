@@ -1,0 +1,8 @@
+:folio: 0111
+:page: 87
+:kind: body
+
+Folio 0111 Notes (p. 87)
+========================
+
+Verbatim first-edition transcription of printed page 87 (Cambridge University Press, 1897; Harvard College Library scan ``0111.png``, Internet Archive leaf ``n110``), aligned to unit ``ch_02/sec_04_erdmann`` (p. 87).

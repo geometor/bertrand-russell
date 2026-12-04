@@ -1,0 +1,19 @@
+:folio: 0039
+:page: 15
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 19)
+:title: Page 15 (§ 19)
+:language: en
+:kind: body
+:status: transcribed
+
+steps in the classification of the species space. The axioms of Geometry, like the marks of a scholastic definition, appear as successive determinations of class-conceptions, ending with Euclidean space. We have thus, from the analytical point of view, about as logical and precise a formulation as can be desired—a formulation in which, from its classificatory character, we seem certain of having nothing superfluous or redundant, and obtain the axioms explicitly in the most desirable form, namely as adjectives of the conception of space. At the same time, it is a pity that Riemann, in accordance with the metrical bias of his time, regarded space as primarily a magnitude [#efg_fn18]_, or assemblage of magnitudes, in which the main problem consists in assigning quantities to the different elements or points, without regard to the qualitative nature of the quantities assigned. Considerable obscurity thus arises as to the whole nature of magnitude [#efg_fn19]_. This view of Geometry underlies the definition of the manifold, as the general conception of which space forms a special case. This definition, which is not very clear, may be rendered as follows.
+
+**19.** Conceptions of magnitude, according to Riemann, are possible there only, where we have a general conception, capable of various determinations (*Bestimmungsweisen*). The various determinations of such a conception together form a *manifold*, which is continuous or discrete, according as the passage from one determination to another is continuous or discrete. Particular bits of a manifold, or quanta, can be compared by counting when discrete, and by measurement when continuous. "Measurement consists in a superposition of the magnitudes to be compared. If this be absent, magnitudes can only be compared when one is part of another, and then only the more or less, not the how much, can be decided" (p. 256). We thus reach the general conception of a manifold of several dimensions, of which space and colours are mentioned as special cases.
+
+----
+
+.. [#efg_fn18] Compare Erdmann's *"Grössenbegriff vom Raum."*
+
+.. [#efg_fn19] Compare Veronese, op. cit. p. 642: *"Riemann ist in seiner Definition des Begriffs Grösse dunkel."* See also Veronese's whole following criticism.

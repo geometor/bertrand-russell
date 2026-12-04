@@ -1,0 +1,8 @@
+:folio: 0065
+:page: 41
+:kind: body
+
+Folio 0065 Notes (p. 41)
+========================
+
+Verbatim first-edition transcription of printed page 41 (Cambridge University Press, 1897; Harvard College Library scan ``0065.png``, Internet Archive leaf ``n64``), aligned to unit ``ch_01/sec_03`` (§ 41). Contains calibrated geometric figure ``0065.g1.svg`` (cropped from ``0065.g1.png``, bbox ``[1180, 496, 264, 247]``). Carries authorial footnote(s): [59].

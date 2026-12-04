@@ -1,0 +1,8 @@
+:folio: 0036
+:page: 12
+:kind: body
+
+Folio 0036 Notes (p. 12)
+========================
+
+Verbatim first-edition transcription of printed page 12 (Cambridge University Press, 1897; Harvard College Library scan ``0036.png``, Internet Archive leaf ``n35``), aligned to unit ``ch_01/sec_01`` (§ 15). Carries authorial footnote(s): [13], [14].

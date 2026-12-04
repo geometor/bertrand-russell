@@ -1,0 +1,8 @@
+:folio: 0029
+:page: 5
+:kind: body
+
+Folio 0029 Notes (p. 5)
+=======================
+
+Verbatim first-edition transcription of printed page 5 (Cambridge University Press, 1897; Harvard College Library scan ``0029.png``, Internet Archive leaf ``n28``), aligned to unit ``introduction/sec_02, introduction/sec_03`` (§§ 8–9). Carries authorial footnote(s): [2], [3].

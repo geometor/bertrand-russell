@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Chapter IV: Philosophical Consequences — Chapter Summary
-:layout: book
 
 .. _efg-ch_04-chapter-summary:
 

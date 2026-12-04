@@ -1,0 +1,19 @@
+:folio: 0142
+:page: 118
+:book: foundations_of_geometry
+:unit: ch_03/sec_a1
+:section: ch_03 (§§ 104–105)
+:title: Page 118 (§§ 104–105)
+:language: en
+:kind: body
+:status: transcribed
+
+any geometrical reasoning: and this expectation, I hope, will not be disappointed. Projective Geometry, in so far as it deals only with the properties common to all spaces, will be found, if I am not mistaken, to be wholly *à priori*, to take nothing from experience, and to have, like Arithmetic, a creature of the pure intellect for its object. If this be so, it is that branch of pure mathematics which Grassmann, in his *Ausdehnungslehre* of 1844, felt to be possible, and endeavoured, in a brilliant failure, to construct without any appeal to the space of intuition.
+
+**104.** But unfortunately, the task of discovering the axioms of projective Geometry is far from easy. They have, as yet, found no Riemann or Helmholtz to formulate them philosophically. Many geometers have constructed systems, which they intended to be, and which, with sufficient care in interpretation, really are, free from metrical presuppositions. But these presuppositions are so rooted in all the very elements of Geometry, that the task of eliminating them demands a reconstruction of the whole geometrical edifice. Thus Euclid, for example, deals, from the start, with spatial equality—he employs the circle, which is necessarily defined by means of equality, and he bases all his later propositions on the congruence of triangles as discussed in Book I. [#efg_fn118]_ Before we can use any elementary proposition of Euclid, therefore, even if this expresses a projective property, we have to prove that the property in question can be deduced by projective methods. This has not, in general, been done by projective geometers, who have too often assumed, for example, that the quadrilateral construction—by which, as we saw in Chap. I., they introduce projective coordinates—or anharmonic ratio, which is *primâ facie* metrical, could be satisfactorily established on their principles. Both these assumptions, however, can be justified, and we may admit, therefore, that the claims of projective Geometry to logical independence of measurement or congruence are valid. Let us see, then, how it proceeds.
+
+**105.** In the first place, it is important to realize that
+
+----
+
+.. [#efg_fn118] Cf. Cremona, *Projective Geometry* (Clarendon Press, 2nd ed. 1893) p. 50: "Most of the propositions in Euclid's Elements are metrical, and it is not easy to find among them an example of a purely descriptive theorem."

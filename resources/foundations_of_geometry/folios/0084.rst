@@ -1,0 +1,15 @@
+:folio: 0084
+:page: 60
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 58)
+:title: Page 60 (§ 58)
+:language: en
+:kind: body
+:status: transcribed
+
+retain the term synthetic, we can retain the term *à priori*, for those assumptions, or those postulates, from which alone the possibility of experience follows. Whatever can be deduced from these postulates, without the aid of the matter of experience, will also, of course, be *à priori*. From the standpoint of general logic, the laws of thought and the categories, with the indispensable conditions of their applicability, will be alone *à priori*; but from the standpoint of any special science, we may call *à priori* whatever renders possible the experience which forms the subject-matter of our science. In Geometry, to particularize, we may call *à priori* whatever renders possible experience of externality as such.
+
+It is to be observed that this use of the term is at once more rationalistic and less precise than that of Kant. Kant would seem to have supposed himself immediately aware, by inspection, that some knowledge was apodeictic, and its subject-matter, therefore, *à priori*\ : but he did not always deduce its apriority from any further principle. Here, however, it is to be shown, before admitting apriority, that the falsehood of the judgment in question would not be effected by a mere change in the *matter* of experience, but only by a change which should render some branch of experience formally impossible, *i.e.* inaccessible to our methods of cognition. The above use is also less precise, for it varies according to the specialization of the experience we are assuming possible, and with every progress of knowledge some new connection is perceived, two previously isolated judgments are brought into logical relation, and the *à priori* may thus, at any moment, enlarge its sphere, as more is found deducible from fundamental postulates.
+
+**58.** (2) *Kant's arguments for the apriority of space.* Having now discussed the logical canon to be used as regards the *à priori*, we may proceed to test Kant's arguments as regards space. The argument from Geometry, as remarked above, is upset by Metageometry, at least so far as those properties are concerned, which belong to Euclid but not to non-Euclidean spaces; as regards the common properties of both kinds of space, we cannot decide on their apriority till we have discussed the consequences of denying them, which will be done in Chapter III. As regards the two arguments

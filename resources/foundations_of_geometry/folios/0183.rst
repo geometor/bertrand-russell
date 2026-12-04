@@ -1,0 +1,19 @@
+:folio: 0183
+:page: 159
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§§ 154–155)
+:title: Page 159 (§§ 154–155)
+:language: en
+:kind: body
+:status: transcribed
+
+Geometry, more impossible than this Geometry on the egg? The answer is obvious. The Geometry of non-congruent surfaces is *only* possible by the use of infinitesimals, and in the infinitesimal all surfaces become plane. The fundamental formula, that for the length of an infinitesimal arc, is only obtained on the assumption that such an arc may be treated as a straight line, and that Euclidean Plane Geometry may be applied in the immediate neighbourhood of any point. If we had not our Euclidean measure, which could be moved without distortion, we should have no method of comparing small arcs in different places, and the Geometry of non-congruent surfaces would break down. Thus the axiom of Free Mobility, as regards three-dimensional space, is necessarily implied and presupposed in the Geometry of non-congruent surfaces; the possibility of the latter, therefore, is a dependent and derivative possibility, and can form no argument against the *à priori* necessity of congruence as the test of equality.
+
+**154.** It is to be observed that the axiom of Free Mobility, as I have enunciated it, includes also the axiom to which Helmholtz gives the name of Monodromy. This asserts that a body does not alter its dimensions in consequence of a complete revolution through four right angles, but occupies at the end the same position as at the beginning. The supposed mathematical necessity of making a separate axiom of this property of space has been disproved by Sophus Lie (v. :ref:`Chap. I. § 45 <efg-45>`); philosophically, it is plainly a particular case of Free Mobility [#efg_fn161]_, and indeed a particularly obvious case, for a translation really does make some change in a body, namely, a change in position, but a rotation through four right angles may be supposed to have been performed any number of times without appearing in the result, and the absurdity of ascribing to space the power of making bodies grow in the process is palpable; everything that was said above on congruence in general applies with even greater evidence to this special case.
+
+**155.** The axiom of Free Mobility involves, if it is to be true, the homogeneity of space, or the complete relativity of
+
+----
+
+.. [#efg_fn161] As is Helmholtz's other axiom, that the possibility of superposition is independent of the course pursued in bringing it about.

@@ -1,0 +1,15 @@
+:folio: 0083
+:page: 59
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 57)
+:title: Page 59 (§ 57)
+:language: en
+:kind: body
+:status: transcribed
+
+*i.e.* their contradictories are not self-contradictory; they combine a subject and predicate which cannot, in any purely logical way, be shewn to have any connection, and yet these judgments have apodeictic certainty. But concerning such judgments, Kant is generally careful not to rely upon the mere subjective conviction that they are undeniable: he proves, with every precaution, that without them experience would be impossible. Experience consists in the combination of terms which formal logic leaves apart, and presupposes, therefore, certain judgments by which a framework is made for bringing such terms together. Without these judgments—so Kant contends—all synthesis and all experience would be impossible. If, therefore, the detail of the Kantian reasoning be sound, his results may be obtained by the principle of contradiction *plus* the possibility of experience, as well as by his distinction of synthetic and analytic judgments.
+
+Logic, at the present day, arrogates to itself at once a wider and a narrower sphere than Kant allowed to it. Wider, because it believes itself capable of condemning any false principle or postulate; narrower, because it believes that its law of contradiction, without a given whole or a given hypothesis, is powerless, and that two terms, *per se*, though they may be different, cannot be contradictories, but acquire this relation only by combination in a whole about which something is known, or by connection with a postulate which, for some reason, must be preserved. Thus no judgment, *per se*, is either analytic or synthetic, for the severance of a judgment from its context robs it of its vitality, and makes it not truly a judgment at all. But in its proper context it is neither purely synthetic nor purely analytic; for while it is the further determination of a given whole, and thus in so far analytic, it also involves the emergence of *new* relations within this whole, and is so far synthetic.
+
+**57.** We may retain, however, a distinction roughly corresponding to the Kantian *à priori* and *à posteriori*, though less rigid, and more liable to change with the degree of organisation of knowledge. Kant usually endeavoured to prove, as observed above, that his synthetic *à priori* propositions were necessary prerequisites of experience; now although we cannot

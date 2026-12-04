@@ -1,0 +1,21 @@
+:folio: 0041
+:page: 17
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (p. 17)
+:title: Page 17 (p. 17)
+:language: en
+:kind: body
+:status: transcribed
+
+dimensions. This extension, however, is rather briefly and obscurely expressed, and has been further obscured by Helmholtz's attempts at popular exposition. The term *curvature*, also, is misleading, so that the phrase has been the source of more misunderstanding, even among mathematicians, than any other in Pangeometry. It is often forgotten, in spite of Helmholtz's explicit statement [#efg_fn20]_, that the "measure of curvature" of an *n*-dimensional manifold is a purely analytical expression, which has only a symbolic affinity to ordinary curvature. As applied to three-dimensional space, the implication of a four-dimensional "plane" space is wholly misleading; I shall, therefore, generally use the term space-constant instead [#efg_fn21]_. Nevertheless, as the conception grew, historically, out of that of curvature, I will give a very brief exposition of the historical development of theories of curvature.
+
+Just as the notion of *length* was originally derived from the straight line, and extended to other curves by dividing them into infinitesimal straight lines, so the notion of *curvature* was derived from the circle, and extended to other curves by dividing them into infinitesimal circular arcs. Curvature may be regarded, originally, as a measure of the amount by which a curve departs from a straight line; in a circle, which is similar throughout, this amount is evidently constant, and is measured by the reciprocal of the radius. But in all other curves, the amount of curvature varies from point to point, so that it cannot be measured without infinitesimals. The measure which at once suggests itself is, the curvature of the circle most nearly coinciding with the curve at the point considered. Since a circle is determined by three points, this circle will pass through three consecutive points of the curve. We have thus defined the curvature of any curve, plane or tortuous; for, since any three points lie in a plane, such a circle can always be described.
+
+If we now pass to a surface, what we want is, by analogy, a measure of its departure from a plane. The curvature, as above defined, has become indeterminate, for through any point of the surface we can draw an infinite number of arcs, which
+
+----
+
+.. [#efg_fn20] *Vorträge und Reden*, Vol. II. p. 18.
+
+.. [#efg_fn21] Cf. Klein, *Nicht-Euklid*, I. p. 160.

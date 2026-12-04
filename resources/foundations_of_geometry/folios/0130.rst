@@ -1,0 +1,21 @@
+:folio: 0130
+:page: 106
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (p. 106)
+:title: Page 106 (p. 106)
+:language: en
+:kind: body
+:status: transcribed
+
+thought, be determined by *à priori* reasoning [#efg_fn107]_. I will not, however, develop this argument here, but endeavour to point out, as far as its obscurity will allow, the particular fallacy of the proof in question.
+
+.. picture:: 0130.g1.svg
+   :alt: Fig. 5 (p. 106, § 95) — Lotze's perpendicular OY to x-axis OX via equidistant points −mx and +mx
+   :caption: Fig. 5 (p. 106, § 95) — Lotze's perpendicular :math:`OY` to the :math:`x`-axis :math:`OX` defined by equal distances from :math:`y` to :math:`-mx` and :math:`+mx`.
+
+Lotze's argument is as follows. In this discussion, though our terminology is necessarily taken from space, we are really concerned with a much more general conception. We assume, in order to preserve the homogeneity of dimensions, that the difference (distance) between any two elements (points) of our manifold—to borrow Riemann's word—is of the same kind as, and commensurable with, the difference between any other two elements. Let us take a series of elements at successive distances *x* such that the distance between any two is the sum of the distances between intermediate elements. Such a series corresponds to a straight line, which is taken as the *x*-axis. Then a series :g:`OY <0130.g1:/ O Y />` is called perpendicular to the *x*-axis :g:`OX <0130.g1:[ O X ]>`, when the distances of any element *y*, on *OY*, from +\ *mx* and -*mx* are equal. By our hypothesis, these distances are comparable with, and qualitatively similar to, *x* and *y*. So long as *OY* is defined only by relation to *OX*, it is conceptually unique. But now let us suppose the same relation as that between *OX* and *OY*, to be possible between *OY* and a new series *OZ*; we then get a third series *OZ* perpendicular to *OY*, and again conceptually unique, so long as it is defined by relation to *OY* alone. We might proceed, in the same way, to a fourth line *OU* perpendicular to *OZ*. But it is necessary, for our purposes, that *OZ* should be perpendicular to *OX* as well as *OY*. Without this condition, *OZ* might extend into
+
+----
+
+.. [#efg_fn107] Cf. Grassmann, *Ausdehnungslehre von 1844*, 2nd Edition, p. xxiii.

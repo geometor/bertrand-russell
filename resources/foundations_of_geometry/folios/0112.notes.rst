@@ -1,0 +1,8 @@
+:folio: 0112
+:page: 88
+:kind: body
+
+Folio 0112 Notes (p. 88)
+========================
+
+Verbatim first-edition transcription of printed page 88 (Cambridge University Press, 1897; Harvard College Library scan ``0112.png``, Internet Archive leaf ``n111``), aligned to unit ``ch_02/sec_04_erdmann`` (§ 82). Carries authorial footnote(s): [96].

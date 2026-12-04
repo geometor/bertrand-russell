@@ -1,0 +1,19 @@
+:folio: 0032
+:page: 8
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (p. 8)
+:title: Page 8 (p. 8)
+:language: en
+:kind: body
+:status: transcribed
+
+could prove nothing. A bolder method, suggested by Gauss, was carried out by Lobatchewsky and Bolyai [#efg_fn6]_. If the axiom of parallels is logically deducible from the others, we shall, by denying it and maintaining the rest, be led to contradictions. These three mathematicians, accordingly, attacked the problem indirectly: they denied the axiom of parallels, and yet obtained a logically consistent Geometry. They inferred that the axiom was logically independent of the others, and essential to the Euclidean system. Their works, being all inspired by this motive, may be distinguished as forming the first period in the development of Metageometry.
+
+The second period, inaugurated by Riemann, had a much deeper import: it was largely philosophical in its aims and constructive in its methods. It aimed at no less than a logical analysis of all the essential axioms of Geometry, and regarded space as a particular case of the more general conception of a *manifold*. Taking its stand on the methods of analytical metrical Geometry, it established two non-Euclidean systems, the first that of Lobatchewsky, the second—in which the axiom of the straight line, in Euclid's form, was also denied—a new variety, by analogy called spherical. The leading conception in this period is the *measure of curvature*, a term invented by Gauss, but applied by him only to surfaces. Gauss had shown that free mobility on surfaces was only possible when the measure of curvature was constant; Riemann and Helmholtz extended this proposition to *n* dimensions, and made it the fundamental property of space.
+
+In the third period, which begins with Cayley, the philosophical motive, which had moved the first pioneers, is less apparent, and is replaced by a more technical and mathematical spirit. This period is chiefly distinguished from the second, in a mathematical point of view, by its method, which is projective instead of metrical. The leading mathematical conception here
+
+----
+
+.. [#efg_fn6] This bolder method, it appears, had been suggested, nearly a century earlier, by an Italian, Saccheri. His work, which seems to have remained completely unknown until Beltrami rediscovered it in 1889, is called *"Euclides ab omni naevo vindicatus, etc."* Mediolani, 1733. (See Veronese, Grundzüge der Geometrie, German translation, Leipzig, 1894, p. 636.) His results included spherical as well as hyperbolic space; but they alarmed him to such an extent that he devoted the last half of his book to disproving them.

@@ -1,0 +1,23 @@
+:folio: 0094
+:page: 70
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann
+:section: ch_02 (§ 66)
+:title: Page 70 (§ 66)
+:language: en
+:kind: body
+:status: transcribed
+
+parallels, which is not contained in the axiom of Free Mobility; but in the infinitesimal, departures from Euclid could only be due to the absence of Free Mobility, which, as I hope my third chapter will show, is once for all impossible.
+
+.. rubric:: Helmholtz.
+
+**66.** Helmholtz, like Riemann, was important both in the mathematics and in the philosophy of Geometry. From the mathematical point of view, his work has been already considered in Chapter I.; the consideration of his philosophy, which must occupy us here, will be a more serious task. Like Riemann, he endeavoured to prove that all the axioms are empirical, and like Riemann, he based his proof chiefly on Metageometry. He had an additional resource, however, in the physiology of the senses, which first led him to reject the Transcendental Aesthetic, and enabled him to attack Kant from the psychological as well as the mathematical side [#efg_fn83]_.
+
+The principal topics, for a criticism of Helmholtz, are three: First, his criterion of the *à priori*; second, his discussion with Land as to the "imaginability" of non-Euclidean spaces; third—and this is by far the most important of the three—his
+
+----
+
+.. [#efg_fn83] The works of Helmholtz on geometrical philosophy comprise, in addition to the articles quoted in Chap. I., the following articles: *"Ursprung und Sinn der geometrischen Axiome, gegen Land,"* Wiss. Abh. Vol. II. p. 640, 1878. (Also *Mind*, Vol. III.: an answer to Land in *Mind*, Vol. II.) *"Ursprung und Bedeutung der geometrischen Axiome,"* 1870, Vorträge und Reden, Vol. II. p. 1. (Also *Mind*, Vol. I.) Two Appendices to *"Die Thatsachen in der Wahrnehmung,"* entitled: II. *"Der Raum kann transcendental sein, ohne dass es die Axiome sind"*; and III. *"Die Anwendbarkeit der Axiome auf die physische Welt,"* 1878, Vorträge und Reden, Vol. II. p. 256 ff.
+
+   The two Appendices last mentioned are popularizings and expansions of the article in *Mind*, Vol. III. The most widely read, though also, to my mind, the least valuable, of all Helmholtz's writings on Geometry, is the article in *Mind*, Vol. I. This contains the famous and much misunderstood analogies of Flatland and Sphereland, which will be discussed, and as far as possible defended, in answering Lotze's attack on Metageometry—an attack based, apparently, almost entirely on this one popular article. The present discussion, therefore, may be confined almost entirely to *Mind*, Vol. III., and the philosophical portions of the two papers quoted in Chap. I., *i.e.* to the articles in Wiss. Abh. Vol. II. pp. 610–660. His other works are popular, and important only because of the large public to which they appeal.

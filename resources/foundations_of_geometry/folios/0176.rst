@@ -1,0 +1,17 @@
+:folio: 0176
+:page: 152
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 146)
+:title: Page 152 (§ 146)
+:language: en
+:kind: body
+:status: transcribed
+
+could not be moved. Thus such a space would not be homogeneous, but would have marked points, by reference to which bodies would have absolute position, quite independently of any other bodies. Space would no longer be passive, but would exercise a definite effect upon things, and we should have to accommodate ourselves to the notion of marked points in empty space; these points being marked, not by the bodies which occupied them, but by their effects on any bodies which might from time to time occupy them. This want of homogeneity and passivity is, however, absurd; space must, since it is a form of externality, allow only of relative, not of absolute, position, and must be completely homogeneous throughout. To suppose it otherwise, is to give it a thinghood which no form of externality can possibly possess. We must, then, on purely philosophical grounds, admit that a geometrical figure which is possible anywhere is possible everywhere, which is the axiom of Free Mobility.
+
+**146.** B. *Geometrical Argument.* Let us see next what sort of Geometry we could construct without this axiom. The ultimate standard of comparison of spatial magnitudes must, as we saw in introducing the axiom, be equality when superposed; but need we, from this equality, infer equality when separated? It has been urged by Erdmann that, for the more immediate purposes of Geometry, this would be unnecessary [#efg_fn153]_. We might construct a new Geometry, he thinks, in which sizes varied with motion on any definite law. Such a view, as I shall show below, involves a logical error as to the nature of magnitude. But before pointing this out, let us discuss the geometrical consequences of assuming its truth. Suppose the length of an infinitesimal arc in some standard position were *ds*; then in any other position *p* its length would be *ds.f(p)*, where the form of the function *f(p)* must be supposed known. But how are we to determine the position *p*? For this purpose, we require *p*\ 's coordinates, *i.e.*, some measurement of distance from the origin. But the distance from the origin could only be measured if we assumed our law *f(p)* to measure it by. For suppose the origin to be *O*, and *Op* to be a straight line whose length is required. If we have a measuring rod with which we travel
+
+----
+
+.. [#efg_fn153] Op. cit. p. 60.

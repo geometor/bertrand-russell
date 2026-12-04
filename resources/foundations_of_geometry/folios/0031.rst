@@ -1,0 +1,24 @@
+:folio: 0031
+:page: 7
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (§§ 10–11)
+:title: Page 7 (§§ 10–11)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER I. — A SHORT HISTORY OF METAGEOMETRY.
+
+**10.** When a long established system is attacked, it usually happens that the attack begins only at a single point, where the weakness of the established doctrine is peculiarly evident. But criticism, when once invited, is apt to extend much further than the most daring, at first, would have wished.
+
+   | "First cut the liquefaction, what comes last,
+   | But Fichte's clever cut at God himself?"
+
+So it has been with Geometry. The liquefaction of Euclidean orthodoxy is the axiom of parallels, and it was by the refusal to admit this axiom without proof that Metageometry began. The first effort in this direction, that of Legendre [#efg_fn5]_, was inspired by the hope of deducing this axiom from the others—a hope which, as we now know, was doomed to inevitable failure. Parallels are defined by Legendre as lines in the same plane, such that, if a third line cut them, it makes the sum of the interior and opposite angles equal to two right angles. He proves without difficulty that such lines would not meet, but is unable to prove that non-parallel lines in a plane must meet. Similarly he can prove that the sum of the angles of a triangle cannot exceed two right angles, and that if any one triangle has a sum equal to two right angles, all triangles have the same sum; but he is unable to prove the existence of this one triangle.
+
+**11.** Thus Legendre's attempt broke down; but mere failure
+
+----
+
+.. [#efg_fn5] V. *Mémoires de l'Académie royale des Sciences de l'lnstitut de France*, T. XII. 1833, for a full statement of his results, with references to former writings.

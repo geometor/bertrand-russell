@@ -1,0 +1,17 @@
+:folio: 0181
+:page: 157
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 152)
+:title: Page 157 (§ 152)
+:language: en
+:kind: body
+:status: transcribed
+
+bodies from rigidity. But here, as there, another possibility is mathematically open to us, and can only be excluded by its philosophic absurdity; we might have assumed that the above set of approximately agreeing motions all had velocities which varied approximately as some arbitrarily assumed function of the time, *f(t)* say, measured from some arbitrary origin. Such an assumption would still keep them as nearly synchronous as before, and would give an equally possible, though more complex, system of Mechanics; instead of the first law of motion, we should have the following: A particle perseveres in its state of rest, or of rectilinear motion with velocity varying as *f(t)*, except in so far as it is compelled to alter that state by the action of external forces. Such a hypothesis *is* mathematically possible, but, like the similar one for space, it is excluded logically by the comparative nature of the judgment of quantity, and philosophically by the fact that it involves absolute time, as a determining agent in change, whereas time can never, philosophically, be anything but a passive form, abstracted from change. I have introduced this parallel from time, not as directly bearing on the argument, but as a simpler case which may serve to illustrate my reasoning in the more complex case of space. For since time, in mathematics, is one-dimensional, the mathematical difficulties are simpler than in Geometry; and although nothing accurately corresponds to congruence, there is a very similar mixture of mathematical and philosophical necessity, giving, finally, a thoroughly definite axiom as the basis of time-measurement, corresponding to congruence as the basis of space-measurement [#efg_fn159]_.
+
+**152.** (3) The case of time-measurement suggests the third of the above objections to the absolute necessity of the axiom of Free Mobility. Psycho-physics has shown that we have an approximate power, by means of what may be called the sense of duration, of immediately estimating equal short times. This establishes a rough measure independent of any assumed uniform motion, and in space also, it may be said, we have a similar power of immediate comparison. We can see, by immediate
+
+----
+
+.. [#efg_fn159] On the subject of time measurement, cf. Bosanquet's *Logic*, Vol. i. pp. 178–183. Since time, in the above account, is measured by motion, its measurement presupposes that of spatial magnitudes.

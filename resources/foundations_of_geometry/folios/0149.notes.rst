@@ -1,0 +1,8 @@
+:folio: 0149
+:page: 125
+:kind: body
+
+Folio 0149 Notes (p. 125)
+=========================
+
+Verbatim first-edition transcription of printed page 125 (Cambridge University Press, 1897; Harvard College Library scan ``0149.png``, Internet Archive leaf ``n148``), aligned to unit ``ch_03/sec_a2`` (p. 125). Contains calibrated geometric figure ``0149.g1.svg`` (cropped from ``0149.g1.png``, bbox ``[210, 1190, 1137, 471]``). Carries authorial footnote(s): [125].

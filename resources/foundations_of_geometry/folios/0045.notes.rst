@@ -1,0 +1,8 @@
+:folio: 0045
+:page: 21
+:kind: body
+
+Folio 0045 Notes (p. 21)
+========================
+
+Verbatim first-edition transcription of printed page 21 (Cambridge University Press, 1897; Harvard College Library scan ``0045.png``, Internet Archive leaf ``n44``), aligned to unit ``ch_01/sec_02`` (§ 23). Contains calibrated geometric figure ``0045.g1.svg`` (cropped from ``0045.g1.png``, bbox ``[780, 937, 513, 347]``).

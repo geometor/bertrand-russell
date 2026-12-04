@@ -1,0 +1,8 @@
+:folio: 0026
+:page: 2
+:kind: body
+
+Folio 0026 Notes (p. 2)
+=======================
+
+Verbatim first-edition transcription of printed page 2 (Cambridge University Press, 1897; Harvard College Library scan ``0026.png``, Internet Archive leaf ``n25``), aligned to unit ``introduction/sec_01`` (§§ 2–3). Carries authorial footnote(s): [1].

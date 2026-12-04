@@ -1,0 +1,8 @@
+:folio: 0048
+:page: 24
+:kind: body
+
+Folio 0048 Notes (p. 24)
+========================
+
+Verbatim first-edition transcription of printed page 24 (Cambridge University Press, 1897; Harvard College Library scan ``0048.png``, Internet Archive leaf ``n47``), aligned to unit ``ch_01/sec_02`` (§ 26). Carries authorial footnote(s): [29], [30].

@@ -1,0 +1,15 @@
+:folio: 0192
+:page: 168
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§§ 168–169)
+:title: Page 168 (§§ 168–169)
+:language: en
+:kind: body
+:status: transcribed
+
+not then be said to have any corresponding distance apart—three points would be necessary before the notion of distance became applicable. Thus the circle is not a possible basis for measurement, and similar objections apply, of course, with increased force, to any other curve. All this argument is designed to show, in detail, the logical impossibility of measuring distance by any curve not completely defined by the two points whose distance apart is required. If in the above we had taken distance as measured by circles of *given radius*, we should have introduced into its definition a relation to other points besides the two whose distance was to be measured, which we saw to be a logical fallacy. Moreover, how are we to know that all the circles have equal radii, until we have an independent measure of distance?
+
+**168.** A straight line, then, is not the *shortest* distance, but is simply *the* distance between two points—so far, this conclusion has stood firm. But suppose we had two or more curves through two points, and that all these curves were congruent *inter se*. We should then say, in accordance with the definition of spatial equality, that the lengths of all these curves were equal. Now it might happen that, although no one of the curves was uniquely determined by the two end-points, yet the common length of all the curves was so determined. In this case, what would hinder us from calling this common length the distance apart, although no unique figure in space corresponded to it? This is the case contemplated by spherical Geometry, where, as on a sphere, antipodes can be joined by an infinite number of geodesics, all of which are of equal length. The difficulty supposed is, therefore, not a purely imaginary one, but one which modern Geometry forces us to face. I shall consequently discuss it at some length.
+
+**169.** To begin with, I must point out that my axiom is not quite equivalent to Euclid's. Euclid's axiom states that two straight lines cannot enclose a space, *i.e.*, cannot have more than one common point. Now if every two points, without exception, determine a unique straight line, it follows, of course, that two different straight lines can have only one point in common—so far, the two axioms are equivalent. But it may happen, as in spherical space, that two points *in general*

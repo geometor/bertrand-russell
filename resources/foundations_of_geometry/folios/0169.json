@@ -1,0 +1,28 @@
+{
+  "folio": "0169",
+  "page": "145",
+  "leaf": 168,
+  "kind": "body",
+  "unit": "ch_03/sec_a4",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n168/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0169.g1.png",
+      "svg_file": "0169.g1.svg",
+      "svg": "0169.g1.svg",
+      "bbox": [
+        281,
+        722,
+        989,
+        955
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 9 (p. 145, \u00a7 138 n. 144) \u2014 Projective construction of the plane from triad :math:`O, P, Q` via :math:`p, q` and :math:`P', Q'`.",
+      "alt": "Fig. 9 (p. 145, \u00a7 138 n. 144) \u2014 Projective construction of the plane from triad O, P, Q"
+    }
+  ]
+}

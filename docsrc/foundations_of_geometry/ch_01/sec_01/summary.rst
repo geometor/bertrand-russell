@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0031
+:folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037
 
 .. _efg-ch-01-metageometry-summary:
 .. _efg-ch-01-summary:

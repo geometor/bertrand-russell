@@ -1,0 +1,8 @@
+:folio: 0134
+:page: 110
+:kind: body
+
+Folio 0134 Notes (p. 110)
+=========================
+
+Verbatim first-edition transcription of printed page 110 (Cambridge University Press, 1897; Harvard College Library scan ``0134.png``, Internet Archive leaf ``n133``), aligned to unit ``ch_02/sec_06_delboeuf`` (§ 98). Carries authorial footnote(s): [109], [110].

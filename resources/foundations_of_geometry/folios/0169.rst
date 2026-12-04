@@ -1,0 +1,27 @@
+:folio: 0169
+:page: 145
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (p. 145)
+:title: Page 145 (p. 145)
+:language: en
+:kind: body
+:status: transcribed
+
+To sum up: Since position is relative, two positions must have *some* relation to each other; and since our form of
+
+----
+
+.. rubric:: Footnote 144 (continued)
+
+straight line joining two casual points of the plane lies wholly in the plane. This axiom requires a projective method of constructing the plane, *i.e.* of finding all the triads of points which determine the same projective figure as the given triad. The required construction will be obtained if we can find any projective figure determined by three points, and any projective method of reaching other points which determine the same figure.
+
+Let :g:`O <0169.g1:O>`, :g:`P <0169.g1:P>`, :g:`Q <0169.g1:Q>` be the three points whose projective relation is required. Then we have given us the three straight lines :g:`PQ <0169.g1:[ P Q ]>`, :g:`QO <0169.g1:[ O Q ]>`, :g:`OP <0169.g1:[ O P ]>`. Metrically, the
+
+.. picture:: 0169.g1.svg
+   :alt: Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad O, P, Q
+   :caption: Fig. 9 (p. 145, § 138 n. 144) — Projective construction of the plane from triad :math:`O, P, Q` via :math:`p, q` and :math:`P', Q'`.
+
+relation between these points is made up of the area, and the magnitude of the sides and angles, of the triangle :g:`OPQ <0169.g1:< O P Q >>`, just as the relation between two points is distance. But projectively, the figure is unchanged when :g:`P <0169.g1:P>` and :g:`Q <0169.g1:Q>` travel along :g:`OP <0169.g1:[ O P ]>` and :g:`OQ <0169.g1:[ O Q ]>`, or when :g:`OP <0169.g1:[ O P ]>` and :g:`OQ <0169.g1:[ O Q ]>` turn about :g:`O <0169.g1:O>` in such a way as still to meet :g:`PQ <0169.g1:[ P Q ]>`. This is a result of the general principle of projective equivalence enunciated above (:ref:`§§ 108 <efg-108>`, :ref:`109 <efg-109>`). Hence the projective relation between *O*, *P*, *Q* is the same as that between *O*, *p*, *q* or *O*, *P′*, *Q′*; that is, :g:`p <0169.g1:p>`, :g:`q <0169.g1:q>` and :g:`P′ <0169.g1:P1>`, :g:`Q′ <0169.g1:Q1>` lie in the plane :g:`OPQ <0169.g1:< O P Q >>`. In this way, any number of points on the plane may be obtained, and by repeating the construction with fresh triads, every point of the plane can be reached. We have to prove that, when the plane is so constructed, the straight line joining any two points of the plane lies wholly in the plane.
+
+It is evident, from the manner of construction, that any point of *PQ*, *OP*, *OQ*, *OP′* or *OQ′* lies in the plane. If we can prove that any point of *pq* lies in

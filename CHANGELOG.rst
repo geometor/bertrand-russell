@@ -2,6 +2,14 @@
 changelog
 =========
 
+0.2.0 (2026-12-04)
+------------------
+
+- **added**: Integrated 229 archival 300-DPI first-edition page scans of *An Essay on the Foundations of Geometry* (Cambridge, 1897; Harvard College Library Farrar Fund copy, Internet Archive ``anessayonfounda01russgoog``) under ``resources/foundations_of_geometry/folios/`` (``0003.png``–``0231.png``), paired with 100% per-folio transcriptions (``<NNNN>.rst``), philological decision logs (``<NNNN>.notes.rst``), graphics manifests (``<NNNN>.json``), ``folio_map.json``, and 100%-classified ``structure_map.json``.
+- **added**: Cropped all 9 geometric figures directly from the 1897 archival scans (``<NNNN>.g1.png``) and calibrated all 9 interactive 5-layer ``.euclid-graphic`` vector SVGs (``<NNNN>.g1.svg``, ``96.5%``–``100.0%`` stroke-to-ink overlap) with folio-level ``:g:`` interactive bindings (97 bindings across Figs. 3–9).
+- **added**: Implemented deterministic source-first assembler ``geometor.bertrand_russell.assemble`` (``assemble_edition`` / ``assemble_all`` / ``publish assemble``) compiling 100% of ``docsrc/foundations_of_geometry/``—including Book Root and 6 chapter ``.. collection::`` containers, all 26 3-track leaf units, co-located calibrated SVGs, balanced 201 footnotes (with seamless multi-page Footnote 144 merging), and GitHub/Internet Archive provenance tables—verified by cold-rebuild ``tmp_path`` byte-for-byte parity tests in ``tests/test_assemble.py``.
+- **changed**: Migrated ``foundations_of_geometry`` frontmatter ``:folio:`` / ``:folios:`` badges to 4-digit archival scan IDs (758/758 folio badges resolved, 0 ignored scans) and updated ``docsrc/sources/foundations_of_geometry/`` with the Harvard College Library witness record and live ``_stats.rst.inc`` assembly metrics.
+
 0.1.5 (2026-12-01)
 ------------------
 

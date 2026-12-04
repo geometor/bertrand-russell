@@ -1,0 +1,8 @@
+:folio: 0152
+:page: 128
+:kind: body
+
+Folio 0152 Notes (p. 128)
+=========================
+
+Verbatim first-edition transcription of printed page 128 (Cambridge University Press, 1897; Harvard College Library scan ``0152.png``, Internet Archive leaf ``n151``), aligned to unit ``ch_03/sec_a3`` (§§ 116–117). Carries authorial footnote(s): [127].

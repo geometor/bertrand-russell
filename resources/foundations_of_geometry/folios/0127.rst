@@ -1,0 +1,13 @@
+:folio: 0127
+:page: 103
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (p. 103)
+:title: Page 103 (p. 103)
+:language: en
+:kind: body
+:status: transcribed
+
+as meaning, apparently, mere curves of constant distance from a given straight line, which are part of the regular stock-in-trade of Metageometry. Parallels of latitude, in the geographical sense, would not—with the exception of the equator—appear to *B* as straight lines, but as circles. *Great* circles he *would* call straight, and this fact seems to have misled Lotze into thinking *all* circles were to be treated as straight lines. Parallels of latitude, therefore, though *B* might call them parallels, would not invalidate Helmholtz's contention, which applies only to straight lines.
+
+The argument that such small circles would be parallel, which we have just disposed of, is only the preface to another proof that *B* would need a third dimension. Let us call two of these parallels of latitude :math:`l_{n}` and :math:`l_{s}`, and let them be equidistant from the equator, one in the northern, one in the southern hemisphere. Consecutive tangent planes, along these parallels, converge, in the one case northwards, in the other southwards. Either *B* could become aware of their difference, says Lotze, or he could not. In the former case, which he regards as the more probable, he easily proves that *B* would infer a third dimension. But this alternative is, I think, wholly inadmissible. Tangent planes, like Euclidean planes in general, would have no meaning to *B*; unless, indeed, he were a metageometrician, which, with all his metaphysical and mathematical subtlety, the argument supposes him not to be—and to such a supposition Lotze, surely, is the last person who has a right to object. Lotze's attempted proof that this is the right alternative rests, if I understand him aright, on a sheer error in ordinary spherical Geometry. *B* would observe, he says, that the meridians made smaller angles with his path towards the nearer than towards the further pole—as a matter of fact, they would be simply perpendicular to his path in both directions. What Lotze means is, perhaps, that all the meridians would meet sooner in one direction than in the other, and this, of course, is true.

@@ -1,0 +1,8 @@
+:folio: 0068
+:page: 44
+:kind: body
+
+Folio 0068 Notes (p. 44)
+========================
+
+Verbatim first-edition transcription of printed page 44 (Cambridge University Press, 1897; Harvard College Library scan ``0068.png``, Internet Archive leaf ``n67``), aligned to unit ``ch_01/sec_03`` (p. 44).

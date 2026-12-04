@@ -1,0 +1,8 @@
+:folio: 0020
+:page: xii
+:kind: frontmatter
+
+Folio 0020 Notes (p. xii)
+=========================
+
+Authentic 1897 printed analytical Table of Contents, page xii (``0020.png``, visually aligned with scans ``0015.png``–``0024.png``).

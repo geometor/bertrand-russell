@@ -1,0 +1,19 @@
+:folio: 0037
+:page: 13
+:book: foundations_of_geometry
+:unit: ch_01/sec_01, ch_01/sec_02
+:section: ch_01 (§ 16)
+:title: Page 13 (§ 16)
+:language: en
+:kind: body
+:status: transcribed
+
+the guiding motive of the work. If, by denying the axiom of parallels while retaining the rest, we can obtain a system free from logical contradictions, it follows that the axiom of parallels cannot be implicitly contained in the others. If this be so, attempts to dispense with the axiom, like Legendre's, cannot be successful; Euclid must stand or fall with the suspected axiom. Of course, it remained possible that, by further development, latent contradictions might have been revealed in these systems. This possibility, however, was removed by the more direct and constructive work of the second period, to which we must now turn our attention.
+
+.. rubric:: Second Period.
+
+**16.** The work of Lobatchewsky and Bolyai remained, for nearly a quarter of a century, without issue—indeed, the investigations of Riemann and Helmholtz, when they came, appear to have been inspired, not by these men, but rather by Gauss [#efg_fn15]_ and Herbart. We find, accordingly, very great difference, both of aim and method, between the first period and the second. The former, beginning with a criticism of one point in Euclid's system, preserved his synthetic method, while it threw over one of his axioms. The latter, on the contrary, being guided by a philosophical rather than a mathematical spirit, endeavoured to classify the conception of space as a species of a more general conception: it treated space algebraically, and the properties it gave to space were expressed in terms, not of intuition, but of algebra. The aim of Riemann and Helmholtz was to show, by the exhibition of logically possible alternatives, the empirical nature of the received axioms. For this purpose, they conceived space as a particular case of a manifold, and showed that various relations of magnitude (*Massverhältnisse*) were mathematically possible in an extended manifold. Their philosophy, which seems to me not always irreproachable, will be discussed in Chapter II.; here, while it is important to remember the philosophical motive of Riemann and Helmholtz, we shall confine our attention to the mathematical side of their work. In so doing, while we shall, I fear, somewhat maim the system of their thoughts, we shall secure a closer unity of subject, and
+
+----
+
+.. [#efg_fn15] Compare Stallo, *Concepts of Modern Physics*, p. 248.

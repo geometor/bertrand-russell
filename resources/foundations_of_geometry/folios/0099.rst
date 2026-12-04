@@ -1,0 +1,19 @@
+:folio: 0099
+:page: 75
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann
+:section: ch_02 (§ 70)
+:title: Page 75 (§ 70)
+:language: en
+:kind: body
+:status: transcribed
+
+it may be said, Free Mobility, as applied to an abstract geometrical matter, gives a sufficient possibility of quantitative comparison; but the moment we extend our results to mixed mathematics, and apply them to empirically given matter, we require also, as measures, empirically given rigid bodies, or bodies, at least, whose departures from rigidity are empirically known. In this sense, I admit, the proposition is correct [#efg_fn89]_.
+
+In discussing these three meanings, I shall not confine myself strictly to the text of Helmholtz or Land: if I endeavoured to do so, I should be met by the difficulty that neither of them defines the *à priori*, and that each is too much inclined, in my opinion, to test it by psychological criteria. I shall, therefore, take the three meanings in turn, without laying stress on their historical adequacy to the views of Land or Helmholtz.
+
+**70.** (1) Congruence may be taken to mean—as Helmholtz would certainly seem to desire—that we find actual bodies, in our mechanical experience, to preserve their shapes with approximate constancy, and that we infer, from this experience, the homogeneity of space. This view, in my opinion, radically misconceives the nature of measurement, and of the axioms involved in it. For what is meant by the non-rigidity of a body? We mean, simply, that it has changed its shape. But this involves the possibility of comparison with its former shape, in other words, of measurement. In order, therefore, that there may be any question of rigidity or non-rigidity, the measurement of spatial magnitudes must be already possible. It follows that measurement cannot, without a vicious circle, be itself derived from experience of rigid bodies. Geometrical measurement, in fact, is the comparison of spatial magnitudes, and such comparison involves, as will be proved at length in Chapter III., the homogeneity of space. This is, therefore, the logical prerequisite of all experience of rigid bodies, and cannot be the result of such experience. Without the homogeneity of space, the very notion of rigidity or non-rigidity could not exist, since these mean, respectively, the constancy or inconstancy of spatial magnitude in pieces of
+
+----
+
+.. [#efg_fn89] Cf. Veronese, *Grundzüge der Geometrie* (German translation), p. ix. Also pp. xxxiv, 304, and Note II. pp. 692–4.

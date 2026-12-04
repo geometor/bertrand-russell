@@ -1,0 +1,19 @@
+:folio: 0184
+:page: 160
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§§ 156–157)
+:title: Page 160 (§§ 156–157)
+:language: en
+:kind: body
+:status: transcribed
+
+position. For if any shape, which is possible in one part of space, be always possible in another, it follows that all parts of space are qualitatively similar, and cannot, therefore, be distinguished by any intrinsic property. Hence positions in space, if our axiom be true, must be wholly defined by external relations, *i.e.* *Position is not an intrinsic, but a purely relative, property of things in space*. If there could be such a thing as absolute position, in short, metrical Geometry would be impossible. This relativity of position is the fundamental postulate of all Geometry, to which each of the necessary metrical axioms leads, and from which, conversely, each of these axioms can be deduced.
+
+**156.** This converse deduction, as regards Free Mobility, is not very difficult, and follows from the argument of Section A [#efg_fn162]_, which I will briefly recapitulate. In the first place, externality is an essentially relative conception—nothing can be external to itself. To be external to something is to be an other with some relation to that thing. Hence, when we abstract a form of externality from all material content, and study it in isolation, position will appear of necessity as purely relative—it can have no intrinsic quality, for our form consists of pure externality, and externality contains no shadow or trace of an intrinsic quality. Hence we derive our fundamental postulate, the relativity of position. From this follows the homogeneity of our form, for any quality in one position, which marked out that position from another, would be necessarily more or less intrinsic, and would contradict the pure relativity. Finally Free Mobility follows from homogeneity, for our form would not be homogeneous unless it allowed, in every part, shapes or systems of relations, which it allowed in any other part. Free Mobility, therefore, is a necessary property of every possible form of externality.
+
+**157.** In summing up the argument we have just concluded, we may exhibit it, in consequence of the two preceding paragraphs, in the form of a completed circle. Starting from the conditions of spatial measurement, we found that the comparison, required for measurement, could only be effected by superposition. But we found, further, that the result of such
+
+----
+
+.. [#efg_fn162] Cf. :ref:`§§ 129 <efg-129>`, :ref:`130. <efg-130>`

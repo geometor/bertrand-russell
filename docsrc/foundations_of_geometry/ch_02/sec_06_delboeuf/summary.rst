@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0134
+:folios: 0134, 0135, 0136, 0137, 0138, 0139, 0140
 
 .. _efg-ch_02-sec_06_delboeuf-summary:
 

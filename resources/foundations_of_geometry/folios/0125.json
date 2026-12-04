@@ -1,0 +1,28 @@
+{
+  "folio": "0125",
+  "page": "101",
+  "leaf": 124,
+  "kind": "body",
+  "unit": "ch_02/sec_05_lotze",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n124/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0125.g1.png",
+      "svg_file": "0125.g1.svg",
+      "svg": "0125.g1.svg",
+      "bbox": [
+        964,
+        1358,
+        384,
+        383
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 4 (p. 101, \u00a7 93) \u2014 Lotze's Sphereland great circles: poles :math:`N, S`, equator :math:`EW`, and meridian :math:`NBS`.",
+      "alt": "Fig. 4 (p. 101, \u00a7 93) \u2014 Lotze's Sphereland globe with poles N, S, equator EW, and meridian NBS"
+    }
+  ]
+}

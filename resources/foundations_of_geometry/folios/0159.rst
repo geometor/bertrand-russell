@@ -1,0 +1,19 @@
+:folio: 0159
+:page: 135
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§ 127)
+:title: Page 135 (§ 127)
+:language: en
+:kind: body
+:status: transcribed
+
+and anti-Kantians becomes wholly irrelevant, since the distinction between pure and mixed mathematics does not lie in the distinction between the subjective and the objective, but between the purely intellectual on the one hand, and everything else on the other. Now Kant had contended, with great emphasis, that space was not an intellectual construction, but a subjective intuition. Geometry, therefore, with Grassmann's distinction, belongs to mixed mathematics as much on Kant's view as on that of his opponents. And Grassmann's distinction, I contend, is the more important for Epistemology, and the one to be adopted in distinguishing the *à priori* from the empirical. For what is merely intuitional can change, without upsetting the laws of thought, without making knowledge formally impossible: but what is purely intellectual cannot change, unless the laws of thought should change, and all our knowledge simultaneously collapse. I shall therefore follow Grassmann's distinction in constructing an *à priori* and purely conceptual form of externality.
+
+**127.** The pure doctrine of extension, as constructed by Grassmann, need not be discussed—it included much empirical material, and was philosophically a failure. But his principles, I think, will enable us to prove that projective Geometry, abstractly interpreted, is the science which he foresaw, and deals with a matter which can be constructed by the pure intellect alone. If this be so, however, it must be observed that projective Geometry, for the moment, is rendered purely hypothetical [#efg_fn132]_. All necessary truth, as Bradley has shown, is hypothetical [#efg_fn133]_, and asserts, *primâ facie*, only the ground on which rests the necessary connection of premisses and conclusion. If we construct a mere conception of externality, and thus abandon our actually given space, the result of our construction, until we return to something actually given, remains without existential import—if there *be* experienced externality, it asserts, then there must be a form of externality with such and such properties. That there must be experienced externality, Kant's first argument about space proves, I think, to
+
+----
+
+.. [#efg_fn132] That projective Geometry must have existential import, I shall attempt to prove in Chapter IV.
+
+.. [#efg_fn133] *Logic*, Book I. Chapter II.

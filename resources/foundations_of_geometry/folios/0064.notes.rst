@@ -1,0 +1,8 @@
+:folio: 0064
+:page: 40
+:kind: body
+
+Folio 0064 Notes (p. 40)
+========================
+
+Verbatim first-edition transcription of printed page 40 (Cambridge University Press, 1897; Harvard College Library scan ``0064.png``, Internet Archive leaf ``n63``), aligned to unit ``ch_01/sec_03`` (p. 40). Carries authorial footnote(s): [57], [58].

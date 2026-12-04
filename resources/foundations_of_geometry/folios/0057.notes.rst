@@ -1,0 +1,8 @@
+:folio: 0057
+:page: 33
+:kind: body
+
+Folio 0057 Notes (p. 33)
+========================
+
+Verbatim first-edition transcription of printed page 33 (Cambridge University Press, 1897; Harvard College Library scan ``0057.png``, Internet Archive leaf ``n56``), aligned to unit ``ch_01/sec_03`` (§ 37). Carries authorial footnote(s): [52].

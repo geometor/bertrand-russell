@@ -1,0 +1,28 @@
+{
+  "folio": "0065",
+  "page": "41",
+  "leaf": 64,
+  "kind": "body",
+  "unit": "ch_01/sec_03",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n64/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0065.g1.png",
+      "svg_file": "0065.g1.svg",
+      "svg": "0065.g1.svg",
+      "bbox": [
+        1180,
+        496,
+        264,
+        247
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 2 (p. 41, \u00a7 40) \u2014 Small oriented circle before and after moving once round the two-dimensional elliptic plane.",
+      "alt": "Fig. 2 (p. 41, \u00a7 40) \u2014 Small oriented circle reversed after circuit of the elliptic plane"
+    }
+  ]
+}

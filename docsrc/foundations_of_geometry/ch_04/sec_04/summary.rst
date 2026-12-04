@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0223
+:folios: 0223, 0224, 0225
 
 .. _efg-ch_04-sec_04-summary:
 

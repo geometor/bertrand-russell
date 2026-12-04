@@ -1,0 +1,8 @@
+:folio: 0046
+:page: 22
+:kind: body
+
+Folio 0046 Notes (p. 22)
+========================
+
+Verbatim first-edition transcription of printed page 22 (Cambridge University Press, 1897; Harvard College Library scan ``0046.png``, Internet Archive leaf ``n45``), aligned to unit ``ch_01/sec_02`` (§ 24).

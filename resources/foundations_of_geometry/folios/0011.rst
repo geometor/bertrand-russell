@@ -1,0 +1,11 @@
+:folio: 0011
+:page: blank
+:book: foundations_of_geometry
+:unit: 
+:section: blank
+:title: Blank verso following half-title
+:language: en
+:kind: blank
+:status: blank
+
+*Blank verso following half-title — intentionally blank in the 1897 Harvard College Library scan.*

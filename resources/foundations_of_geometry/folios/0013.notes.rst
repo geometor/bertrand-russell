@@ -1,0 +1,8 @@
+:folio: 0013
+:page: v
+:kind: frontmatter
+
+Folio 0013 Notes (p. v)
+=======================
+
+Visually verified against ``0013.png`` (p. [v]). Verbatim first-edition Cambridge preface signed Haslemere, May 1897, acknowledging Felix Klein, F. H. Bradley, Christoph Sigwart, Bernard Bosanquet, William James, G. F. Stout, and A. N. Whitehead.

@@ -1,0 +1,8 @@
+:folio: 0063
+:page: 39
+:kind: body
+
+Folio 0063 Notes (p. 39)
+========================
+
+Verbatim first-edition transcription of printed page 39 (Cambridge University Press, 1897; Harvard College Library scan ``0063.png``, Internet Archive leaf ``n62``), aligned to unit ``ch_01/sec_03`` (§ 40). Carries authorial footnote(s): [56].

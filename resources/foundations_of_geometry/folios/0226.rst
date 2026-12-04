@@ -1,0 +1,13 @@
+:folio: 0226
+:page: 202
+:book: foundations_of_geometry
+:unit: backmatter
+:section: backmatter
+:title: Printer's Colophon
+:language: en
+:kind: backmatter
+:status: transcribed
+
+| *Cambridge:*
+| PRINTED BY J. AND C. F. CLAY,
+| AT THE UNIVERSITY PRESS.

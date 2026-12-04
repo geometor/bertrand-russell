@@ -1,0 +1,8 @@
+:folio: 0106
+:page: 82
+:kind: body
+
+Folio 0106 Notes (p. 82)
+========================
+
+Verbatim first-edition transcription of printed page 82 (Cambridge University Press, 1897; Harvard College Library scan ``0106.png``, Internet Archive leaf ``n105``), aligned to unit ``ch_02/sec_03_helmholtz`` (§§ 75–76). Carries authorial footnote(s): [93].

@@ -1,0 +1,21 @@
+:folio: 0213
+:page: 189
+:book: foundations_of_geometry
+:unit: ch_04/sec_02
+:section: ch_04 (§ 196)
+:title: Page 189 (§ 196)
+:language: en
+:kind: body
+:status: transcribed
+
+through them; but straight lines and planes, being all qualitatively similar, can only be defined by the positions they relate. Hence, again, we get a vicious circle.
+
+**(3)** Spatial figures must be regarded as relations. But a relation is necessarily indivisible, while spatial figures are necessarily divisible *ad infinitum*.
+
+**196.** (1) *Points.* The antinomy of the point—which arises wherever a continuum is given, and elements have to be sought in it—is fundamental to Geometry. It has been given, perhaps unintentionally, by Veronese as the first axiom, in the form: "There are different points. All points are identical" (*op. cit.* p. 226). We saw, in discussing projective Geometry, that straight lines and planes must be regarded, on the one hand as relations between points, and on the other hand as made up of points [#efg_fn190]_. We saw again, in dealing with measurement, how space must be regarded as infinitely divisible, and yet as mere relativity. But what is divisible and consists of parts, as space does, must lead at last, by continued analysis, to a simple and unanalyzable part, as the unit of differentiation. For whatever can be divided, and has parts, possesses some thinghood, and must, therefore, contain two ultimate units, the whole namely, and the smallest element possessing thinghood. But in space this is notoriously not the case. After hypostatizing space, as Geometry is compelled to do, the mind imperatively demands elements, and insists on having them, whether possible or not. Of this demand, all the geometrical applications of the infinitesimal calculus are evidence [#efg_fn191]_. But what sort of elements do we thus obtain? Analysis, being unable to find any earlier halting-place, finds its elements in points, that is, in zero quanta of space. Such a conception is a palpable contradiction, only rendered tolerable by its necessity and familiarity. A point must be spatial, otherwise it would not fulfil the function of a spatial element; but again it must contain no space, for any finite extension is capable of further analysis. Points can never be given in intuition, which has no concern with the infinitesimal: they are a purely conceptual construction, arising
+
+----
+
+.. [#efg_fn190] :ref:`Chapter III. Section A, (§ 131). <efg-131>`
+
+.. [#efg_fn191] Cf. Hannequin, *Essai critique sur l'hypothèse des atomes*, Paris 1895, Chap. I. Section III.; especially p. 43.

@@ -1,0 +1,8 @@
+:folio: 0220
+:page: 196
+:kind: body
+
+Folio 0220 Notes (p. 196)
+=========================
+
+Verbatim first-edition transcription of printed page 196 (Cambridge University Press, 1897; Harvard College Library scan ``0220.png``, Internet Archive leaf ``n219``), aligned to unit ``ch_04/sec_03`` (§§ 205–206). Carries authorial footnote(s): [200].

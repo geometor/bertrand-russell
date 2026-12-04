@@ -1,0 +1,8 @@
+:folio: 0203
+:page: 179
+:kind: body
+
+Folio 0203 Notes (p. 179)
+=========================
+
+Verbatim first-edition transcription of printed page 179 (Cambridge University Press, 1897; Harvard College Library scan ``0203.png``, Internet Archive leaf ``n202``), aligned to unit ``ch_04/sec_01`` (§ 182). Carries authorial footnote(s): [178].

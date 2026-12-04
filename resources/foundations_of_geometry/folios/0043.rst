@@ -1,0 +1,27 @@
+:folio: 0043
+:page: 19
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 21)
+:title: Page 19 (§ 21)
+:language: en
+:kind: body
+:status: transcribed
+
+measure of curvature [#efg_fn25]_. This condition was proved to be sufficient, as well as necessary, by Minding [#efg_fn26]_.
+
+**21.** So far, all has been plain sailing—we have been dealing with purely geometrical ideas in a purely geometrical manner—but we have not, as yet, found any sense of the measure of curvature, in which it can be extended to space, still less to an *n*-dimensional manifold. For this purpose, we must examine Gauss's method, which enables us to determine the measure of curvature of a surface at any point as an inherent property, quite independent of any reference to the third dimension.
+
+The method of determining the measure of curvature from within is, briefly, as follows: If any point on the surface be determined by two coordinates, *u*, *v*, then small arcs of the surface are given by the formula
+
+   :math:`ds^{2}` = :math:`Edu^{2}` + *2Fdu dv* + :math:`Gdv^{2}`,
+
+where *E*, *F*, *G* are, in general, functions of *u*, *v*. [#efg_fn27]_ From this formula alone, without reference to any space outside the surface, we can determine the measure of curvature at the point *u*, *v*, as a function of *E*, *F*, *G* and their differentials with respect to *u* and *v*. Thus we may regard the measure of curvature of a surface as an inherent property, and the above geometrical definition, which involved a reference to the third dimension, may be dropped. But at this point a caution is necessary. It will appear in :ref:`Chap. III. (§ 176) <efg-176>`, that it is logically impossible to set up a precise coordinate system, in which the coordinates represent spatial magnitudes, without the axiom of Free Mobility, and this axiom, as we have just seen, holds on surfaces only when the measure of curvature is constant. Hence our definition of the measure of curvature will only be *really* free from reference to the third dimension, when we are dealing with a surface of constant measure of curvature—a point which
+
+----
+
+.. [#efg_fn25] For we may consider two different parts of the same surface as corresponding parts of different surfaces; the above proposition then shows that a figure can be reproduced in one part when it has been drawn in another, if the measures of curvature correspond in the two parts.
+
+.. [#efg_fn26] Crelle, Vols, XIX., XX., 1839–40.
+
+.. [#efg_fn27] In this formula, *u*, *v* may be the lengths of lines, or the angles between lines, drawn on the surface, and having thus no necessary reference to a third dimension.

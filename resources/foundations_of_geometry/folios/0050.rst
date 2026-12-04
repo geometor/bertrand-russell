@@ -1,0 +1,23 @@
+:folio: 0050
+:page: 26
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 28)
+:title: Page 26 (§ 28)
+:language: en
+:kind: body
+:status: transcribed
+
+curvature. It is strange, as Klein points out [#efg_fn34]_, that this interpretation, which was known to Riemann and perhaps even to Gauss, should have remained so long without explicit statement. This is the more strange, as Lobatchewsky's *"Géométrie Imaginaire"* had appeared in Crelle, Vol. XVII. [#efg_fn35]_, and Minding's article, from which the interpretation follows at once, had appeared in Crelle, Vol. XIX. Minding had shewn that the Geometry of surfaces of constant negative curvature, in particular as regards geodesic triangles, could be deduced from that of the sphere by giving the radius a purely imaginary value *ia* [#efg_fn36]_. This result, as we have seen, had also been obtained by Lobatchewsky for his Geometry, and yet it took thirty years for the connection to be brought to general notice.
+
+**28.** In Beltrami's Saggio, straight lines are, of course, replaced by geodesics; his coordinates are obtained through a point-by-point correspondence with an auxiliary plane, in which straight lines correspond to geodesics on the surface. Thus geodesics have linear equations, and are always uniquely determined by two points. Distances on the surface, however, are not equal to distances on the plane; thus while the surface is infinite, the corresponding portion of the plane is contained within a certain finite circle. The distance of two points on the surface is a certain function of the coordinates, not the ordinary function of elementary Geometry. These relations of plane and surface are important in connection with Cayley's theory of distance, which we shall have to consider next. If we were to define distance on the plane as that function of the coordinates which gives the corresponding distance on the surface, we should obtain what Klein calls "a plane with a hyperbolic system of measurement (*Massbestimmung*)" in which Cayley's theory of distance would hold. It is evident, however, that the ordinary notion of distance has been presupposed in setting up the coordinate system, so that we do not really
+
+----
+
+.. [#efg_fn34] *Nicht-Euklid*, I. p. 190.
+
+.. [#efg_fn35] This article is more trigonometrical and analytical than the German book, and therefore makes the above interpretation peculiarly evident.
+
+.. [#efg_fn36] Such surfaces are by no means particularly remote. One of them, for example, is formed by the revolution of the common Tractrix
+
+   *x* = *a* sin *φ*, *y* = *a* (log tan :math:`\frac{\varphi}{2}` + cos *φ*).

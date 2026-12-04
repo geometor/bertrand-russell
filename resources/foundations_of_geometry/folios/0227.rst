@@ -1,0 +1,11 @@
+:folio: 0227
+:page: stamp
+:book: foundations_of_geometry
+:unit: 
+:section: archive_boilerplate
+:title: Library Bookbinding Control Mark (6136)
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+*Harvard College Library bookbinding control mark stamp (``6136``).*

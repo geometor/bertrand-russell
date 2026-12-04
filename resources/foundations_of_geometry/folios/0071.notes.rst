@@ -1,0 +1,8 @@
+:folio: 0071
+:page: 47
+:kind: body
+
+Folio 0071 Notes (p. 47)
+========================
+
+Verbatim first-edition transcription of printed page 47 (Cambridge University Press, 1897; Harvard College Library scan ``0071.png``, Internet Archive leaf ``n70``), aligned to unit ``ch_01/sec_03`` (p. 47). Carries authorial footnote(s): [61].

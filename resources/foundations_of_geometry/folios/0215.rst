@@ -1,0 +1,15 @@
+:folio: 0215
+:page: 191
+:book: foundations_of_geometry
+:unit: ch_04/sec_02
+:section: ch_04 (§§ 198–199)
+:title: Page 191 (§§ 198–199)
+:language: en
+:kind: body
+:status: transcribed
+
+first part of this chapter? I reply, it is not empty space, but spatial figures, which sense-perception reveals, and spatial figures, as we have just seen, involve a differentiation of space, and therefore a reference to the matter which is in space. It is spatial figures, also, and not empty space, with which Geometry has to deal. The antinomy discussed above arises then—so it would seem—from the attempt to deal with empty space, rather than with spatial figures and the matter to which they necessarily refer.
+
+**198.** Let us see whether, by this change, we can overcome the antinomy of the point. Spatial figures, we shall now say, are relations between the matter which differentiates empty space. Their divisibility, which seemed to contradict their relational character, may be explained in two ways: first, as holding of the figures considered as parts of empty space, which is itself not a relation; second, as denoting the possibility of continuous change in the relation expressed by the spatial figure. These two ways are, at bottom, the same; for empty space is a possibility of relations, and the figure, when viewed in connection with empty space, thus becomes a *possible* relation, with which other possible relations may be contrasted or compared. But the second way of regarding divisibility is the better way, since it introduces a reference to the matter which differentiates empty space, without which, spatial figures, and therefore Geometry, could not exist. It is empty space, then—so we must conclude—which gives rise to the antinomy in question; for empty space is a bare possibility of relations, undifferentiated and homogeneous, and thus wholly destitute of parts or of thinghood. To speak of parts of a possibility is nonsense; the parts and differentiations arise only through a reference to the matter which is differentiated in space.
+
+**199.** But what nature must we ascribe to this matter, which is to be involved in all geometrical propositions? In criticizing Helmholtz (:ref:`Chap. II. § 73 <efg-73>`), it may be remembered, we decided that Geometry refers to a peculiar and abstract kind of matter, which is not regarded as possessing any causal qualities, as exerting or as subject to the action of forces. And this is the matter, I think, which we require for the needs of the moment. Not that we affirm, of course, that actual matter

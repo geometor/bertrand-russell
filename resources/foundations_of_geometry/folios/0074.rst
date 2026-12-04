@@ -1,0 +1,15 @@
+:folio: 0074
+:page: 50
+:book: foundations_of_geometry
+:unit: ch_01/sec_03, ch_01/sec_04
+:section: ch_01 (§§ 46–47)
+:title: Page 50 (§§ 46–47)
+:language: en
+:kind: body
+:status: transcribed
+
+of Free Mobility in its very strictest sense; the axiom of Monodromy thus becomes mathematically, as well as philosophically, superfluous. This is, from a philosophical standpoint, the most important of Lie's results.
+
+**46.** I have now come to the end of my history of Metageometry. It has not been my aim to give an exhaustive account of even the important works on the subject—in the third period, especially, the names of Poincaré, Pasch, Cremona, Veronese, and others who might be mentioned, would have cried shame upon me, had I had any such object. But I have tried to set forth, as clearly as I could, the principles at work in the various periods, the motives and results of successive theories. We have seen how the philosophical motive, at first predominant, has been gradually extruded by the purely mathematical and technical spirit of most recent Geometers. At first, to discredit the Transcendental Aesthetic seemed, to Metageometers, as important as to advance their science; but from the works of Cayley, Klein or Lie, no reader could gather that Kant had ever lived. We have also seen, however, that as the interest *in* philosophy waned, the interest *for* philosophy increased: as the mathematical results shook themselves free from philosophical controversies, they assumed gradually a stable form, from which further development, we may reasonably hope, will take the form of growth, rather than transformation. The same gradual development out of philosophy might, I believe, be traced in the infancy of most branches of mathematics; when philosophical motives cease to operate, this is, in general, a sign that the stage of uncertainty as to premisses is past, so that the future belongs entirely to mathematical technique. When this stable stage has been attained, it is time for Philosophy to borrow of Science, accepting its final premisses as those imposed by a real necessity of fact or logic.
+
+**47.** Now in discussing the systems of Metageometry, we have found two kinds, radically distinct and subject to different axioms. The historically prior kind, which deals with metrical ideas, discusses, to begin with, the conditions of Free Mobility, which is essential to all measurement of space. It finds the analytical expression of these conditions in the existence of

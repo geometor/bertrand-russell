@@ -1,0 +1,21 @@
+:folio: 0194
+:page: 170
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§§ 171–172)
+:title: Page 170 (§§ 171–172)
+:language: en
+:kind: body
+:status: transcribed
+
+Distance is, in short, a periodic function like angle. Thus such a state of things rather confirms than destroys my contention, that distance depends on a curve uniquely determined by two points. For as soon as we drop this unique determination, we see ambiguities creeping into our expression for distance. Distance still has a set of *discrete* values, corresponding to the fact that, given one point, the straight line is uniquely determined for all other points but one, the antipodal point. It is tempting to go on, and say: If through *every* pair of points there were an infinite number of the curves used in measuring distance, distance would be able, for the same pair of points, to take, not only a discrete series, but an infinite *continuous* series of values.
+
+**171.** This, however, is mere speculation. I come now to the *pièce de résistance* of my argument. The ambiguity in spherical space arose, as we saw, from a relation of *magnitude* to the rest of space—such a relation being unaltered by a motion of the two points, and therefore falling outside our introductory reasoning. But what is this relation of magnitude? Simply a relation of the *distance* between the two points to a *distance* given in the nature of the space in question. It follows that such a relation *presupposes* a measure of distance, and need not, therefore, be contemplated in any argument which deals with the *à priori* requisites for the possibility of definite distances [#efg_fn174]_.
+
+**172.** I have now shown, I hope conclusively, that spherical space affords no objection to the apriority of my axiom. Any two points have one relation, their distance, which is independent of the rest of space, and this relation requires, as its measure, a curve uniquely determined by those two points. I might have taken the bull by the horns, and said: Two points *can* have no relation but what is given by lines which join them, and therefore, if they have a relation independent of the rest of space, there must be one line joining them which they completely determine. Thus James says [#efg_fn175]_\ :
+
+----
+
+.. [#efg_fn174] Nor in any argument which, like those of projective Geometry, avoids the notion of magnitude or distance altogether. It follows that the propositions of projective Geometry apply, without reserve, to spherical space, since the exception to the axiom of the straight line arises only on metrical ground.
+
+.. [#efg_fn175] *Psychology*, Vol. II. pp. 149–150.

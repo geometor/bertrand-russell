@@ -1,0 +1,21 @@
+:folio: 0026
+:page: 2
+:book: foundations_of_geometry
+:unit: introduction/sec_01
+:section: introduction (§§ 2–3)
+:title: Page 2 (§§ 2–3)
+:language: en
+:kind: body
+:status: transcribed
+
+accept, however, for the moment, the Kantian formulation, and endeavour to give precision to the terms *à priori* and *subjective*.
+
+**2.** One of the great difficulties, throughout this controversy, is the extremely variable use to which these words, as well as the word *empirical*, are put by different authors. To Kant, who was nothing of a psychologist, *à priori* and *subjective* were almost interchangeable terms [#efg_fn1]_; in modern usage there is, on the whole, a tendency to confine the word *subjective* to Psychology, leaving *à priori* to do duty for Epistemology. If we accept this differentiation, we may set up, corresponding to the problems of these two sciences, the following provisional definitions: *à priori* applies to any piece of knowledge which, though perhaps elicited by experience, is *logically* presupposed in experience: *subjective* applies to any mental state whose immediate cause lies, not in the external world, but within the limits of the subject. The latter definition, of course, is framed exclusively for Psychology: from the point of view of physical Science all mental states are subjective. But for a Science whose matter, strictly speaking, is *only* mental states, we require, if we are to use the word to any purpose, some differentia among mental states, as a mark of a more special subjectivity on the part of those to which this term is applied.
+
+Now the only mental states whose immediate causes lie in the external world are *sensations*. A pure sensation is, of course, an impossible abstraction—we are never wholly passive under the action of an external stimulus—but for the purposes of Psychology the abstraction is a useful one. Whatever, then, is not sensation, we shall, in Psychology, call subjective. It is in sensation alone that we are directly affected by the external world, and only here does it give us direct information about itself.
+
+**3.** Let us now consider the epistemological question, as to the sort of knowledge which can be called *à priori*. Here we have nothing to do—in the first instance, at any rate—with the cause or genesis of a piece of knowledge; we accept knowledge as a datum to be analysed and classified. Such analysis will reveal a formal and a material element in
+
+----
+
+.. [#efg_fn1] Cf. Erdmann, *Axiome der Geometrie*, p. 111: "Für Kant sind Apriorität und ausschliessliche Subjectivität allerdings Wechselbegriffe."

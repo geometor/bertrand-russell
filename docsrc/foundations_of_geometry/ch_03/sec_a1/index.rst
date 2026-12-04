@@ -2,8 +2,8 @@
 :type: section
 :order: 1
 :canonical_id: III.A.1
-:folio: §102
-:folios: §102, §103, §104, §105, §106, §107, §108, §109, §110
+:folio: 0141
+:folios: 0141, 0142, 0143, 0144, 0145, 0146
 :page: 117
 :title: The Nature and Qualitative Postulates of Projective Geometry
 :excerpt: Formulates the qualitative postulates of projective geometry—homogeneity, unique straight-line determination, and plane incidence—prior to all metrical distance.
@@ -22,6 +22,8 @@ The Nature and Qualitative Postulates of Projective Geometry
 
 § 102. Projective Geometry does not deal with magnitude, and applies to all spaces alike
 ----------------------------------------------------------------------------------------
+
+.. _efg-p117:
 
 **102.** Projective Geometry proper, as we saw in Chapter I., does not employ the conception of magnitude, and does not, therefore, require those axioms which, in the systems of the second or metrical period, were required solely to render possible the application of magnitude to space. But we saw, also, that Cayley's reduction of metrical to projective properties was purely technical and philosophically irrelevant. Now it is in metrical properties alone—apart from the exception to the axiom of the straight line, which itself, however, presupposes metrical properties [#efg_fn116]_—that non-Euclidean and Euclidean spaces differ. The properties dealt with by projective Geometry, therefore, in so far as these are obtained without the use of imaginaries, are properties common to all spaces. Finally, the differences which appear between the Geometries of different spaces of the same curvature—*e.g.* between the Geometries of the plane and the cylinder—are differences in projective properties [#efg_fn117]_. Thus the necessity which arises, in metrical Geometry, for further qualifications besides those of constant curvature, disappears when our general space is defined by purely projective properties.
 

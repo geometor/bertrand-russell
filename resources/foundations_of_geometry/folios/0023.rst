@@ -1,0 +1,37 @@
+:folio: 0023
+:page: xv
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xv)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xv)
+
+* **175.** Hence the axiom of distance, also, is à priori in a double sense — p. 172
+* **176.** No metrical coordinate system can be set up without the straight line — p. 174
+* **177.** No axioms besides the above three are necessary to metrical Geometry — p. 175
+* **178.** But these three are necessary to the direct measurement of any continuum — p. 176
+* **179.** Two philosophical questions remain for a final chapter — p. 177
+
+**CHAPTER IV.**
+
+**PHILOSOPHICAL CONSEQUENCES.**
+
+
+* **180.** What is the relation to experience of a form of externality in general? — p. 178
+* **181.** This form is the class-conception, containing every possible intuition of externality; and some such intuition is necessary to experience — p. 178
+* **182.** What relation does this view bear to Kant's? — p. 179
+* **183.** It is less psychological, since it does not discuss whether space is given in sensation, — p. 180
+* **184.** And maintains that not only space, but any form of externality which renders experience possible, must be given in sense-perception — p. 181
+* **185.** Externality should mean, not externality to the Self, but the mutual externality of presented things — p. 181
+* **186.** Would this be unknowable without a given form of externality? — p. 182
+* **187.** Bradley has proved that space and time preclude the existence of mere particulars, — p. 182
+* **188.** And that knowledge requires the This to be neither simple nor self-subsistent — p. 183
+* **189.** To prove that experience requires a form of externality, I assume that all knowledge requires the recognition of identity in difference — p. 184
+* **190.** Such recognition involves time — p. 184
+* **191.** And some other form giving simultaneous diversity — p. 185
+* **192.** The above argument has not deduced sense-perception from the categories, but has shown the former, unless it contains a certain element, to be unintelligible to the latter — p. 186
+* **193.** How to account for the realization of this element, is a question for metaphysics — p. 187

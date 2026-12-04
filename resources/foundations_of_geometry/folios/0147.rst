@@ -1,0 +1,25 @@
+:folio: 0147
+:page: 123
+:book: foundations_of_geometry
+:unit: ch_03/sec_a2
+:section: ch_03 (§ 112)
+:title: Page 123 (§ 112)
+:language: en
+:kind: body
+:status: transcribed
+
+points of intersection have the same anharmonic ratio as the four points we started with. Thus, in the figure, :g:`abcd <0147.g1:[ a d ]>`, :g:`a′b′c′d′ <0147.g1:[ a1 d1 ]>`, :g:`a″b″c″d″ <0147.g1:[ a2 d2 ]>`, all have the same anharmonic ratio. The reciprocal relation holds for the anharmonic ratio of four straight lines. Here we have, plainly, the required basis for a qualitative definition. The definition must be as follows:
+
+.. picture:: 0147.g1.svg
+   :alt: Fig. 6 (p. 123, § 111) — Central projection of collinear ranges abcd, a'b'c'd', a''b''c''d'' from O
+   :caption: Fig. 6 (p. 123, § 111) — Central projection of collinear points :math:`a, b, c, d` from :math:`O` onto :math:`a', b', c', d'` and :math:`a'', b'', c'', d''` preserving anharmonic ratio.
+
+Two sets of four points each are defined as having the same anharmonic ratio, when (1) each set of four lies in one straight line, and (2) corresponding points of different sets lie two by two on four straight lines through a single point, or when both sets have this relation to any third set [#efg_fn123]_. And reciprocally: Two sets of four straight lines are defined as having the same anharmonic ratio when (1) each set of four passes through a single point, and (2) corresponding lines of different sets pass, two by two, through four points in one straight line, or when both sets have this relation to any third set.
+
+Two sets of points or of lines, which have the same anharmonic ratio, are treated by projective Geometry as equivalent: this qualitative equivalence replaces the quantitative equality of metrical Geometry, and is obviously included, by its definition, in the above account of projective transformations in general.
+
+**112.** We have next to consider the quadrilateral
+
+----
+
+.. [#efg_fn123] There is no corresponding property of *three* points on a line, because they can be projectively transformed into any other three points on the same line. See :ref:`§ 120. <efg-120>`

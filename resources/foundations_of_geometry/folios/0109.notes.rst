@@ -1,0 +1,8 @@
+:folio: 0109
+:page: 85
+:kind: body
+
+Folio 0109 Notes (p. 85)
+========================
+
+Verbatim first-edition transcription of printed page 85 (Cambridge University Press, 1897; Harvard College Library scan ``0109.png``, Internet Archive leaf ``n108``), aligned to unit ``ch_02/sec_03_helmholtz`` (p. 85).

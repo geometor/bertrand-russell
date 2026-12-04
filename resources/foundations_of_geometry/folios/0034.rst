@@ -1,0 +1,29 @@
+:folio: 0034
+:page: 10
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (§§ 12–13)
+:title: Page 10 (§§ 12–13)
+:language: en
+:kind: body
+:status: transcribed
+
+mathematical development, which seem of logical or philosophical importance.
+
+.. rubric:: First Period.
+
+**12.** The originator of the whole system, *Gauss*, does not appear, as regards strictly non-Euclidean Geometry, in any of his hitherto published papers, to have given more than results; his proofs remain unknown to us. Nevertheless he was the first to investigate the consequences of denying the axiom of parallels [#efg_fn8]_, and in his letters he communicated these consequences to some of his friends, among whom was Wolfgang Bolyai. The first mention of the subject in his letters occurs when he was only 18; four years later, in 1799, writing to W. Bolyai, he enunciates the important theorem that, in hyperbolic Geometry, there is a maximum to the area of a triangle. From later writings it appears that he had worked out a system nearly, if not quite, as complete as those of Lobatchewsky and Bolyai [#efg_fn9]_.
+
+It is important to remember, however, that Gauss's work on curvature, which *was* published, laid the foundation for the whole method of the second period, and was undertaken, according to Riemann and Helmholtz [#efg_fn10]_, with a view to an (unpublished) investigation of the foundations of Geometry. His work in this direction will, owing to its method, be better treated of under the second period, but it is interesting to observe that he stood, like many pioneers, at the head of two tendencies which afterwards diverged.
+
+**13.** *Lobatchewsky*, a professor in the University of Kasan, first published his results, in their native Russian, in the proceedings of that learned body for the years 1829–1830. Owing to this double obscurity of language and place, they attracted little attention, until he translated them into French [#efg_fn11]_
+
+----
+
+.. [#efg_fn8] Veronese (op. cit. p. 638) denies the priority of Gauss in the invention of a non-Euclidean system, though he admits him to have been the first to regard the axiom of parallels as indemonstrable. His grounds for the former assertion seem scarcely adequate: on the evidence against it, see Klein, *Nicht-Euklid*, I. pp. 171–174.
+
+.. [#efg_fn9] V. *Briefwechsel mit Schumacher*, Bd. II. p. 268.
+
+.. [#efg_fn10] f. Helmholtz, Wiss. Abh. II. p. 611.
+
+.. [#efg_fn11] Crelle's Journal, 1837.

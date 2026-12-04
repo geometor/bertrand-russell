@@ -1,0 +1,19 @@
+:folio: 0028
+:page: 4
+:book: foundations_of_geometry
+:unit: introduction/sec_02
+:section: introduction (§§ 6–7)
+:title: Page 4 (§§ 6–7)
+:language: en
+:kind: body
+:status: transcribed
+
+so far as those things are concerned, must be given up. There will be no discussion, accordingly, throughout this Essay, of the relation of the *à priori* to the subjective—a relation which cannot determine what pieces of knowledge are *à priori*, but rather depends on that determination, and belongs, in any case, rather to Metaphysics than to Epistemology.
+
+**6.** As I have ventured to use the word *à priori* in a slightly unconventional sense, I will give a few elucidatory remarks of a general nature.
+
+The *à priori*, since Kant at any rate, has generally stood for the necessary or apodeictic element in knowledge. But modern logic has shown that necessary propositions are always, in one aspect at least, hypothetical. There may be, and usually is, an implication that the connection, of which necessity is predicated, has some existence, but still, necessity always points beyond itself to a *ground* of necessity, and asserts this ground rather than the actual connection. As Bradley points out, "arsenic poisons" remains true, even if it is poisoning no one. If, therefore, the *à priori* in knowledge be primarily the necessary, it must be the necessary on some hypothesis, and the *ground* of necessity must be included as *à priori*. But the ground of necessity is, so far as the necessary connection in question can show, a mere fact, a merely categorical judgment. Hence necessity alone is an insufficient criterion of apriority.
+
+To supplement this criterion, we must supply the hypothesis or ground, on which alone the necessity holds, and this ground will vary from one science to another, and even, with the progress of knowledge, in the same science at different times. For as knowledge becomes more developed and articulate, more and more necessary connections are perceived, and the merely categorical truths, though they remain the foundation of apodeictic judgments, diminish in relative number. Nevertheless, in a fairly advanced science such as Geometry, we can, I think, pretty completely supply the appropriate ground, and establish, within the limits of the isolated science, the distinction between the necessary and the merely assertorical.
+
+**7.** There are two grounds, I think, on which necessity may be sought within any science. These may be (very roughly) distinguished as the ground which Kant seeks in the

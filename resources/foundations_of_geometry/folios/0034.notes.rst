@@ -1,0 +1,8 @@
+:folio: 0034
+:page: 10
+:kind: body
+
+Folio 0034 Notes (p. 10)
+========================
+
+Verbatim first-edition transcription of printed page 10 (Cambridge University Press, 1897; Harvard College Library scan ``0034.png``, Internet Archive leaf ``n33``), aligned to unit ``ch_01/sec_01`` (§§ 12–13). Carries authorial footnote(s): [8], [9], [10], [11].

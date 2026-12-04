@@ -1,0 +1,8 @@
+:folio: 0105
+:page: 81
+:kind: body
+
+Folio 0105 Notes (p. 81)
+========================
+
+Verbatim first-edition transcription of printed page 81 (Cambridge University Press, 1897; Harvard College Library scan ``0105.png``, Internet Archive leaf ``n104``), aligned to unit ``ch_02/sec_03_helmholtz`` (§ 74). Carries authorial footnote(s): [92].

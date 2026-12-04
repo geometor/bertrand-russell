@@ -1,0 +1,8 @@
+:folio: 0159
+:page: 135
+:kind: body
+
+Folio 0159 Notes (p. 135)
+=========================
+
+Verbatim first-edition transcription of printed page 135 (Cambridge University Press, 1897; Harvard College Library scan ``0159.png``, Internet Archive leaf ``n158``), aligned to unit ``ch_03/sec_a4`` (§ 127). Carries authorial footnote(s): [132], [133].

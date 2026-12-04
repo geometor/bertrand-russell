@@ -1,0 +1,8 @@
+:folio: 0073
+:page: 49
+:kind: body
+
+Folio 0073 Notes (p. 49)
+========================
+
+Verbatim first-edition transcription of printed page 49 (Cambridge University Press, 1897; Harvard College Library scan ``0073.png``, Internet Archive leaf ``n72``), aligned to unit ``ch_01/sec_03`` (p. 49).

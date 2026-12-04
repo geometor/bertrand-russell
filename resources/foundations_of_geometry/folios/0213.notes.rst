@@ -1,0 +1,8 @@
+:folio: 0213
+:page: 189
+:kind: body
+
+Folio 0213 Notes (p. 189)
+=========================
+
+Verbatim first-edition transcription of printed page 189 (Cambridge University Press, 1897; Harvard College Library scan ``0213.png``, Internet Archive leaf ``n212``), aligned to unit ``ch_04/sec_02`` (§ 196). Carries authorial footnote(s): [190], [191].

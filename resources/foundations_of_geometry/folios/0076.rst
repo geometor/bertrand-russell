@@ -1,0 +1,27 @@
+:folio: 0076
+:page: 52
+:book: foundations_of_geometry
+:unit: ch_01/sec_04
+:section: ch_01 (§§ 49–50)
+:title: Page 52 (§§ 49–50)
+:language: en
+:kind: body
+:status: transcribed
+
+not expect to find the same axioms, though perhaps under a different form, in projective Geometry?
+
+**49.** This expectation will not be disappointed. The above three axioms, as we shall see hereafter, are one and all philosophically equivalent to the homogeneity of space, and this in turn is equivalent to the axioms of projective Geometry. The axioms of projective Geometry, in fact, may be roughly stated thus:
+
+I. Space is continuous and infinitely divisible; the zero of extension, resulting from infinite division, is called a Point. All points are qualitatively similar, and distinguished by the mere fact that they lie outside one another.
+
+II. Any two points determine a unique figure, the straight line; two straight lines, like two points, are qualitatively similar, and distinguished by the mere fact that they are mutually external.
+
+III. Three points not in one straight line determine a unique figure, the plane, and four points not in one plane determine a figure of three dimensions. This process may, so far as can be seen *à priori*, be continued, without in any way interfering with the possibility of projective Geometry, to five or to *n* points. But projective Geometry requires, as an axiom, that the process should stop with some positive integral number of points, after which, any fresh point is contained in the figure determined by those already given. If the process stops with (*n* + 1) points, our space is said to have *n* dimensions.
+
+These three axioms, it will be seen, are the equivalents of the three axioms of metrical Geometry [#efg_fn65]_, expressed without reference to quantity. We shall find them to be deducible, as before, from the homogeneity of space, or, more generally still, from the possibility of experiencing externality. They will therefore appear as *à priori*, as essential to the existence of any Geometry and to experience of an external world as such.
+
+**50.** That some logical necessity is involved in these axioms might, I think, be inferred as probable, from their historical development alone. For the systems of Metageometry have not, in general, been set up as more likely to fit facts than the
+
+----
+
+.. [#efg_fn65] Axiom II. of the metrical triad corresponds to Axiom III. of the projective, and *vice versâ*.

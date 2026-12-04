@@ -1,0 +1,13 @@
+:folio: 0108
+:page: 84
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (§ 79)
+:title: Page 84 (§ 79)
+:language: en
+:kind: body
+:status: transcribed
+
+**79.** As regards the third point, the impossibility of applying conceptions of magnitude to space as a whole, a longer argument will be necessary, for we are concerned, here, with the whole question of the logical nature of judgments of magnitude. As we had before too much comparison for our needs, so we have now too little. I will endeavour to explain this point, which is of great importance, and underlies, I think, most of the philosophical fallacies of Riemann's school.
+
+A judgment of magnitude is always a judgment of comparison, and what is more, the comparison is never concerned with quality, but only with quantity. Quality, in the judgment of magnitude, is supposed identical, in the object whose magnitude is stated, and in the unit with which it is compared. But quality, except in pure number, and in pure quantity as dealt with by the Calculus, is always present, and is partly absorbed into quantity, partly untouched by the judgment of magnitude. As Bosanquet says (Logic, Vol. I. p. 124); "Quantitative comparison is not *prima facie* coordinate with qualitative, but rather stands in its place as the *effect of comparison on quality*, which so far as comparable *becomes quantity*, and so far as incomparable furnishes the distinction of parts essential to the quantitative whole" (italics in the original). Thus, if we are to regard space as a magnitude, we must be able to adduce all those series of instances of which Erdmann speaks, and which, for the conception of space, seemed irrelevant. But it remains to be proved that the comparison, which we *can* institute between various spaces, is capable of expression in a quantitative form. Rather it would seem that the difference of quality is such as to preclude quantitative comparison between different spaces, and therefore also to preclude all judgments of magnitude about space as a whole. Here an exception might seem to be demanded by non-Euclidean spaces, whose space-constants give a definite magnitude, inherent in space as a whole, and therefore, one might think, characterizing space as a magnitude. But this is a mistake. For the space-constant, in such spaces, is the ultimate unit, the fixed term in all quantitative comparison; it is itself, therefore, destitute of quantity, since there is no independently given magnitude with which to compare it. A non-Euclidean

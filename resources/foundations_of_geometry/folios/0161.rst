@@ -1,0 +1,19 @@
+:folio: 0161
+:page: 137
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 130–131)
+:title: Page 137 (§§ 130–131)
+:language: en
+:kind: body
+:status: transcribed
+
+necessity, as purely relative—a position can have no intrinsic quality, for our form consists of pure externality, and externality contains no shadow or trace of an intrinsic quality. Thus we obtain our fundamental postulate, the relativity of position, or, as we may put it, the complete absence, on the part of our form, of any vestige of thinghood.
+
+The same argument may also be stated as follows: If we abstract the conception of externality, and endeavour to deal with it *per se*, it is evident that we must obtain an object alike destitute of elements and of totality. For we have abstracted from the diverse matter which filled our form, while any element, or any whole, would retain some of the qualities of a matter. Either an element or a whole, in fact, would have to be a thing not external to itself, and would thus contain something not pure externality. Hence arise infinite divisibility, with the self-contradictory notion of the point, in the search for elements, and unbounded extension, with the contradiction of an infinite regress or a vicious circle, in the search for a completed whole. Thus again, our form contains neither elements nor totality, but only endless relations—the terms of these relations being excluded by our abstraction from the matter which fills our form.
+
+**130.** In like manner we can deduce the homogeneity of our form. The diversity of content, which was possible only within the form of externality, has been abstracted from, leaving nothing but the bare possibility of diversity, the bare principle of differentiation, itself uniform and undifferentiated. For if diversity presupposes such a form, the form cannot, unless it were contained in a fresh form, be itself diverse or differentiated.
+
+Or we may deduce the same property from the relativity of position. For any quality in one position, by which it was marked out from another, would be necessarily more or less intrinsic, and would contradict the pure relativity. Hence all positions are qualitatively alike, *i.e.* the form is homogeneous throughout.
+
+**131.** From what has been said of homogeneity and relativity, follows one of the strangest properties of a form of externality. This property is, that the relation of externality

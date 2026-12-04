@@ -1,0 +1,8 @@
+:folio: 0047
+:page: 23
+:kind: body
+
+Folio 0047 Notes (p. 23)
+========================
+
+Verbatim first-edition transcription of printed page 23 (Cambridge University Press, 1897; Harvard College Library scan ``0047.png``, Internet Archive leaf ``n46``), aligned to unit ``ch_01/sec_02`` (§ 25).

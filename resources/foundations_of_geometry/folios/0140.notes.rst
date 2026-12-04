@@ -1,0 +1,8 @@
+:folio: 0140
+:page: 116
+:kind: body
+
+Folio 0140 Notes (p. 116)
+=========================
+
+Verbatim first-edition transcription of printed page 116 (Cambridge University Press, 1897; Harvard College Library scan ``0140.png``, Internet Archive leaf ``n139``), aligned to unit ``ch_02/sec_06_delboeuf`` (p. 116).

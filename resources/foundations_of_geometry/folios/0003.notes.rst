@@ -1,0 +1,8 @@
+:folio: 0003
+:page: bookplate
+:kind: archive_boilerplate
+
+Folio 0003 Notes (p. bookplate)
+===============================
+
+Library provenance bookplate of the digitized Harvard College Library first-edition copy (``anessayonfounda01russgoog``).

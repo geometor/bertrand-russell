@@ -1,0 +1,17 @@
+:folio: 0073
+:page: 49
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 49)
+:title: Page 49 (p. 49)
+:language: en
+:kind: body
+:status: transcribed
+
+give possible motions, it is necessary, by Helmholtz's second axiom, that it should leave invariant some function of the coordinates of any two points. This eliminates several of the groups previously enumerated, each of which he discusses in turn. He is thus led to the following results:
+
+I. *In two dimensions*, if free mobility is to hold *universally*, there are no groups satisfying Helmholtz's first three axioms, except those which give the ordinary Euclidean and non-Euclidean motions; but if it is to hold only *within a certain region*, there is also a possible group in which the curve described by any point in a rotation is not closed, but an equiangular spiral. To exclude this possibility, Helmholtz's axiom of Monodromy is required.
+
+II. *In three dimensions*, the results go still more against Helmholtz. Assuming free mobility only *within a certain region*, we have to distinguish two cases: *Either* free mobility holds, within that region, absolutely without exception, *i.e.* when one point is held fast, *every* other point within the region can move freely over a surface: in this case the axiom of Monodromy is unnecessary, and the first three axioms suffice to define our group as that of Euclidean and non-Euclidean motions. *Or* free mobility, within the specified region, holds only of every point *of general position*, while the points of a certain line, when one point is fixed, are only able to move on that line, not on a surface: when this is the case, other groups are possible, and can only be excluded by Helmholtz's fourth axiom.
+
+Having now stated the purely mathematical results of Lie's investigations, we may return to philosophical considerations, by which Helmholtz's work was mainly motived. It becomes obvious, not only that exceptions within a certain region, but also that limitation to a certain region, of the axiom of Free Mobility, are philosophically quite impossible and inconceivable. How can a certain line, or a certain surface, form an impassable barrier in space, or have any mobility different in kind from that of all other lines or surfaces? The notion cannot, in philosophy, be permitted for a moment, since it destroys that most fundamental of all the axioms, the homogeneity of space. We not only may, therefore, but must take Helmholtz's axiom

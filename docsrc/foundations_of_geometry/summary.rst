@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: An Essay on the Foundations of Geometry (1897) — Treatise Summary
-:layout: book
 
 .. _efg-book-summary:
 

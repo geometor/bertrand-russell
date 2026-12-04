@@ -2,8 +2,8 @@
 :type: section
 :order: 1
 :canonical_id: Preface
-:folio: Preface
-:folios: Preface
+:folio: 0013
+:folios: 0013, 0014
 :page: v
 :title: Preface & Dedication (1897)
 :excerpt: Presents the dedication to A. N. Whitehead and Russell's preface framing the philosophical inquiry into non-Euclidean and projective axioms.

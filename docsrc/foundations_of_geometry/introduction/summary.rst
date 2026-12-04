@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Introduction: Our Problem Defined — Chapter Summary
-:layout: book
 
 .. _efg-intro-chapter-summary:
 

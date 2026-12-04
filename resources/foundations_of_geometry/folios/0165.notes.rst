@@ -1,0 +1,8 @@
+:folio: 0165
+:page: 141
+:kind: body
+
+Folio 0165 Notes (p. 141)
+=========================
+
+Verbatim first-edition transcription of printed page 141 (Cambridge University Press, 1897; Harvard College Library scan ``0165.png``, Internet Archive leaf ``n164``), aligned to unit ``ch_03/sec_a4`` (§ 135). Carries authorial footnote(s): [141], [142].

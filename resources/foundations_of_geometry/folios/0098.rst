@@ -1,0 +1,19 @@
+:folio: 0098
+:page: 74
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann
+:section: ch_02 (§ 69)
+:title: Page 74 (§ 69)
+:language: en
+:kind: body
+:status: transcribed
+
+an analogy with heat. The dictum "Nihil est in intellectu quod non fuerit ante in sensu," would unquestionably be true, if for *intellect* we were to substitute *imagination*; it is vain, therefore, *if* our actual space be Euclidean, to hope for a power of *imagining* a non-Euclidean space. What Helmholtz might, I believe with perfect truth, have urged against Land, is that the image we actually have of space is not sufficiently accurate to exclude, in the actual space we know, all possibility of a slight departure from the Euclidean type. But in maintaining that we cannot imagine, though we can conceive and describe, a space different from that we actually have, Land is, in my opinion, unquestionably in the right. For a pure Kantian, who maintains, with Land, that none of the axioms can be proved, this question is of great importance. But if, as I have maintained, some of the axioms are susceptible of a transcendental proof, while the others can be verified empirically, the question is freed from psychological implications, and the imaginability or non-imaginability of metageometrical spaces becomes unimportant.
+
+**69.** We come now to the third and most important question, the relation of Geometry to Mechanics. There are three senses in which Helmholtz's appeal to rigid bodies may be taken: the first, I think, is the sense in which he originally intended it; the second seems to be the sense which he adopted in his defence against Land; while the third is admitted by Land, and will be admitted in the following argument. These three senses are as follows:
+
+**(1)** It may be asserted that the actual meaning of the axiom of Free Mobility lies in the assertion of empirical rigid bodies, and that the two propositions are equivalent to one another. This is certainly false.
+
+**(2)** The axiom of Free Mobility, it may be said, is logically distinguishable from the assertion of rigid bodies, and may even be not empirical; but it is barren, even for pure Geometry, without the aid of measures, which must themselves be empirical rigid bodies. This sense is more plausible than the first, but I believe we can show that, in this sense also, the proposition is false.
+
+**(3)** For pure Geometry and the abstract study of space,

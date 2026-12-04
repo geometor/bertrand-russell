@@ -1,0 +1,19 @@
+:folio: 0166
+:page: 142
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§ 136)
+:title: Page 142 (§ 136)
+:language: en
+:kind: body
+:status: transcribed
+
+may occupy the same space, but only at different times: two things may exist simultaneously, but only at different places. A form of one dimension, therefore, could not, by itself, allow that change of the relations of externality, by which alone a varied world of interrelated things can be brought into consciousness. In a one-dimensional space, for example, only a single object, which must appear as a point, or two objects at most, one in front and one behind, could ever be perceived. Thus two or more dimensions seem an essential condition of anything worth calling an experience of interrelated things.
+
+**136.** It may be objected, to this argument, that its validity depends upon the assumption that the change of a relation of externality must be continuous. Both to make and to meet this objection, in a manner which shall not imply time, seems almost impossible. For we cannot speak of change, whether continuous or discrete, without imagining time. Let us, therefore, allow time to be known, and discuss whether the temporal change, in any other form of externality, is necessarily continuous [#efg_fn143]_. We must reply, I think, that continuity is necessary. The change of relation, in our non-temporal form, may be safely described as motion, and the law of Causality—since we have already assumed time—may be applied to this motion. It then follows that discrete motion would involve a finite effect from an infinitesimal cause, for a cause acting only for a moment of time would be infinitesimal. It involves, also, a validity in the point of time, whereas what is valid in any form of externality is not, as we have already seen, the infinitesimal and self-contradictory element resulting from infinite division, but the finite relation which mathematics analyzes into vanishing elements. Hence change must be continuous, and the possibility of serial arrangement holds good.
+
+In a one-dimensional form other than time, the same argument must hold. For something analogous to Causality would be necessary to experience, and the relativity of the form would still necessarily hold. Hence, since only these two
+
+----
+
+.. [#efg_fn143] On the insufficiency of time alone, see :ref:`Chapter IV. § 191. <efg-191>`

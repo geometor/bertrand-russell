@@ -1,0 +1,8 @@
+:folio: 0164
+:page: 140
+:kind: body
+
+Folio 0164 Notes (p. 140)
+=========================
+
+Verbatim first-edition transcription of printed page 140 (Cambridge University Press, 1897; Harvard College Library scan ``0164.png``, Internet Archive leaf ``n163``), aligned to unit ``ch_03/sec_a4`` (§§ 133–134).

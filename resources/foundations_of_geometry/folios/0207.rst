@@ -1,0 +1,13 @@
+:folio: 0207
+:page: 183
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§ 188)
+:title: Page 183 (§ 188)
+:language: en
+:kind: body
+:status: transcribed
+
+consider that, if any *mere* particular existed, all judgment and inference as to that particular would be impossible, since all judgment and inference necessarily operate by means of universal. But all reality is constructed from the *This* of immediate presentation, from which judgment and inference necessarily spring. Owing, however, to the continuity and relativity of space and time, no *This* can be regarded either as simple or as self-subsistent. Every *This*, on the one hand, can be analyzed into *Thises*, and on the other hand, is found to be necessarily related to other things, outside the limits of the given object of sense-perception. This function of space and time is presupposed in the following statement from Bosanquet's Logic (Vol. I. pp. 77–78): "Reality is given for me *in* present sensuous perception, and *in* the immediate feeling of my own sentient existence that goes with it. The real world, as a definite organized system, is *for me* an extension of this present sensation and self feeling by means of judgment, and it is the essence of judgment to effect and sustain such an extension.... The subject in every judgment of Perception is some given spot or point in sensuous contact with the percipient self. But, as all reality is continuous, the subject is not *merely* this given spot or point."
+
+**188.** This doctrine of Bradley and Bosanquet is the converse of the epistemological doctrine I have to advocate. Owing to the continuity and relativity of space and time, they say, we are able to construct a systematic world, by judgment and inference, out of that fragmentary and yet necessarily complex existence which is given in sense-perception. My contention is, conversely, that since all knowledge is necessarily derived by an extension of the *This* of sense-perception, and since such extension is only possible if the *This* has that fragmentary and yet complex character conferred by a form of externality, therefore some form of externality, given with the *This*, is essential to all knowledge, and is thus logically *à priori*. Bradley's argument, if sound, already proves this contention; for while, on the one hand, he uses no properties of space and time but those which belong to every form of externality, he proves, on the other hand, that judgment and inference require the *This* to be neither single nor self-subsistent. But I will

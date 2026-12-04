@@ -1,0 +1,25 @@
+:folio: 0204
+:page: 180
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§ 183)
+:title: Page 180 (§ 183)
+:language: en
+:kind: body
+:status: transcribed
+
+to authoritative criticisms, to establish the legitimacy of my divergence from him.
+
+**183.** In the first place, the psychological element is much larger in Kant's thesis than in mine. I shall contend, it is true, that a form of externality, if it is to do its work, must not be a mere conception or a mere inference, but must be a given element in sense-perception—not, of course, originally given in isolation, but discoverable, through analysis, by attention to the object of sense-perception [#efg_fn179]_. But Kant contended, not only that this element is given, but also that it is subjective. Space, for him, is, on the one hand, not conceptual, but on the other hand, not sensational. It forms, for him, no part of the data of sense, but is added by a subjective intuition, which he regards as not only logically, but psychologically, prior to objects in space [#efg_fn180]_.
+
+This part of Kant's argument is wholly irrelevant for us. Whether a form of externality be given in sense, or in a pure intuition, is for us unimportant, since we neglect the question as to the connection of the *à priori* and the subjective; while the temporal priority of space to objects in it has been generally recognized as irrelevant to Epistemology, and has often been regarded as forming no part of Kant's thesis [#efg_fn181]_. If we call intuitional whatever is given in sense-perception, then we may contend that a form of externality must be intuitional; but whether it is a pure intuition, in Kant's sense, or not, is irrelevant to us, as is its priority to the objects in it.
+
+That the non-sensational nature of space is no essential part of Kant's *logical* teaching, appears from an examination of his argument. He has made, in the introduction, the purely logical distinction of matter and form, but has given to this distinction, in the very moment of suggesting it, a psychological implication. This he does by the assertion that the form, in which the matter of sensations is ordered, cannot itself be sensational. From this assumption it follows, of course, that space cannot be sensational. But the assumption is
+
+----
+
+.. [#efg_fn179] I speak of sense-perception instead of sensation, so as not to prejudge the issue as to the sensational nature of space.
+
+.. [#efg_fn180] See Vaihinger's *Commentar*, II. pp. 86–7, 168–171.
+
+.. [#efg_fn181] See Caird, *Critical Philosophy of Kant*, Vol. I. p. 287.

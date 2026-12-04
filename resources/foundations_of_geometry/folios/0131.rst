@@ -1,0 +1,15 @@
+:folio: 0131
+:page: 107
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§ 95)
+:title: Page 107 (§ 95)
+:language: en
+:kind: body
+:status: transcribed
+
+another world, and have no corresponding relation to *OX*—this is a possibility only excluded by our unavoidable spatial images. At this point comes the crux of the argument. *That OZ*, says Lotze, which, besides being perpendicular to *OY*, is also perpendicular to *OX*, must be among the series of *OY*\ 's, for these were defined only by perpendicularity to *OX*. *Hence*, he concludes, there can only be even a third dimension if *OZ* coincides with one, and—as soon as *OX* is considered fixed—with *only* one, of the many members of the *OY* series.
+
+In this argument it is difficult—to me at any rate—to see any force at all. The only way I can account for it is, to suppose that Lotze has neglected the possibility of any but single infinities. On this interpretation, the argument might be stated thus: There is an infinite series of continuously varying *OY*\ 's; to the common property of these, we add another property, which will divide their total number by infinity. The remaining *OZ*, therefore, must be uniquely determined. The same form of argument, however, would prove that two surfaces can only cut one another in a single point, and numberless other absurdities. The fact is, that infinities may be of different orders. For example, the number of points in a line may be taken as a single infinity, and so may the number of lines in a plane through any point; hence, by multiplication, the number of points in a plane is a double infinity, :math:`\infty^{2}`, and if we divide this number by a single infinity, we get still an infinite number left. Thus Lotze's argument assumes what he has to prove, that the number of lines perpendicular to a given line, through any point, is a single infinity, which is equivalent to the axiom of three dimensions. The whole passage is so obscure, that its meaning may have escaped me. It is obvious *à priori*, however, as I pointed out in the beginning, that any proof of the axiom must be fallacious somewhere, and the above interpretation of the argument is the only one I have been able to find.
+
+**95.** The rest of the Chapter is devoted to an attack on spherical and pseudo-spherical space, on the ground that they interfere with the homogeneity of the three dimensions, and with the similarity of all parts of space. This is simply false. Such spaces, like the surface of a sphere, *are* exactly alike

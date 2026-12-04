@@ -1,0 +1,17 @@
+:folio: 0208
+:page: 184
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§§ 189–190)
+:title: Page 184 (§§ 189–190)
+:language: en
+:kind: body
+:status: transcribed
+
+endeavour, since the point is of fundamental importance, to reproduce the proof, in a form more suited than Bradley's to the epistemological question.
+
+**189.** The essence of my contention is that, if experience is to be possible, every sensational *This* must, when attended to, be found, on the one hand, resolvable into *Thises*, and on the other hand dependent, for some of its adjectives, on external reference. The second of these theses follows from the first, for if we take one of the *Thises* contained in the first *This*, we get a new *This* necessarily related to the other *Thises* which make up the original *This*. I may, therefore, confine myself to the first proposition, which affirms that the object of perception must contain a diversity, not only of conceptual content, but of existence, and that this can only be known if sense-perception contains, as an element, some form of externality.
+
+My premiss, in this argument, is that all knowledge involves a recognition of diversity in relation, or, if we prefer it, of identity in difference. This premiss I accept from Logic, as resulting from the analysis of judgment and inference. To prove such a premiss, would require a treatise on Logic; I must refer the reader, therefore, to the works of Bradley and Bosanquet on the subject. It follows at once, from my premiss, that knowledge would be impossible, unless the object of attention could be complex, *i.e.* not a *mere* particular. Now could the mental object—*i.e.*, in this connection, the object of a cognition—be complex, if the object of immediate perception were always simple?
+
+**190.** We might be inclined, at first sight, to answer this question affirmatively. But several difficulties, I think, would prevent such an answer. In the first place, knowledge must start from perception. Hence, either we could have no knowledge except of our present perception, or else we must be able to contrast and compare it with some other perception. Now in the first case, since the present perception, by hypothesis, is a mere particular, knowledge of it is impossible, according to our premiss. But in the second case, the other perception, with which we compare our first, must have occurred at some other time, and with time, we have at once a form of externality. But what is more, our present perception is no

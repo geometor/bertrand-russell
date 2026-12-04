@@ -1,0 +1,25 @@
+:folio: 0045
+:page: 21
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 23)
+:title: Page 21 (§ 23)
+:language: en
+:kind: body
+:status: transcribed
+
+to define such two-dimensional manifolds. They must consist, as we saw on the surface, of a singly infinite series of geodesics through the point. Now a geodesic is completely determined by one point and its direction at that point, or by one point and the next consecutive point. Hence a geodesic through the point considered is determined by the ratios of the increments of coordinates, :math:`dx_{1} dx_{2} \dots dx_{n}`. Suppose we have two such geodesics, in which the *i*′th increments are respectively :math:`d'x_{i}` and :math:`d''x_{i}`. Then all the geodesics given by
+
+   :math:`dx_{i}` = λ′\ :math:`d'x_{i}` + λ″\ :math:`d''x_{i}`
+
+.. picture:: 0045.g1.svg
+   :alt: Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics forming a two-dimensional manifold
+   :caption: Fig. 1 (p. 21, § 22) — Singly infinite pencil of geodesics :math:`dx_i = \lambda' d'x_i + \lambda'' d''x_i` forming a two-dimensional manifold.
+
+form a singly infinite series, since they contain one parameter, namely λ′: λ″. Such a series of geodesics, therefore, must form a two-dimensional manifold, with a measure of curvature in the ordinary Gaussian sense. This measure of curvature can be determined from the above formula for the elementary arc, by the help of Gauss's general formula alluded to above. We thus obtain an infinite number of measures of curvature at a point, but from :math:`\frac{n.(n - 1)}{2}` of these, the rest can be deduced (Riemann, Gesammelte Werke, p. 262). When all the measures of curvature at a point are constant, and equal to all the measures of curvature at any other point, we get what Riemann calls a manifold of constant curvature. In such a manifold free mobility is possible, and positions do not differ intrinsically from one another. If *a* be the measure of curvature, the formula for the arc becomes, in this case,
+
+   :math:`ds^{2}` = Σ\ :math:`dx^{2}` / (1 + :math:`\frac{a}{4}` Σ\ :math:`x^{2}`)\ :math:`^2`.
+
+In this case only, as I pointed out above, can the term "measure of curvature" be properly applied to space without reference to a higher dimension, since free mobility is logically indispensable to the existence of quantitative or metrical Geometry.
+
+**23.** The mathematical result of Riemann's dissertation

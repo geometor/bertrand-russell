@@ -1,0 +1,8 @@
+:folio: 0123
+:page: 99
+:kind: body
+
+Folio 0123 Notes (p. 99)
+========================
+
+Verbatim first-edition transcription of printed page 99 (Cambridge University Press, 1897; Harvard College Library scan ``0123.png``, Internet Archive leaf ``n122``), aligned to unit ``ch_02/sec_05_lotze`` (§§ 91–92). Contains calibrated geometric figure ``0123.g1.svg`` (cropped from ``0123.g1.png``, bbox ``[384, 402, 788, 394]``).

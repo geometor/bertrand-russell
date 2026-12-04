@@ -1,0 +1,25 @@
+:folio: 0205
+:page: 181
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§§ 184–185)
+:title: Page 181 (§§ 184–185)
+:language: en
+:kind: body
+:status: transcribed
+
+totally unsupported by argument, being set forth, apparently, as a self-evident axiom; it has been severely criticized by Stumpf [#efg_fn182]_ and others [#efg_fn183]_, and has been described by Vaihinger as a fatal *petitio principii* [#efg_fn184]_; it is irrelevant to the logical argument, when this argument is separated, as we have separated it, from all connection with psychological subjectivity; and finally, it leaves us a prey to psychological theories of space, which have seemed, of late, but little favourable to the pure Kantian doctrine.
+
+**184.** We have a right, therefore, in an epistemological inquiry, to neglect Kant's psychological teaching—in so far, at any rate, as it distinguishes spatial intuition from sensation—and attend rather to the logical aspect alone. That part of his psychological teaching, which maintains that space is not a mere conception, is, with certain limitations, sufficiently evident as applied to actual space; but for us, it must be transformed into a much more difficult thesis, namely, that *no* form of externality, which renders experience of diversity in relation possible, can be merely conceptual. This question, to which we must return later, is no longer psychological, but belongs wholly to Epistemology.
+
+**185.** What, then, remains the kernel, for our purposes, of Kant's first argument for the apriority of space? His argument, in the form in which he gave it, is concerned with the eccentric projection of sensations. In order that I may refer sensations, he says, to something outside myself, I must already have the subjective space-form in the mind. In this shape, as Vaihinger points out (*Commentar*, II. pp. 69, 165), the argument rests on a *petitio principii*, for only if sensations are necessarily non-spatial does their projection demand a subjective space-form. But, further, is the logical apriority of space concerned with the externality of things to ourselves?
+
+Space *seems* to perform two functions: on the one hand, it reveals things, by the eccentric projection of sensations, as external to the self, while, on the other hand, it reveals simultaneously presented things as mutually external. These
+
+----
+
+.. [#efg_fn182] *Ursprung der Raumvorstellung*, pp. 12–30.
+
+.. [#efg_fn183] See the references in Vaihinger's *Commentar*, II. p. 76 ff.
+
+.. [#efg_fn184] *Commentar*, II. p. 71 ff.

@@ -1,0 +1,8 @@
+:folio: 0060
+:page: 36
+:kind: body
+
+Folio 0060 Notes (p. 36)
+========================
+
+Verbatim first-edition transcription of printed page 36 (Cambridge University Press, 1897; Harvard College Library scan ``0060.png``, Internet Archive leaf ``n59``), aligned to unit ``ch_01/sec_03`` (§ 38).

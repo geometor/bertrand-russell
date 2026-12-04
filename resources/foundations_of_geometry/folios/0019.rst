@@ -1,0 +1,39 @@
+:folio: 0019
+:page: xi
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xi)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xi)
+
+* **75.** And regarded the axioms as necessarily successive steps in classifying space as a species of manifold — p. 82
+* **76.** His deduction involves four fallacious assumptions, namely: — p. 82
+* **77.** That conceptions must be abstracted from a series of instances; — p. 83
+* **78.** That all definition is classification; — p. 83
+* **79.** That conceptions of magnitude can be applied to space as a whole; — p. 84
+* **80.** And that if conceptions of magnitude could be so applied, all the adjectives of space would result from their application — p. 86
+* **81.** Erdmann regards Geometry alone as incapable of deciding on the truth of the axiom of Congruence, — p. 86
+* **82.** Which he affirms to be empirically proved by Mechanics. — p. 88
+* **83.** The variety and inadequacy of Erdmann's tests of apriority — p. 89
+* **84.** Invalidate his final conclusions on the theory of Geometry — p. 90
+* **85.** Lotze has discussed two questions in the theory of Geometry: — p. 93
+* **86.** (1) He regards the possibility of non-Euclidean spaces as suggested by the subjectivity of space, — p. 93
+* **87.** And rejects it owing to a mathematical misunderstanding, — p. 96
+* **88.** Having missed the most important sense of their possibility, — p. 96
+* **89.** Which is that they fulfil the logical conditions to which any form of externality must conform — p. 97
+* **90.** (2) He attacks the mathematical procedure of Metageometry — p. 98
+* **91.** The attack begins with a question-begging definition of parallels — p. 99
+* **92.** Lotze maintains that all apparent departures from Euclid could be physically explained, a view which really makes Euclid empirical — p. 99
+* **93.** His criticism of Helmholtz's analogies rests wholly on mathematical mistakes — p. 101
+* **94.** His proof that space must have three dimensions rests on neglect of different orders of infinity — p. 104
+* **95.** He attacks non-Euclidean spaces on the mistaken ground that they are not homogeneous — p. 107
+* **96.** Lotze's objections fall under four heads — p. 108
+* **97.** Two other semi-philosophical objections may be urged, — p. 109
+* **98.** One of which, the absence of similarity, has been made the basis of attack by Delbœuf, — p. 110
+* **99.** But does not form a valid ground of objection — p. 111
+* **100.** Recent French speculation on the foundations of Geometry has suggested few new views — p. 112
+* **101.** All homogeneous spaces are à priori possible, and the decision between them is empirical — p. 114

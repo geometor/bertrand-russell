@@ -1,0 +1,21 @@
+:folio: 0209
+:page: 185
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§ 191)
+:title: Page 185 (§ 191)
+:language: en
+:kind: body
+:status: transcribed
+
+longer a mere particular. For the power of comparing it with another perception involves a point of identity between the two, and thus renders both complex. Moreover, time must be continuous, and the present, as Bradley points out, is no mere point of time [#efg_fn188]_. Thus our present perception contains the complexity involved in duration throughout the specious present: its mere particularity and its simplicity are lost. Its self-subsistence is also lost, for beyond the specious present, lie the past and the future, to which our present perception thus unavoidably refers us. Time at least, therefore, is essential to that identity in difference, which all knowledge postulates.
+
+**191.** But we have derived, from all this, no ground for affirming a multiplicity of real things, or a form of externality of more than one dimension, which, we saw, was necessary for the truth of two out of our three axioms. This brings us to the question: Have we enough, with time alone as a form of externality, for the possibility of knowledge?
+
+This question we must, I think, answer in the negative. With time alone, we have seen, our presented object must be complex, but its complexity must, if I may use such a phrase, be merely adjectival. Without a second form of externality, only one thing can be given at one moment [#efg_fn189]_, and this one thing, therefore, must constitute the whole of our world. The object of past perception must—since our one thing has nothing external to it, by which it could be created or destroyed—be regarded as the same thing in a different state. The complexity, therefore, will lie only in the changing states of our one thing—it will be adjectival, not substantival. Moreover we have the following dilemma: Either the one thing must be ourselves, or else self-consciousness could never arise. But the chief difficulty of such a world would lie in the changes of the thing. What could cause these changes, since we should know of nothing external to our thing? It would be like a Leibnitzian monad, without any God outside it to prearrange its changes. Causality, in such a world, could not be applied, and change would be wholly inexplicable.
+
+----
+
+.. [#efg_fn188] *Logic*, p. 51 ff.
+
+.. [#efg_fn189] For the *This*, on such a hypothesis, has a purely temporal complexity, and is not resolvable into coexisting *Thises*.

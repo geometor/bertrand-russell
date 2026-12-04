@@ -1,0 +1,19 @@
+:folio: 0057
+:page: 33
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 37)
+:title: Page 33 (§ 37)
+:language: en
+:kind: body
+:status: transcribed
+
+can construct a point corresponding to any given number, fractional or negative. Moreover, when two sets of four points have the same anharmonic ratio, descriptively defined [#efg_fn52]_, the corresponding numbers also have the same anharmonic ratio. By introducing such a numerical system on two straight lines, or on three, we obtain the coordinates of any point in a plane, or in space. By this construction, which is of fundamental importance to projective Geometry, the logical error, upon which Sir R. Ball bases his criticism, is satisfactorily avoided. Our coordinates are introduced by a purely descriptive method, and involve no presupposition whatever as to the measurement of distance.
+
+**37.** With this coordinate system, then, to define distance as a certain function of the coordinates is not to be guilty of a vicious circle. But it by no means follows that the definition of distance is arbitrary. All reference to distance has been hitherto excluded, to avoid metrical ideas; but when distance is introduced, metrical ideas inevitably reappear, and we have to remember that our coordinates give no information, *primâ facie*, as to any of these metrical ideas. It is open to us, of course, if we choose, to continue to exclude distance in the ordinary sense, as the quantity of a finite straight line, and to define the *word* distance in any way we please. But the conception, for which the word has hitherto stood, will then require a new name, and the only result will be a confusion between the *apparent* meaning of our propositions, to those who retain the associations belonging to the old sense of the word, and the *real* meaning, resulting from the new sense in which the word is used.
+
+This confusion, I believe, has actually occurred, in the case of those who regard the question between Euclid and Metageometry as one of the definition of distance. Distance is a quantitative relation, and as such presupposes identity of quality. But projective Geometry deals only with quality—for which reason it is called descriptive—and cannot distinguish between two figures which are qualitatively alike. Now the meaning of qualitative likeness, in Geometry, is the possibility
+
+----
+
+.. [#efg_fn52] *I.e.* as transformable into each other by a collineation. See :ref:`Chap. III. Sec. A, § 110. <efg-110>`

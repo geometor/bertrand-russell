@@ -1,0 +1,21 @@
+:folio: 0189
+:page: 165
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 164)
+:title: Page 165 (§ 164)
+:language: en
+:kind: body
+:status: transcribed
+
+composed of two points and their relation; if the two figures are congruent, therefore, it follows that the relation is quantitatively the same for both figures, since congruence is the test of spatial equality. Hence the two points have a quantitative relation, which is such that they can traverse all space in a combined motion without in any way altering that relation. But in such a general motion, any external relation of the two points, any relation involving other points or figures in space, must be altered [#efg_fn170]_. Hence the relation between the two points, being unaltered, must be an intrinsic relation, a relation involving no other point or figure in space; and this intrinsic relation we call distance [#efg_fn171]_.
+
+**164.** It might be objected, to the above argument, that it involves a *petitio principii*. For it has been assumed that the two points and their relation form a figure, to which other figures can be congruent. Now if two points have no intrinsic relation, it would seem that they cannot form such a figure. The argument, therefore, apparently assumes what it had to prove. Why, it may be asked, should not three points be required, before we obtain any relation, which Free Mobility allows us to construct afresh in other parts of space?
+
+The answer to this, as to the corresponding question in the first section of this chapter, lies, I think, in the passivity of space, or the mutual independence of its parts. For it follows, from this independence, that any figure, or any assemblage of points, may be discussed without reference to other figures or points. This principle is the basis of infinite divisibility, of
+
+----
+
+.. [#efg_fn170] This is subject, in spherical space, to the modification pointed out below, in dealing with the exception to the axiom of the straight line. See :ref:`§§ 168–171. <efg-168>`
+
+.. [#efg_fn171] In speaking of distance at once as a quantity and as an intrinsic relation, I am anxious to guard against an apparent inconsistency. I have spoken of the judgment of quantity, throughout, as one of comparison; how, then, can a quantity be intrinsic? The reply is that, although measurement and the judgment of quantity express the result of comparison, yet the terms compared must exist before the comparison; in this case, the terms compared in measuring distances, *i.e.* in comparing them *inter se*, are intrinsic relations between points. Thus, although the *measurement* of distance involves a reference to other distances, and its expression as a magnitude requires such a reference, yet its existence does not depend on any external reference, but exclusively on the two points whose distance it is.

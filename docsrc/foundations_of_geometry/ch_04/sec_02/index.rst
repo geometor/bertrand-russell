@@ -2,8 +2,8 @@
 :type: section
 :order: 2
 :canonical_id: IV.2
-:folio: §194
-:folios: §194, §195, §196, §197, §198, §199, §200
+:folio: 0212
+:folios: 0212, 0213, 0214, 0215, 0216, 0217
 :page: 188
 :title: The Antinomy of the Point and Geometrical Order
 :excerpt: Exposes the antinomy of the point—that points must be both zero-dimensional unextended limits and the constituent elements of extended figures.
@@ -18,7 +18,7 @@ The Antinomy of the Point and Geometrical Order
 .. _efg-194:
 
 § 194. What are we to do with the contradictions in space?
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------
 
 .. _efg-p188:
 
@@ -27,7 +27,7 @@ The Antinomy of the Point and Geometrical Order
 .. _efg-195:
 
 § 195. Three contradictions will be discussed in what follows
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------
 
 **195.** The contradictions in space are an ancient theme—as ancient, in fact, as Zeno's refutation of motion. They are, roughly, of two kinds, though the two kinds cannot be sharply divided. There are the contradictions inherent in the notion of the continuum, and the contradictions which spring from the fact that space, while it must, to be knowable, be pure relativity, must also, it would seem, since it is immediately experienced, be something more than mere relations. The first class of contradictions has been encountered more frequently in this essay, and is also, I think, the more definite, and the more important for our present purpose. I doubt, however, whether the two classes are really distinct; for any continuum, I believe, in which the elements are not data, but intellectual constructions resulting from analysis, can be shown to have the same relational and yet not wholly relational character as belongs to space.
 
@@ -44,7 +44,7 @@ The three following contradictions, which I shall discuss successively, seem to 
 .. _efg-196:
 
 § 196. (1) The antinomy of the Point proves the relativity of space,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------
 
 .. _efg-p190:
 
@@ -53,7 +53,7 @@ The three following contradictions, which I shall discuss successively, seem to 
 .. _efg-197:
 
 § 197. And shows that Geometry must have some reference to matter,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------
 
 **197.** Thus Geometry is forced, since it wishes to regard space as independent, to hypostatize its abstractions, and therefore to invent a self-contradictory notion as the spatial element. A similar absurdity appears, even more obviously, in the notion of a whole of space. The antinomy may, therefore, be stated thus: Space, as we have seen throughout, must, if knowledge of it is to be possible, be mere relativity; but it must also, if *independent* knowledge of it, such as Geometry seeks, is to be possible, be something more than mere relativity, since it is divisible and has parts. But we saw, in :ref:`Chap. III., Section A (§ 133) <efg-133>` that knowledge of a form of externality must be logically independent of the particular matter filling the form. How then are we to extricate ourselves from this dilemma?
 
@@ -66,14 +66,14 @@ But a bare possibility cannot exist, or be given in sense-perception! What becom
 .. _efg-198:
 
 § 198. By which means it is made to refer to spatial order, not to empty space
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------
 
 **198.** Let us see whether, by this change, we can overcome the antinomy of the point. Spatial figures, we shall now say, are relations between the matter which differentiates empty space. Their divisibility, which seemed to contradict their relational character, may be explained in two ways: first, as holding of the figures considered as parts of empty space, which is itself not a relation; second, as denoting the possibility of continuous change in the relation expressed by the spatial figure. These two ways are, at bottom, the same; for empty space is a possibility of relations, and the figure, when viewed in connection with empty space, thus becomes a *possible* relation, with which other possible relations may be contrasted or compared. But the second way of regarding divisibility is the better way, since it introduces a reference to the matter which differentiates empty space, without which, spatial figures, and therefore Geometry, could not exist. It is empty space, then—so we must conclude—which gives rise to the antinomy in question; for empty space is a bare possibility of relations, undifferentiated and homogeneous, and thus wholly destitute of parts or of thinghood. To speak of parts of a possibility is nonsense; the parts and differentiations arise only through a reference to the matter which is differentiated in space.
 
 .. _efg-199:
 
 § 199. The causal properties of matter are irrelevant to Geometry, which must regard it as composed of unextended atoms, by which points are replaced
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p192:
 
@@ -84,7 +84,7 @@ Empty space, we have said, is a possibility of diversity in relation, but spatia
 .. _efg-200:
 
 § 200. (2) The circle in defining straight lines and planes is overcome by the same reference to matter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------
 
 .. _efg-p193:
 
