@@ -1,0 +1,8 @@
+:folio: 0039
+:page: 15
+:kind: body
+
+Folio 0039 Notes (p. 15)
+========================
+
+Verbatim first-edition transcription of printed page 15 (Cambridge University Press, 1897; Harvard College Library scan ``0039.png``, Internet Archive leaf ``n38``), aligned to unit ``ch_01/sec_02`` (§ 19). Carries authorial footnote(s): [18], [19].

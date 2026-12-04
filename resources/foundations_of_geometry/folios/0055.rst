@@ -1,0 +1,19 @@
+:folio: 0055
+:page: 31
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 35)
+:title: Page 31 (§ 35)
+:language: en
+:kind: body
+:status: transcribed
+
+for regarding one function of the coordinates as a better expression of distance than another, so long as the fundamental addition-equation [#efg_fn45]_ is preserved. Hence, if our coordinates are regarded as adequate for all Geometry, an indeterminateness arises in the expression of distance, which can only be avoided by a convention. But projective coordinates—so our argument will contend—though perfectly adequate for all projective properties, and entirely free from any metrical presupposition, are inadequate to express metrical properties, just because they have no metrical presupposition. Thus where metrical properties are in question, Beltrami remains justified as against Klein; the reduction of metrical to projective properties is only apparent, though the independence of these last, as against metrical Geometry, is perfectly real.
+
+**35.** But what are projective coordinates, and how are they introduced? This question was not touched upon in Cayley's Memoir, and it seemed, therefore, as if a logical error were involved in using coordinates to define distance. For coordinates, in all previous systems, had been deduced from distance; to use any existing coordinate system in defining distance was, accordingly, to incur a vicious circle. Cayley mentions this difficulty in a note, where he only remarks, however, that he had regarded his coordinates as numbers arbitrarily assigned, on some system not further investigated, to different points. The difficulty has been treated at length by Sir R. Ball (Theory of the Content, Trans. R. I. A. 1889), who urges that if the values of our coordinates already involve the usual measure of distance, then to give a new definition, while retaining the usual coordinates, is to incur a contradiction. He says (op. cit. p. 1): "In the study of non-Euclidean Geometry I have often felt a difficulty which has, I know, been shared by others. In that theory it seems as if we try to replace our ordinary notion of distance between two points by the logarithm of a certain anharmonic ratio [#efg_fn46]_. But this ratio itself involves the notion of distance measured in the ordinary way. How, then,
+
+----
+
+.. [#efg_fn45] I.e. the equation *AB* + *BC* = *AC*, for three points in one straight line.
+
+.. [#efg_fn46] The formula substituted by Klein for Cayley's inverse sine or cosine. The two are equivalent, but Klein's is mathematically much the more convenient.

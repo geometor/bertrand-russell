@@ -1,0 +1,19 @@
+:folio: 0107
+:page: 83
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (§§ 77–78)
+:title: Page 83 (§§ 77–78)
+:language: en
+:kind: body
+:status: transcribed
+
+definition is classification under a genus. In the third place, the conception of magnitude, if I am not mistaken, is fundamentally misunderstood when it is supposed applicable to space as a whole. But in the fourth place, even if such a conception existed, it could give none of the essential properties of space. Let us consider these four points successively.
+
+**77.** As regards the first point, it is to be observed that people certainly had some conception of space before Riemann invented the notion of a manifold, and that this conception was certainly something other than the common qualities of all the points, lines or figures in space. In the second place, Erdmann's view would make it impossible to conceive God, unless one were a polytheist, or the universe—unless, like Leibnitz, one imagined a series of possible worlds, set over against God, and none of them, therefore, a true Universe—or, to take an instance more likely to appeal to an empiricist, the necessarily unique centre of mass of the material universe. Any universal, in short, which is a bond or unity between things, and not merely a common property among independent objects, becomes impossible on Erdmann's view. We cannot, therefore, unless we adopt Mill's philosophy intact, regard the conception of space as demanding a series of instances from which to abstract. But even if we did so regard it, Riemann's manifolds would leave us without resources. For Euclidean space still appears as unique, at the end of his series of determinations. We have instances of manifolds, but not instances of Euclidean space. Thus if Erdmann's theory of conceptions were correct, he would still be left searching in vain for the conception of Euclidean space.
+
+**78.** The second point, the view that all definition is classification, is closely allied to the first, and the two together plunge us into the depths of scholastic formal logic. The same instances of things which could not, on Erdmann's view, be conceived, may now be adduced as things which cannot be defined. Whatever was said above applies here also, and the point need not, therefore, be further discussed [#efg_fn94]_.
+
+----
+
+.. [#efg_fn94] This view seems to be derived, through Riemann, from Herbart. See *Psych. als Wiss.* ed. Hart. Vol. V. p. 262.

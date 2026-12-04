@@ -1,0 +1,8 @@
+:folio: 0145
+:page: 121
+:kind: body
+
+Folio 0145 Notes (p. 121)
+=========================
+
+Verbatim first-edition transcription of printed page 121 (Cambridge University Press, 1897; Harvard College Library scan ``0145.png``, Internet Archive leaf ``n144``), aligned to unit ``ch_03/sec_a1`` (§ 109). Carries authorial footnote(s): [121].

@@ -1,0 +1,19 @@
+:folio: 0085
+:page: 61
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (p. 61)
+:title: Page 61 (p. 61)
+:language: en
+:kind: body
+:status: transcribed
+
+which prove that space is an intuition, not a concept, they would call for much discussion in a special criticism of Kant, but here they may be passed by with the obvious comment that infinite homogeneous Euclidean space is a concept, not an intuition—a concept invented to explain an intuition, it is true, but still a pure concept [#efg_fn74]_. And it is this pure concept which, in all discussions of Geometry, is primarily to be dealt with; the intuition need only be referred to where it throws light on the functions or the nature of the concept. The second of Kant's arguments, that we can imagine empty space, though not the absence of space, is false if it means a space without matter anywhere, and irrelevant if it merely means a space between matters and regarded as empty [#efg_fn75]_. The only argument of importance, then, is the first argument. But I must insist, at the outset, that our problem is purely logical, and that all psychological implications must be excluded to the utmost possible extent. Moreover, as will be proved in Chapter IV., the proper function of space is to distinguish between different presented things, not between the Self and the object of sensation or perception. The argument then becomes the following: consciousness of a world of mutually external things demands, in presentations, a cognitive but non-inferential element leading to the discrimination of the objects presented. This element must be non-inferential, for from whatever number or combination of presentations, which did not of themselves demand diversity in their objects, I could never be led to infer the mutual externality of their objects. Kant says: "In order that sensations may be ascribed to something external to me ... and similarly in order that I may be able to present them as outside and beside one another, ... the presentation of space must be already present." But this goes rather too far: in the first place, the question should be only as to the mutual externality of presented things, not as to their externality to the Self [#efg_fn76]_; and in the second place, things will appear mutually external if I have the presentation of *any* form of externality, whether Euclidean
+
+----
+
+.. [#efg_fn74] For a further discussion of this point, see Chaps. III. and IV.
+
+.. [#efg_fn75] See Chap. IV. for a discussion of this argument.
+
+.. [#efg_fn76] See :ref:`Chap. IV. § 185. <efg-185>`

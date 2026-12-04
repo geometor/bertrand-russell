@@ -1,0 +1,8 @@
+:folio: 0130
+:page: 106
+:kind: body
+
+Folio 0130 Notes (p. 106)
+=========================
+
+Verbatim first-edition transcription of printed page 106 (Cambridge University Press, 1897; Harvard College Library scan ``0130.png``, Internet Archive leaf ``n129``), aligned to unit ``ch_02/sec_05_lotze`` (p. 106). Contains calibrated geometric figure ``0130.g1.svg`` (cropped from ``0130.g1.png``, bbox ``[403, 1146, 832, 469]``). Carries authorial footnote(s): [107].

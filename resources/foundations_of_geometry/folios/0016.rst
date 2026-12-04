@@ -1,0 +1,34 @@
+:folio: 0016
+:page: viii
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. viii)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. viii)
+
+* **13.** Whose suggestions were developed independently by Lobatchewsky — p. 10
+* **14.** And Bolyai — p. 11
+* **15.** The purpose of all three was to show that the axiom of parallels could not be deduced from the others, since its denial did not lead to contradictions — p. 12
+* **16.** The second period had a more philosophical aim, and was inspired chiefly by Gauss and Herbart — p. 13
+* **17.** The first work of this period, that of Riemann, invented two new conceptions: — p. 14
+* **18.** The first, that of a manifold, is a class-conception, containing space as a species, — p. 14
+* **19.** And defined as such that its determinations form a collection of magnitudes — p. 15
+* **20.** The second, the measure of curvature of a manifold, grew out of curvature in curves and surfaces — p. 16
+* **21.** By means of Gauss's analytical formula for the curvature of surfaces, — p. 19
+* **22.** Which enables us to define a constant measure of curvature of a three-dimensional space without reference to a fourth dimension — p. 20
+* **23.** The main result of Riemann's mathematical work was to show that, if magnitudes are independent of place, the measure of curvature of space must be constant — p. 21
+* **24.** Helmholtz, who was more of a philosopher than a mathematician, — p. 22
+* **25.** Gave a new but incorrect formulation of the essential axioms, — p. 23
+* **26.** And deduced the quadratic formula for the infinitesimal arc, which Riemann had assumed — p. 24
+* **27.** Beltrami gave Lobatchewsky's planimetry a Euclidean interpretation, — p. 25
+* **28.** Which is analogous to Cayley's theory of distance; — p. 26
+* **29.** And dealt with n-dimensional spaces of constant negative curvature — p. 27
+* **30.** The third period abandons the metrical methods of the second, and extrudes the notion of spatial quantity — p. 27
+* **31.** Cayley reduced metrical properties to projective properties, relative to a certain conic or quadric, the Absolute; — p. 28
+* **32.** And Klein showed that the Euclidean or non-Euclidean systems result, according to the nature of the Absolute; — p. 29
+* **33.** Hence Euclidean space appeared to give rise to all the kinds of Geometry, and the question, which is true, appeared reduced to one of convention — p. 30
+* **34.** But this view is due to a confusion as to the nature of the coordinates employed — p. 30

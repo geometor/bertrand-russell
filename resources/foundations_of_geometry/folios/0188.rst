@@ -1,0 +1,19 @@
+:folio: 0188
+:page: 164
+:book: foundations_of_geometry
+:unit: ch_03/sec_b3, ch_03/sec_b4
+:section: ch_03 (§§ 162–163)
+:title: Page 164 (§§ 162–163)
+:language: en
+:kind: body
+:status: transcribed
+
+since this element leaves to sense a definite disjunction of discrete possibilities.
+
+.. rubric:: III. The Axiom of Distance.
+
+**162.** We have already seen, in discussing projective Geometry, that two points must determine a unique curve, the straight line. In metrical Geometry, the corresponding axiom is, that two points must determine a unique spatial quantity, distance. I propose to prove, in what follows, (1) that if distance, as a quantity completely determined by two points, did not exist, spatial magnitude would not be measurable; (2) that distance can only be determined by two points, if there is an actual curve in space determined by those two points; (3) that the existence of such a curve can be deduced from the conception of a form of externality, and (4) that the application of quantity to such a curve necessarily leads to a certain magnitude, namely distance, uniquely determined by any two points which determine the curve. The conclusion will be, if these propositions can be successfully maintained, that the axiom of distance is *à priori* in the same double sense as the axiom of Free Mobility, *i.e.* it is presupposed in the possibility of measurement, and it is necessarily true of any possible form of externality.
+
+**163.** (1) The possibility of spatial measurement allows us to infer the existence of a magnitude uniquely determined by any two points. The proof of this depends on the axiom of Free Mobility, or its equivalent, the homogeneity of space. We have seen that these are involved in the possibility of spatial measurement; we may employ them, therefore, in any argument as to the conditions of this possibility.
+
+Now to begin with, two points must, if Geometry is to be possible, have *some* relation to each other, for we have seen that such relations alone constitute position or localization. But if two points have a relation to each other, this must be an intrinsic relation. For it follows, from the axiom of Free Mobility, that two points, forming a figure congruent with the given pair, can be constructed in any part of space. If this were not possible, we have seen that metrical Geometry could not exist. But both the figures may be regarded as

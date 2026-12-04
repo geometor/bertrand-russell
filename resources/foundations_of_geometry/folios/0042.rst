@@ -1,0 +1,21 @@
+:folio: 0042
+:page: 18
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (p. 18)
+:title: Page 18 (p. 18)
+:language: en
+:kind: body
+:status: transcribed
+
+will not, in general, all have the same curvature. Let us, then, draw all the geodesics joining the point in question to neighbouring points of the surface in all directions. Since these arcs form a singly infinite manifold, there will be among them, if they have not all the same curvature, one arc of maximum, and one of minimum curvature [#efg_fn22]_. The product of these maximum and minimum curvatures is called the *measure of curvature* of the surface at the point under consideration. To illustrate by a few simple examples: on a sphere, the curvatures of all such lines are equal to the reciprocal of the radius of the sphere, hence the measure of curvature everywhere is the square of the reciprocal of the radius of the sphere. On any surface, such as a cone or a cylinder, on which straight lines can be drawn, these have no curvature, so that the measure of curvature is everywhere zero—this is the case, in particular, with the plane. In general, however, the measure of curvature of a surface varies from point to point.
+
+Gauss, the inventor of this conception [#efg_fn23]_, proved that, in order that two surfaces may be developable upon each other—*i.e.* may be such that one can be bent into the shape of the other without stretching or tearing—it is necessary that the two surfaces should have equal measures of curvature at corresponding points. When this is the case, every figure which is possible on the one is, in general, possible on the other, and the two have practically the same Geometry [#efg_fn24]_. As a corollary, it follows that a necessary condition, for the free mobility of figures on any surface, is the constancy of the
+
+----
+
+.. [#efg_fn22] Since we are considering the curvature at a point, we are only concerned with the first infinitesimal elements of the geodesics that start from such a point.
+
+.. [#efg_fn23] *Disquisitiones generales circa superficies curvas*, Werke, Bd. IV. SS. 219–258, 1827.
+
+.. [#efg_fn24] Nevertheless, the Geometries of different surfaces of equal curvature are liable to important differences. For example, the cylinder is a surface of zero curvature, but since its lines of curvature in one direction are finite, its Geometry coincides with that of the plane only for lengths smaller than the circumference of its generating circle (see Veronese, op. cit. p. 644). Two geodesics on a cylinder may meet in many points. For surfaces of zero curvature on which this is not possible, the identity with the plane may be allowed to stand. Otherwise, the identity extends only to the properties of figures not exceeding a certain size.

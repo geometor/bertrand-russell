@@ -1,0 +1,25 @@
+:folio: 0137
+:page: 113
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (p. 113)
+:title: Page 113 (p. 113)
+:language: en
+:kind: body
+:status: transcribed
+
+discovered. The same difficulties would arise, in fact, as those which result from supposing space not homogeneous.
+
+*Poincaré* maintains that the question, whether Euclid or Metageometry should be accepted, is one of convenience and convention, not of truth; axioms are definitions in disguise, and the choice between definitions is arbitrary. This view has been discussed in Chapter I., in connection with Cayley's theory of distance, on which it depends.
+
+*Lechalas* is a philosophical disciple of Calinon. He is a rationalist of the pre-Kantian type, but a believer in the validity of Metageometry. He holds that Geometry can dispense with all purely spatial postulates, and work with axioms of magnitude alone [#efg_fn113]_, which, in his opinion, are purely analytic. The principle of contradiction, to him, is the sole and only test of truth; we make long chains of reasoning from our premisses to see if contradictions will emerge. It might be objected that this view, though it saves general Geometry from being logically empirical, leaves it only empirically logical; this must, in fact, be the fate of every piece of *à priori* knowledge, if M. Lechalas's were the only test of truth. However, he concludes that general Geometry is apodeictic, while the space of our actual world, like all other phenomena, is contingent.
+
+*Delbœuf* criticizes non-Euclidean space from an ultra-realist standpoint: he holds that *real* space is neither homogeneous nor isogeneous, but that *conceived* space, as abstracted from real space, has both these properties. He offers no justification for his real space, which seems to be maintained in the spirit of naïve realism, nor does he show how he has acquired his intimate knowledge of its constitution [#efg_fn114]_. His arguments against Metageometry, in so far as they are not repetitions of Lotze, have been discussed above.
+
+*Renouvier*, finally, is a pure Kantian, of the most orthodox type. His views as to the importance, for Geometry, of the distinction between synthetic and analytic judgments, have
+
+----
+
+.. [#efg_fn113] For a criticism of this view, see the above discussions on Riemann and Erdmann.
+
+.. [#efg_fn114] Cf. Couturat, *"De l'Infini Mathématique,"* Paris, Félix Alcan, 1896, p. 544.

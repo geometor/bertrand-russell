@@ -1,0 +1,23 @@
+:folio: 0173
+:page: 149
+:book: foundations_of_geometry
+:unit: ch_03/sec_b1
+:section: ch_03 (§ 143)
+:title: Page 149 (§ 143)
+:language: en
+:kind: body
+:status: transcribed
+
+Geometry they could, be obtained without at least an ideal motion of our figures through space.
+
+Let us now examine in detail the prerequisites of spatial measurement. We shall find three axioms, without which such measurement would be impossible, but with which it is adequate to decide, empirically and approximately, the Euclidean or non-Euclidean nature of our actual space. We shall find, further, that these three axioms can be deduced from the conception of a form of externality, and owe nothing to the evidence of intuition. They are, therefore, like their equivalents the axioms of projective Geometry, *à priori*, and deducible from the conditions of spatial experience. This experience, accordingly, can never disprove them, since its very existence presupposes them.
+
+.. rubric:: I. The Axiom of Free Mobility.
+
+**143.** Metrical Geometry, to begin with, may be defined as the science which deals with the comparison and relations of spatial magnitudes. The conception of magnitude, therefore, is necessary from the start. Some of Euclid's axioms, accordingly, have been classed as arithmetical, and have been supposed to have nothing particular to do with space. Such are the axioms that equals added to or subtracted from equals give equals, and that things which are equal to the same thing are equal to one another. These axioms, it is said, are purely arithmetical, and do not, like the others, ascribe an adjective to space. As regards their use in arithmetic, this is of course true. But if an arithmetical axiom is to be applied to spatial magnitudes, it must have some spatial import [#efg_fn147]_, and thus even this class is not, in Geometry, *merely* arithmetical. Fortunately, the geometrical element is the same in all the axioms of this class—we can see at once, in fact, that it can amount to no more than a definition of spatial magnitude [#efg_fn148]_. Again, since the space with which Geometry deals is infinitely divisible, a definition of spatial magnitude
+
+----
+
+.. [#efg_fn147] Contrast Erdmann, op. cit. p. 138.
+
+.. [#efg_fn148] Cf. Erdmann, op. cit. p. 164.

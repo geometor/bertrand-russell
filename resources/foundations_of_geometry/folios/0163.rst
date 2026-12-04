@@ -1,0 +1,19 @@
+:folio: 0163
+:page: 139
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§ 132)
+:title: Page 139 (§ 132)
+:language: en
+:kind: body
+:status: transcribed
+
+say that a point lies on a straight line means, for projective Geometry proper, that the straight line is a relation between this and some other point. Here the points concerned, if our statement is to be freed from contradictions, must be regarded, if I may use such an expression, as *real* points—*i.e.* as unextended material centres [#efg_fn139]_. Straight lines and planes are then relations between these material atoms. They are relations, however, which may undergo a metrical alteration while remaining projectively unchanged. When the projective relation between the two points *A*, *B* is the same as that between the two points *A*, *C*, while the metrical relation (distance) is different, the three points *A*, *B*, *C* are said to be collinear. Now the metrical manner of regarding spatial figures demands that they should be hypostatized, and no longer regarded as mere relations. For when we regard a quantity as extensive, *i.e.* as divisible into parts, we necessarily regard it as more than a mere relation or adjective, since no mere relation or adjective can be divided. For quantitative treatment, therefore, spatial relations must be hypostatized [#efg_fn140]_. When this is done, we obtain, as we saw above, a homogeneous and infinitely divisible form of externality. We find now that distance, for example, may be continuously altered without changing the straight line on which it is measured. We thus obtain, on the straight line in question, a continuous series of points, which, since it is continuous, we regard as constituting our straight line. It is thus solely from the hypostatizing of relations, which metrical Geometry requires, that the view of straight lines and planes as *composed* of points arises, and it is from this hypostatizing that the difficulties of metrical Geometry spring.
+
+**132.** The next step, in defining a form of externality, is obtained from the idea of *dimensions*. Positions, we have seen, are defined solely by their relations to other positions. But in order that such definition may be possible, a finite number of relations must suffice, since infinite numbers are philosophically inadmissible. A position must be definable, therefore, if knowledge of our form is to be possible at all, by some finite integral
+
+----
+
+.. [#efg_fn139] See :ref:`Chap. IV. §§ 196–199. <efg-196>`
+
+.. [#efg_fn140] See a forthcoming article on *"The relations of number and quantity"* by the present writer in *Mind*, July, 1897.

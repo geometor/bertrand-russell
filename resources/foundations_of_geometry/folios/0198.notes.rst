@@ -1,0 +1,8 @@
+:folio: 0198
+:page: 174
+:kind: body
+
+Folio 0198 Notes (p. 174)
+=========================
+
+Verbatim first-edition transcription of printed page 174 (Cambridge University Press, 1897; Harvard College Library scan ``0198.png``, Internet Archive leaf ``n197``), aligned to unit ``ch_03/sec_b4`` (§ 176).

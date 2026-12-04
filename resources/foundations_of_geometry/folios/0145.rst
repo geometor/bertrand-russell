@@ -1,0 +1,29 @@
+:folio: 0145
+:page: 121
+:book: foundations_of_geometry
+:unit: ch_03/sec_a1
+:section: ch_03 (§ 109)
+:title: Page 121 (§ 109)
+:language: en
+:kind: body
+:status: transcribed
+
+point, on this view, becomes the only qualitative relation between the two straight lines. Hence, if the point only be regarded as given, the two straight lines are qualitatively indistinguishable from any other pair through the point.
+
+**109.** The extension of these two reciprocal principles is the essence of all projective transformations, and indeed of all projective Geometry. The fundamental operations, by which figures are projectively transformed, are called projection and section. The various forms of projection and section are defined in Cremona's "Projective Geometry," Chapter I., from which I quote the following account.
+
+"*To project from a fixed point S* (the *centre of projection*) a figure (*ABCD* ... *abcd* ...) composed of points and straight lines, is to construct the straight lines or *projecting rays SA*, *SB*, *SC*, *SD*, ... and the planes (*projecting planes*) *Sa*, *Sb*, *Sc*, *Sd*, ... We thus obtain a new figure composed of straight lines and planes which all pass through the centre *S*.
+
+"*To cut by a fixed plane σ (transversal plane*) a figure (*αβγδ* ... *abcd* ...) made up of planes and straight lines, is to construct the straight lines or *traces σα, σβ, σγ* ... and the points or *traces σa, σb, σc*.... [#efg_fn121]_ By this means we obtain a new figure composed of straight lines and points lying in the plane *σ*.
+
+"*To project from a fixed straight line s* (the *axis*) a figure *ABCD* composed of points, is to construct the planes *sA*, *sB*, *sC*.... The figure thus obtained is composed of planes which all pass through the axis *s*.
+
+"*To cut by a fixed straight line s* (a *transversal*) a figure *αβγδ* ... composed of planes, is to construct the points *sα*, *sβ*, *sγ*.... In this way a new figure is obtained, composed of points all lying on the fixed transversal *s*.
+
+"If a figure is composed of straight lines *a*, *b*, *c* ... which all pass through a fixed point or *centre S*, it can be *projected* from a straight line or *axis s* passing through *S*; the result is a figure composed of planes *sa*, *sb*, *sc*....
+
+"If a figure is composed of straight lines *a*, *b*, *c* ... all lying in a fixed plane, it may be cut by a straight line (transversal)
+
+----
+
+.. [#efg_fn121] The straight line *σa* denotes the straight line common to the planes *σ* and *a*, the point *σa* denotes the point common to the plane *σ* and the straight line *a*, and similarly for the rest of the notation.

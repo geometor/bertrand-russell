@@ -1,0 +1,19 @@
+:folio: 0220
+:page: 196
+:book: foundations_of_geometry
+:unit: ch_04/sec_03
+:section: ch_04 (§§ 205–206)
+:title: Page 196 (§§ 205–206)
+:language: en
+:kind: body
+:status: transcribed
+
+The uniqueness of space, again, seems hardly a valid argument for its intuitional nature; to regard it as an argument implies, indeed, that all conceptions are abstracted from a series of instances—a view which has been criticized in :ref:`Chapter II. (§ 77) <efg-77>`, and need not be further discussed here [#efg_fn200]_. There is no ground, therefore, in Kant's two arguments for the intuitional nature of empty space, which can be maintained against criticism.
+
+**205.** Another ground for condemning empty space is to be found in the mathematical antinomies. For it is no solution, as Lotze points out (Metaphysik, Bk. II. Chap. I., § 106), to regard empty space as purely subjective: contradictions in a necessary subjective intuition form as great a difficulty as in anything else. But these antinomies arise only in connection with empty space, not with spatial order as an aggregate of relations. For only when space is regarded as possessed of some thinghood, can a whole or a true element be demanded. This we have seen already in connection with the Point. When space is regarded, so far as it is valid, as only spatial order, unbounded extension and infinite divisibility both disappear. What is divided is not spatial relations, but matter; and if matter, as we have seen that Geometry requires, consists of unextended atoms with spatial relations, there is no reason to regard matter either as infinitely divisible, or as consisting of atoms of finite extension.
+
+**206.** But whence arises, on this view, the paradox that we cannot but regard space as having more or less thinghood, and as divisible *ad infinitum*? This must be explained, I think, as a psychological illusion, unavoidably arising from the fact that spatial relations are immediately presented. They thus have a peculiar psychical quality, as immediate experiences, by which quality they can be distinguished from time-relations or any other order in which things may be arranged. To Stumpf, whose problem is psychological, such a psychical quality would constitute an absolute underlying content, and would fully justify his thesis; to us, however, whose problem is epistemological, it would not do so, but would leave the *meaning* of the spatial element in sense-perception free from any implication
+
+----
+
+.. [#efg_fn200] Cf. Vaihinger's *Commentar*, II. p. 207.

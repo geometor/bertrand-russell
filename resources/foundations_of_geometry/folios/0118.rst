@@ -1,0 +1,15 @@
+:folio: 0118
+:page: 94
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (p. 94)
+:title: Page 94 (p. 94)
+:language: en
+:kind: body
+:status: transcribed
+
+Geometry, like Physics, is an experimental science, in which objective truth can be attained, it is true, but only by empirical methods. However, Lotze's ground for uncertainty about Euclid is a philosophically tenable ground, and it will be instructive to observe the various possibilities which arise from it.
+
+If space is only a subjective form—so Lotze opens his argument—other beings may have a different form. If this corresponds to a different world, the difference, he says, is uninteresting: for our world alone is relevant to any metaphysical discussion. But if this different space corresponds to the same world which we know under the Euclidean form, then, in his opinion, we get a question of genuine philosophic interest. And here he distinguishes two cases: *either* the relations between things, which are presented to these hypothetical beings under the form of some different space, are relations which do not appear to us, or at any rate do not appear spatial; *or* they are the same relations which appear to us as figures in Euclidean space (p. 235). The first possibility would be illustrated, he says, by beings to whom the tone or colour-manifolds appeared extended; but we cannot, in his opinion, imagine a manifold, such as is required for this case, to have its dimensions homogeneous and comparable *inter se*, and therefore the contents of the various presentations constituting such a manifold could not be combined into a single content containing them all. But the possibility of such a combination is of the essence of anything worth calling a space: therefore the first of the above possibilities is unmotived and uninteresting. Lotze's conclusion on this point, I think, is undeniable, but I doubt whether his argument is very cogent. However, as this possibility has no connection with that contemplated by non-Euclideans, it is not worth while to discuss it further.
+
+The second possibility also, Lotze thinks, is not that of Metageometry, but in truth it comes nearer to it than any of the other possibilities discussed. If a non-Euclidean were at the same time a believer in the subjectivity of space, he would have to be an adherent of this view. Let us see more precisely what the view is. In Book II., Chapter I., Lotze has accepted the argument of the Transcendental Aesthetic, but rejected that of the mathematical antinomies: he has decided

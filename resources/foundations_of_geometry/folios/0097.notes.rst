@@ -1,0 +1,8 @@
+:folio: 0097
+:page: 73
+:kind: body
+
+Folio 0097 Notes (p. 73)
+========================
+
+Verbatim first-edition transcription of printed page 73 (Cambridge University Press, 1897; Harvard College Library scan ``0097.png``, Internet Archive leaf ``n96``), aligned to unit ``ch_02/sec_02_riemann`` (p. 73). Carries authorial footnote(s): [88].

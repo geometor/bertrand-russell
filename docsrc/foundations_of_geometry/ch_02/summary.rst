@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Chapter II: Previous Philosophical Theories — Chapter Summary
-:layout: book
 
 .. _efg-ch_02-chapter-summary:
 

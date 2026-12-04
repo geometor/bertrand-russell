@@ -1,0 +1,21 @@
+:folio: 0038
+:page: 14
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§§ 17–18)
+:title: Page 14 (§§ 17–18)
+:language: en
+:kind: body
+:status: transcribed
+
+a more compact account of the purely mathematical development. But there is, in my opinion, a further reason for separating their philosophy from their mathematics. While their philosophical purpose was, to prove that all the axioms of Geometry are empirical, and that a different content of our experience might have changed them all, the unintended result of their mathematical work was, if I am not mistaken, to afford material for an *à priori* proof of certain axioms. These axioms, though they believed them to be unnecessary, were always introduced in their mathematical works, before laying the foundations of non-Euclidean systems. I shall contend, in Chapter III., that this retention was logically inevitable, and was not merely due, as they supposed, to a desire for conformity with experience. If I am right in this, there is a divergence between Riemann and Helmholtz the philosophers, and Riemann and Helmholtz the mathematicians. This divergence makes it the more desirable to trace the mathematical development apart from the accompanying philosophy.
+
+**17.** *Riemann's* epoch-making work, "*Ueber die Hypothesen, welche der Geometrie zu Grande liegen* [#efg_fn16]_", was written, and read to a small circle, in 1854; owing, however, to some changes which he desired to make in it, it remained unpublished till 1867, when it was published by his executors. The two fundamental conceptions, on whose invention rests the historic importance of this dissertation, are that of a *manifold*, and that of the *measure of curvature* of a manifold. The former conception serves a mainly philosophical purpose, and is designed, principally, to exhibit space as an instance of a more general conception. On this aspect of the manifold, I shall have much to say in Chapter II.; its mathematical aspect, which alone concerns us here, is less complicated and less fruitful of controversy. The latter conception also serves a double purpose, but its mathematical use is the more prominent. We will consider these two conceptions successively.
+
+**18.** (1) *Conception of a manifold.* [#efg_fn17]_ The general purpose of Riemann's dissertation is, to exhibit the axioms as successive
+
+----
+
+.. [#efg_fn16] *Gesammelte Werke*, pp. 255–268.
+
+.. [#efg_fn17] On the history of this word, see Stallo, *Concepts of Modern Physics*, p. 258. It was used by Kant, and adapted by Herbart to almost the same meaning as it bears in Riemann. Herbart, however, also uses the word *Reihenform* to express a similar idea. See *Psychologie als Wissenschaft*, I. § 100 and II. § 139, where Riemann's analogy with colours is also suggested.

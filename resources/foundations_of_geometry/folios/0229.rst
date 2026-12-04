@@ -1,0 +1,11 @@
+:folio: 0229
+:page: blank
+:book: foundations_of_geometry
+:unit: 
+:section: blank
+:title: Back blank flyleaf (verso)
+:language: en
+:kind: blank
+:status: blank
+
+*Back blank flyleaf (verso) — intentionally blank in the 1897 Harvard College Library scan.*

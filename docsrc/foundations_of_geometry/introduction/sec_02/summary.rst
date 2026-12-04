@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0027
+:folios: 0027, 0028, 0029
 
 .. _efg-introduction-sec_02-summary:
 

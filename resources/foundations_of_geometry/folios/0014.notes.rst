@@ -1,0 +1,8 @@
+:folio: 0014
+:page: vi
+:kind: frontmatter
+
+Folio 0014 Notes (p. vi)
+========================
+
+Visually verified against ``0014.png`` (p. [vi]). Dedication to John McTaggart Ellis McTaggart.

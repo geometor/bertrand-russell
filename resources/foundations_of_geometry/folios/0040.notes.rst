@@ -1,0 +1,8 @@
+:folio: 0040
+:page: 16
+:kind: body
+
+Folio 0040 Notes (p. 16)
+========================
+
+Verbatim first-edition transcription of printed page 16 (Cambridge University Press, 1897; Harvard College Library scan ``0040.png``, Internet Archive leaf ``n39``), aligned to unit ``ch_01/sec_02`` (§ 20).

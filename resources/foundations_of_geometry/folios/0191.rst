@@ -1,0 +1,17 @@
+:folio: 0191
+:page: 167
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 167)
+:title: Page 167 (§ 167)
+:language: en
+:kind: body
+:status: transcribed
+
+figure [#efg_fn173]_. Distance must be measured, therefore, by some line which joins the two points. But need this be a line which the two points completely determine?
+
+**167.** We are accustomed to the definition of the straight line as the *shortest* distance between two points, which implies that distance might equally well be measured by curved lines. This implication I believe to be false, for the following reasons. When we speak of the length of a curve, we can give a meaning to our words only by supposing the curve divided into infinitesimal rectilinear arcs, whose sum gives the length of an equivalent straight line; thus unless we presuppose the straight line, we have no means of comparing the lengths of different curves, and can therefore never discover the applicability of our definition. It might be thought, perhaps, that some other line, say a circle, might be used as the basis of measurement. But in order to estimate in this way the length of any curve other than a circle, we should have to divide the curve into infinitesimal circular arcs. Now two successive points do not determine a circle, so that an arc of two points would have an indeterminate length. It is true that, if we exclude infinitesimal radii for the measuring circles, the lengths of the infinitesimal arcs would be determinate, even if the circles varied, but that is only because all the small circular arcs through two consecutive points coincide with the straight line through those two points. Thus, even with the help of the arbitrary restriction to a finite radius, all that happens is that we are brought back to the straight line. If, to mend matters, we take three consecutive points of our curve, and reckon distance by the arc of the circle of curvature, the notion of distance loses its fundamental property of being a relation between *two* points. For two consecutive points of the arc could
+
+----
+
+.. [#efg_fn173] In Frischauf's *"Absolute Geometrie nach Johann Bolyai,"* Anhang, there is a series of definitions, starting from the sphere, as the locus of congruent point-pairs when one point of the pair is fixed, and hence obtaining the circle and the straight line. From the above it follows, that the sphere so defined already involves a curve between the points of the point-pair, by which various point-pairs can be known as congruent; and it will appear, as we proceed, that this curve must be a straight line. Frischauf's definition by means of the sphere involves, therefore, a vicious circle, since the sphere presupposes the straight line, as the test of congruent point-pairs.

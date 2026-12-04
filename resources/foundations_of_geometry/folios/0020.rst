@@ -1,0 +1,38 @@
+:folio: 0020
+:page: xii
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xii)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xii)
+
+**CHAPTER III.**
+
+**Section A. the axioms of projective geometry.**
+
+
+* **102.** Projective Geometry does not deal with magnitude, and applies to all spaces alike — p. 117
+* **103.** It will be found wholly à priori — p. 117
+* **104.** Its axioms have not yet been formulated philosophically — p. 118
+* **105.** Coordinates, in projective Geometry, are not spatial magnitudes, but convenient names for points — p. 118
+* **106.** The possibility of distinguishing various points is an axiom — p. 119
+* **107.** The qualitative relations between points, dealt with by projective Geometry, are presupposed by the quantitative treatment — p. 119
+* **108.** The only qualitative relation between two points is the straight line, and all straight lines are qualitatively similar — p. 120
+* **109.** Hence follows, by extension, the principle of projective transformation — p. 121
+* **110.** By which figures qualitatively indistinguishable from a given figure are obtained — p. 122
+* **111.** Anharmonic ratio may and must be descriptively defined — p. 122
+* **112.** The quadrilateral construction is essential to the projective definition of points, — p. 123
+* **113.** And can be projectively defined, — p. 124
+* **114.** By the general principle of projective transformation — p. 126
+* **115.** The principle of duality is the mathematical form of a philosophical circle, — p. 127
+* **116.** Which is an inevitable consequence of the relativity of space, and makes any definition of the point contradictory — p. 128
+* **117.** We define the point as that which is spatial, but contains no space, whence other definitions follow — p. 128
+* **118.** What is meant by qualitative equivalence in Geometry? — p. 129
+* **119.** Two pairs of points on one straight line, or two pairs of straight lines through one point, are qualitatively equivalent — p. 129
+* **120.** This explains why four collinear points are needed, to give an intrinsic relation by which the fourth can be descriptively defined when the first three are given — p. 130
+* **121.** Any two projectively related figures are qualitatively equivalent, i.e. differ in no non-quantitative conceptual property — p. 131
+* **122.** Three axioms are used by projective Geometry, — p. 132

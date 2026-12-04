@@ -2,8 +2,8 @@
 :type: section
 :order: 3
 :canonical_id: III.A.3
-:folio: §115
-:folios: §115, §116, §117, §118, §119, §120, §121, §122
+:folio: 0151
+:folios: 0151, 0152, 0153, 0154, 0155, 0156
 :page: 127
 :title: The Principle of Duality and the Antinomy of the Point
 :excerpt: Analyzes the projective principle of duality between points and lines/planes and diagnoses the resulting antinomy of the extensionless point.
@@ -44,9 +44,11 @@ Thus the relativity of space, while it is the essence of the principle of dualit
 
 **117.** In accordance with this procedure, then, let us define our points as the terms of spatial relations, regarding whatever is not a point as a relation between points. What, on this view, must our points be taken to be? Obviously, if extension is mere relativity, they must be taken to contain no extension; but if they are to supply the terms for spatial relations, *e.g.* for straight lines, these relations must exhibit them as the terms of the figures they relate. In other words, since what can really be taken, without contradiction, as the term of a spatial relation, is unextended, we must take, as the term to be used in Geometry, where we cannot go outside space, the least spatial thing which Geometry can deal with, the thing which, though *in* space, *contains* no space; and this thing we define as the point [#efg_fn127]_.
 
+Neglecting, then, the fundamental contradiction in this definition, the rest of our definitions follow without difficulty.
+
 .. _efg-p129:
 
-Neglecting, then, the fundamental contradiction in this definition, the rest of our definitions follow without difficulty. The straight line is the relation between two points, and the plane is the relation between three. These definitions will be argued and defended at length in section B of this Chapter [#efg_fn128]_, where we can discuss at the same time the alternative metrical definitions; for our present purpose, it is sufficient to observe that projective Geometry, from the first, regards the straight line as determined by two points, and the plane as determined by three, from which it follows, if we take points as possible terms for spatial relations, that the straight line and the plane may be regarded as relations between two and three points respectively. If we agree on these definitions, we can proceed to discuss the fundamental principle of projective Geometry, and to analyse the axioms implicated in its truth.
+The straight line is the relation between two points, and the plane is the relation between three. These definitions will be argued and defended at length in section B of this Chapter [#efg_fn128]_, where we can discuss at the same time the alternative metrical definitions; for our present purpose, it is sufficient to observe that projective Geometry, from the first, regards the straight line as determined by two points, and the plane as determined by three, from which it follows, if we take points as possible terms for spatial relations, that the straight line and the plane may be regarded as relations between two and three points respectively. If we agree on these definitions, we can proceed to discuss the fundamental principle of projective Geometry, and to analyse the axioms implicated in its truth.
 
 .. _efg-118:
 

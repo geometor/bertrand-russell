@@ -1,0 +1,15 @@
+:folio: 0164
+:page: 140
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 133–134)
+:title: Page 140 (§§ 133–134)
+:language: en
+:kind: body
+:status: transcribed
+
+number of relations to other positions. Every relation thus necessary for definition we call a dimension. Hence we obtain the proposition: *Any form of externality must have a finite integral number of dimensions*.
+
+**133.** The above argument, it may be urged, has overlooked a possibility. It has used a transcendental argument, so an opponent may contend, without sufficiently proving that knowledge about externality must be possible without reference to the matters external to each other. The definition of a position may be impossible, so long as we neglect the matter which fills the form, but may become possible when this matter is taken into account. Such an objection can, I think, be successfully met, by a reference to the passivity and homogeneity of our form. For any dependence of the definition of a position on the particular matter filling that position, would involve some kind of interaction between the matter and its position, some effect of the diverse content on the homogeneous form. But since the form is totally destitute of thinghood, perfectly impassive, and perfectly void of differences between its parts, any such effect is inconceivable. An effect on a position would have to alter it in some way, but how could it be altered? It has no qualities except those which make it the position it is, as opposed to other positions; it cannot change, therefore, without becoming a different position. But such a change contradicts the law of identity. Hence it is not the position which has changed, but the content which has moved in the form. Thus it must be possible, if knowledge of our form can be obtained at all, to obtain this knowledge in logical independence of the particular matter which fills it. The above argument, therefore, granted the possibility of knowledge in the department in question, shows the necessity of a finite integral number of dimensions.
+
+**134.** Let us repeat our original argument in the light of this elucidation. A position is completely defined when, and only when, enough relations are known to enable us to determine its relation to any fresh known position. Only by relations within the form of externality, as we have just seen, and never by relations which involve a reference to the particular matter filling the form, can such a definition be effected. But the

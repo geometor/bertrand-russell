@@ -1,0 +1,11 @@
+:folio: 0228
+:page: blank
+:book: foundations_of_geometry
+:unit: 
+:section: blank
+:title: Back blank flyleaf (recto)
+:language: en
+:kind: blank
+:status: blank
+
+*Back blank flyleaf (recto) — intentionally blank in the 1897 Harvard College Library scan.*

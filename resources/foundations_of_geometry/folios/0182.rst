@@ -1,0 +1,19 @@
+:folio: 0182
+:page: 158
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 153)
+:title: Page 158 (§ 153)
+:language: en
+:kind: body
+:status: transcribed
+
+inspection, that the sub-divisions on a foot rule are not grossly inaccurate; and so, it may be said, we both have a measure independent of congruence, and also could discover, by experience, any gross departure from Free Mobility. Against this view, however, there is at the outset a very fundamental psychological objection. It has been urged that all our comparison of spatial magnitudes proceeds by ideal superposition. Thus James says (Psychology, Vol. II. p. 152): "Even where we only feel one sub-division to be vaguely larger or less, the mind must pass rapidly between it and the other sub-division, and receive the immediate sensible shock of the more," and "so far as the sub-divisions of a sense-space are to be *measured* exactly against each other, objective forms occupying one sub-division must be directly or indirectly superposed upon the other [#efg_fn160]_."
+
+Even if we waive this fundamental objection, however, others remain. To begin with, such judgments of equality are only very rough approximations, and cannot be applied to lines of more than a certain length, if only for the reason that such lines cannot well be seen together. Thus this method can only give us any security in our own immediate neighbourhood, and could in no wise warrant such operations as would be required for the construction of maps &c., much less the measurement of astronomical distances. They might just enable us to say that some lines were longer than others, but they would leave Geometry in a position no better than that of the Hedonical Calculus, in which we depend on a purely subjective measure. So inaccurate, in fact, is such a method acknowledged to be, that the foot-rule is as much a need of daily life as of science. Besides, no one would trust such immediate judgments, but for the fact that the stricter test of congruence to some extent confirms them; if we could not apply this test, we should have no ground for trusting them even as much as we do. Thus we should have, here, no real escape from our absolute dependence upon the axiom of Free Mobility.
+
+**153.** (4) One last elucidatory remark is necessary before our proof of this axiom can be considered complete. We spoke above of the Geometry on an egg, where Free Mobility does not hold. What, I may be asked, is there about a thoroughly non-congruent
+
+----
+
+.. [#efg_fn160] Cf. Stumpf. *Ursprung der Raumvorstellung*, p. 68.

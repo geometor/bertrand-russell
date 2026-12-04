@@ -1,0 +1,17 @@
+:folio: 0093
+:page: 69
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann
+:section: ch_02 (§ 65)
+:title: Page 69 (§ 65)
+:language: en
+:kind: body
+:status: transcribed
+
+**65.** I do not wish to deny, however, the great value of the conception of space as a manifold. On the contrary, this conception seems to have become essential to any treatment of the question. I only wish to urge that the purely algebraical treatment of any manifold, important as it may be in deducing fresh consequences from known premisses, tends rather to conceal than to make clear the basis of the premisses themselves, and is therefore misleading in a philosophical investigation. For mathematics, where quantity reigns supreme, Riemann's conception has proved itself abundantly fruitful; for philosophy, on the contrary, where quantity appears rather as a cloak to conceal the qualities it abstracts from, the conception seems to me more productive of error and confusion than of sound doctrine.
+
+We are thus brought back to the point from which we started, namely, the falsity of Riemann's initial disjunction, and the consequent fallacy in his proof of the empirical nature of the axioms. His philosophy is chiefly vitiated, to my mind, by this fallacy, and by the uncritical assumption that a metrical coordinate system can be set up independently of any axioms as to space-measurement [#efg_fn82]_. Riemann has failed to observe, what I have endeavoured to prove in the next chapter, that, unless space had a strictly constant measure of curvature, Geometry would become impossible; also that the absence of constant measure of curvature involves absolute position, which is an absurdity. Hence he is led to the conclusion that all geometrical axioms are empirical, and may not hold in the infinitesimal, where observation is impossible. Thus he says (p. 267): "Now the empirical conceptions, on which spatial measurements are based, the conceptions of the rigid body and the light-ray, appear to lose their validity in the infinitesimal: it is therefore quite conceivable that the relations of spatial magnitudes in the infinitesimal do not correspond to the presuppositions of Geometry, and this would, in fact, have to be assumed, as soon as it would enable us to explain the phenomena more simply." From this conclusion I must entirely dissent. In very large spaces, there might be a departure from Euclid; for they depend upon the axiom of
+
+----
+
+.. [#efg_fn82] For a discussion of this point, see :ref:`Chap. III. Sec. B, § 176. <efg-176>`

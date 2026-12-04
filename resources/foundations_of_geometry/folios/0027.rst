@@ -1,0 +1,15 @@
+:folio: 0027
+:page: 3
+:book: foundations_of_geometry
+:unit: introduction/sec_01, introduction/sec_02
+:section: introduction (§§ 4–5)
+:title: Page 3 (§§ 4–5)
+:language: en
+:kind: body
+:status: transcribed
+
+knowledge. The formal element will consist of postulates which are required to make knowledge possible at all, and of all that can be deduced from these postulates; the material element, on the other hand, will consist of all that comes to fill in the form given by the formal postulates—all that is contingent or dependent on experience, all that might have been otherwise without rendering knowledge impossible. We shall then call the formal element *à priori*, the material element empirical.
+
+**4.** Now what is the connection between the subjective and the *à priori*? It is a connection, obviously—if it exists at all—from the outside, *i.e.* not deducible directly from the nature of either, but provable—if it can be proved—only by a general view of the conditions of both. The question, what knowledge is *à priori*, must, on the above definition, depend on a logical analysis of knowledge, by which the conditions of possible experience may be revealed; but the question, what elements of a cognitive state are subjective, is to be investigated by pure Psychology, which has to determine what, in our perceptions, belongs to sensation, and what is the work of thought or of association. Since, then, these two questions belong to different sciences, and can be settled independently, will it not be wise to conduct the two investigations separately? To decree that the *à priori* shall always be subjective, seems dangerous, when we reflect that such a view places our results, as to the *à priori*, at the mercy of empirical psychology. How serious this danger is, the controversy as to Kant's pure intuition sufficiently shows.
+
+**5.** I shall, therefore, throughout the present Essay, use the word *à priori* without any psychological implication. My test of apriority will be purely logical: Would experience be impossible, if a certain axiom or postulate were denied? Or, in a more restricted sense, which gives apriority only within a particular science: Would experience as to the subject-matter of that science be impossible, without a certain axiom or postulate? My results also, therefore, will be purely logical. If Psychology declares that some things, which I have declared *à priori*, are not subjective, then, failing an error of detail in my proofs, the connection of the *à priori* and the subjective,

@@ -1,0 +1,11 @@
+:folio: 0140
+:page: 116
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (p. 116)
+:title: Page 116 (p. 116)
+:language: en
+:kind: body
+:status: transcribed
+
+conclusion, is that all spaces with a space-constant are *à priori* justifiable, and that the decision between them must be the work of experience. Spaces without a space-constant, on the other hand, spaces, that is, which are not homogeneous throughout, we found logically unsound and impossible to know, and therefore to be condemned *à priori*. The constructive proof of this thesis will form the argument of the following chapter.

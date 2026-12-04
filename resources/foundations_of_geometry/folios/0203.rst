@@ -1,0 +1,19 @@
+:folio: 0203
+:page: 179
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§ 182)
+:title: Page 179 (§ 182)
+:language: en
+:kind: body
+:status: transcribed
+
+of externality, in order to accomplish this, must be, not a mere conception, but an actually experienced intuition. Hence the conception of such a form is the general *conception*, containing under it every logically possible *intuition* which can fulfil the function actually fulfilled by space. And this function is, to render possible experience of diverse but interrelated things. Some form in sense-perception, then, whose conception is included under our form of externality, is *à priori* necessary to experience of diversity in relation, and without experience of this, we should, as modern logic shows, have no experience at all. This still leaves untouched the relation of the *à priori* to the subjective: the form of externality is necessary to experience, but is not, *on that account*, to be declared purely subjective. Of course, necessity for experience can only arise from the nature of the mind which experiences; but it does not follow that the necessary conditions could be fulfilled, unless the objective world had certain properties. The *ground* of necessity, we may safely say, arises from the mind; but it by no means follows that the *truth* of what is necessary depends only on the constitution of the mind. Where this is not the case, our conclusion, when a piece of knowledge has been declared *à priori*, can only be: Owing to the constitution of the *mind*, experience will be impossible unless the *world* accepts certain adjectives.
+
+Such, in outline, will be the argument of the first half of this chapter, and such will be the justification for regarding as *à priori* those axioms of Geometry, which were deduced above from the conception of a form of externality. For these axioms, and these only, are necessarily true of any world in which experience is possible.
+
+**182.** [#efg_fn178]_ The view suggested has, obviously, much in common with that of the Transcendental Aesthetic. Indeed the whole of it, I believe, can be obtained by a certain limitation and interpretation of Kant's classic arguments. But as it differs, in many important points, from the conclusions aimed at by Kant, and as the agreement may easily seem greater than it is, I will begin by a brief comparison, and endeavour, by reference
+
+----
+
+.. [#efg_fn178] Compare, with the following paragraphs, the admirable discussion in Mr Hobhouse's *Theory of Knowledge* (Methuen 1896), Part I. Chapter II.

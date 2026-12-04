@@ -1,0 +1,8 @@
+:folio: 0124
+:page: 100
+:kind: body
+
+Folio 0124 Notes (p. 100)
+=========================
+
+Verbatim first-edition transcription of printed page 100 (Cambridge University Press, 1897; Harvard College Library scan ``0124.png``, Internet Archive leaf ``n123``), aligned to unit ``ch_02/sec_05_lotze`` (p. 100). Carries authorial footnote(s): [103].

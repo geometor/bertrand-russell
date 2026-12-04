@@ -1,0 +1,8 @@
+:folio: 0215
+:page: 191
+:kind: body
+
+Folio 0215 Notes (p. 191)
+=========================
+
+Verbatim first-edition transcription of printed page 191 (Cambridge University Press, 1897; Harvard College Library scan ``0215.png``, Internet Archive leaf ``n214``), aligned to unit ``ch_04/sec_02`` (§§ 198–199).

@@ -1,0 +1,8 @@
+:folio: 0056
+:page: 32
+:kind: body
+
+Folio 0056 Notes (p. 32)
+========================
+
+Verbatim first-edition transcription of printed page 32 (Cambridge University Press, 1897; Harvard College Library scan ``0056.png``, Internet Archive leaf ``n55``), aligned to unit ``ch_01/sec_03`` (§ 36). Carries authorial footnote(s): [47], [48], [49], [50], [51].

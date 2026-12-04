@@ -1,0 +1,21 @@
+:folio: 0117
+:page: 93
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (§§ 85–86)
+:title: Page 93 (§§ 85–86)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: Lotze.
+
+**85.** Lotze's argument as regards Geometry [#efg_fn100]_—which follows a metaphysical argument as to the ontological nature of space, and assumes the results of this argument—consists of two parts: the first discusses the various meanings logically assignable (pp. 233–247) to the proposition that other spaces than Euclid's are possible, and the second criticizes, in detail, the procedure of Metageometry. The first of these questions is very important, and demands considerable care as to the logical import of a judgment of possibility. Although Lotze's discussion is excellent in many respects, I cannot persuade myself that he has hit on the only true sense in which non-Euclidean spaces are possible. I shall endeavour to make good this statement in the following pages.
+
+**86.** Lotze opens with a somewhat startling statement, which, though philosophically worthy to be true, does not appear to be historically borne out. Euclidean Geometry has been chiefly shaken, he says, by the Kantian notion of the exclusive subjectivity of space—if space is only our private form of intuition, to which there exists no analogue in the objective world, then other beings may have other spaces, without supposing any difference in the world which they arrange in these spaces (p. 233). This certainly seems a legitimate deduction from the subjectivity of space, which, so far from establishing the universal validity of Euclid, establishes his validity only after an empirical investigation of the nature of space as intuited by Tom, Dick or Harry. But as a matter of fact, those who have done most to further non-Euclidean Geometry—with the exception of Riemann, who was a disciple of Herbart—have usually inherited from Newton a naïve realism as regards absolute space. I might instance the passage quoted from Bolyai in Chapter I., or Clifford, who seems to have thought that we actually see the images of things on the retina [#efg_fn101]_, or again Helmholtz's belief in the dependence of Geometry on the behaviour of rigid bodies. This belief led to the view that
+
+----
+
+.. [#efg_fn100] *Metaphysik*, Book II. Chap. II. My references are to the original.
+
+.. [#efg_fn101] See *Lectures and Essays*, Vol. I. p. 261.

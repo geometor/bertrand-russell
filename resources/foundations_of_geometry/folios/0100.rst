@@ -1,0 +1,15 @@
+:folio: 0100
+:page: 76
+:book: foundations_of_geometry
+:unit: ch_02/sec_02_riemann, ch_02/sec_03_helmholtz
+:section: ch_02 (§ 71)
+:title: Page 76 (§ 71)
+:language: en
+:kind: body
+:status: transcribed
+
+matter, and both alike, therefore, presuppose the possibility of spatial measurement. From the homogeneity of space, we learn that a body, when it moves, will not change its shape without some physical cause; that it actually does not change its shape, is never asserted, and is indeed known to be false. As soon as measurement is possible, actual changes of shape can be estimated, and their empirical causes can be sought. But if space were not homogeneous, measurement would be impossible, constant shape would be a meaningless phrase, and rigidity could never be experienced. Congruence asserts, in short, that a body can, so far as mere space is concerned, move without change of shape; rigidity asserts that it actually does so move—a very different proposition, involving obviously, as its logical prius, the former geometrical proposition.
+
+This argument may be summed up by the following disjunction: If bodies change their shapes in motion—and to some extent, since no body is perfectly rigid, they must all do so—then one of two cases must occur. *Either* the changes of shape, as bodies move from place to place, follow no geometrical law, are not, for instance, functions of the amount or direction of motion; in which case the law of causation requires that they should not be effects of the change of place, but of some simultaneous non-geometrical change, such as temperature. *Or* the changes are regular, and the shape *S* becomes, in a new position *p*, *Sf*\ (*p*). In this case, the law of concomitant variations leads us to attribute the change of shape to the mere motion, and shape thus becomes a function of absolute position. But this is absurd, for position *means* merely a relation or set of relations; it is impossible, therefore, that mere position should be able to effect changes in a body. Position is one term in a relation, not a thing *per se*; it cannot, therefore, act on a thing, nor exist by itself, apart from the other terms of the relation. Thus Helmholtz's view, that Congruence depends on the existence of rigid bodies, must, since it involves absolute position, be condemned as a logical fallacy. Congruence, in fact, as I shall prove more fully in Chapter III., is an *à priori* deduction from the relativity of position.
+
+**71.** (2) The above argument seems to me to answer satisfactorily Helmholtz's contention in the precise form which

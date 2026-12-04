@@ -1,0 +1,21 @@
+:folio: 0063
+:page: 39
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 40)
+:title: Page 39 (§ 40)
+:language: en
+:kind: body
+:status: transcribed
+
+as an independent notion, has, as a help in the interpretation of non-Euclidean results, a very high degree of utility.
+
+**40.** We have still to discuss Klein's third kind of non-Euclidean Geometry, which he calls elliptic. The difference between this and spherical Geometry is difficult to grasp, but it may be illustrated by a simpler example. A plane, as every one knows, can be wrapped, without stretching, on a cylinder, and straight lines in the plane become, by this operation, geodesics on the cylinder. The Geometries of the plane and the cylinder, therefore, have much in common. But since the generating circle of the cylinder, which is one of its geodesics, is finite, only a portion of the plane is used up in wrapping it once round the cylinder. Hence, if we endeavour to establish a point-to-point correspondence between the plane and the cylinder, we shall find an infinite series of points on the plane for a single point on the cylinder. Thus it happens that geodesics, though on the plane they have only one point in common, may on the cylinder have an infinite number of intersections. Somewhat similar to this is the relation between the spherical and elliptic Geometries. To any one point in elliptic space, two points correspond in spherical space. Thus geodesics, which in spherical space may have two points in common, can never, in elliptic space, have more than one intersection.
+
+But Klein's method can only prove that elliptic Geometry holds of the ordinary Euclidean plane with elliptic measure of distance. Klein has made great endeavours to enforce the distinction between the spherical and elliptic Geometries [#efg_fn56]_, but it is not immediately evident that the latter, as distinct from the former, is valid.
+
+In the first place, Klein's elliptic Geometry, which arises as one of the alternative metrical systems on a Euclidean plane or in a Euclidean space, does not by itself suffice, if the above discussion has been correct, to prove the possibility of an elliptic space, *i.e.* of a space having a point-to-point correspondence with the Euclidean space, and having as the ordinary distance between two of its points the elliptic definition of the distance between corresponding points of the Euclidean space. To prove this possibility, we must adopt the direct method of
+
+----
+
+.. [#efg_fn56] See *Nicht-Euklid*, I. p. 97 ff. and p. 292 ff.

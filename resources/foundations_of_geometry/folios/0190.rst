@@ -1,0 +1,21 @@
+:folio: 0190
+:page: 166
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§§ 165–166)
+:title: Page 166 (§§ 165–166)
+:language: en
+:kind: body
+:status: transcribed
+
+the use of quantity in Geometry, and of all possibility of isolating particular figures for discussion. It follows that two points cannot be dependent, as to their relation, on any other points or figures, for if they were so dependent, we should have to suppose some action of such points or figures on the two points considered, which would contradict the mutual independence of different positions. To illustrate by an example: the relation of two given points does not depend on the other points of the straight line on which the given points lie. For only through their relation, *i.e.* through the straight line which they determine, can the other points of the straight line be known to have any peculiar connection with the given pair.
+
+**165.** But why, it may be asked, should there be only one such relation between two points? Why not several? The answer to this lies in the fact that points are wholly constituted by relations, and have no intrinsic nature of their own [#efg_fn172]_. A point is defined by its relations to other points, and when once the relations necessary for definition have been given, no fresh relations to the points used in definition are possible, since the point defined has no qualities from which such relations could flow. Now one relation to any one other point is as good for definition as more would be, since however many we had, they would all remain unaltered in a combined motion of both points. Hence there can only be one relation determined by any two points.
+
+**166.** (2) We have thus established our first proposition—two points have one and only one relation uniquely determined by those two points. This relation we call their distance apart. It remains to consider the conditions of the measurement of distance, *i.e.*, how far a unique value for distance involves a curve uniquely determined by the two points.
+
+In the first place, some curve joining the two points is involved in the above notion of a combined motion of the two points, or of two other points forming a figure congruent with the first two. For without some such curve, the two point-pairs cannot be known as congruent, nor can we have any test by which to discover when a point-pair is moving as a single
+
+----
+
+.. [#efg_fn172] See the end of the argument on Free Mobility, :ref:`§ 155 ff. <efg-155>`

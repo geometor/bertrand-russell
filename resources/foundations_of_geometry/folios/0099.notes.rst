@@ -1,0 +1,8 @@
+:folio: 0099
+:page: 75
+:kind: body
+
+Folio 0099 Notes (p. 75)
+========================
+
+Verbatim first-edition transcription of printed page 75 (Cambridge University Press, 1897; Harvard College Library scan ``0099.png``, Internet Archive leaf ``n98``), aligned to unit ``ch_02/sec_02_riemann`` (§ 70). Carries authorial footnote(s): [89].

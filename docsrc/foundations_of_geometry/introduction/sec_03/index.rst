@@ -2,8 +2,8 @@
 :type: section
 :order: 3
 :canonical_id: Intro.3
-:folio: §9
-:folios: §9
+:folio: 0029
+:folios: 0029, 0030
 :page: 5
 :title: Methodological Forecast of the Work
 :excerpt: Outlines the four-chapter architecture moving from metageometrical history and philosophical critique to transcendental deduction of projective and metrical axioms.

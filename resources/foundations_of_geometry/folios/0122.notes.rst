@@ -1,0 +1,8 @@
+:folio: 0122
+:page: 98
+:kind: body
+
+Folio 0122 Notes (p. 98)
+========================
+
+Verbatim first-edition transcription of printed page 98 (Cambridge University Press, 1897; Harvard College Library scan ``0122.png``, Internet Archive leaf ``n121``), aligned to unit ``ch_02/sec_04_erdmann, ch_02/sec_05_lotze`` (§ 90). Carries authorial footnote(s): [102].

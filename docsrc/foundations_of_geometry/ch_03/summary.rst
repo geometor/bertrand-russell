@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Chapter III: The Axioms of Geometry — Chapter Summary
-:layout: book
 
 .. _efg-ch_03-chapter-summary:
 

@@ -1,0 +1,28 @@
+{
+  "folio": "0149",
+  "page": "125",
+  "leaf": 148,
+  "kind": "body",
+  "unit": "ch_03/sec_a2",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n148/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0149.g1.png",
+      "svg_file": "0149.g1.svg",
+      "svg": "0149.g1.svg",
+      "bbox": [
+        210,
+        1190,
+        1137,
+        471
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 8 (p. 125, \u00a7 113) \u2014 Von Staudt's Complete Quadrilateral Construction of the harmonic conjugate :math:`C` to :math:`A` with respect to :math:`B, D`.",
+      "alt": "Fig. 8 (p. 125, \u00a7 113) \u2014 Von Staudt's Complete Quadrilateral Construction of harmonic fourth C"
+    }
+  ]
+}

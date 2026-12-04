@@ -1,0 +1,8 @@
+:folio: 0054
+:page: 30
+:kind: body
+
+Folio 0054 Notes (p. 30)
+========================
+
+Verbatim first-edition transcription of printed page 30 (Cambridge University Press, 1897; Harvard College Library scan ``0054.png``, Internet Archive leaf ``n53``), aligned to unit ``ch_01/sec_03`` (§§ 33–34). Carries authorial footnote(s): [42], [43], [44].

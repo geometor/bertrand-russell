@@ -1,0 +1,19 @@
+:folio: 0126
+:page: 102
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (p. 102)
+:title: Page 102 (p. 102)
+:language: en
+:kind: body
+:status: transcribed
+
+he will now seem, by motion in a straight line, to have returned to the point from which he started, for his motion cannot, without the third dimension, seem to him other than rectilinear.
+
+Up to this point, there seems little ground for objection, except, perhaps, to the idea of a straight line with periodical similar points—if *B* were as philosophical as, in these discussions, we usually suppose him to be, he would probably object to this interpretation of his experiences, on the ground that it regards empty space as something independent of the objects in it. It is worth pointing out, also, that *B* would not need to describe the whole circle, in order suddenly to find himself home again with his old friends. Accurate measurements of small triangles would suffice to determine his space-constant, and show him the length of a great circle (or straight line, as he would call it). We must admit, also, that so hypothetical a being as *B* might form no space-intuition at all, but as he is introduced solely for the purposes of the analogy, it is convenient to allow him all possible qualifications for his post. But these points do not touch the kernel of the argument, which lies in the statement that such a straight line, returning into itself after a finite time, would appear to *B* as an "unendurable contradiction," and thus force him, for logical though not for sensational purposes, into the assumption of a third dimension. This assertion seems to me quite unwarranted: the whole of Metageometry is a solid array in disproof of it. Helmholtz's argument is, it must be remembered, only an analogy, and the contradiction would exist *only* for a Euclidean. A complete *three*-dimensional Geometry has, we have seen in Chapter I., been developed on the assumption that straight lines are of finite length. A *constant* value for the measure of curvature, as our discussion of Riemann showed, involves neither reference to the fourth dimension, nor any kind of internal contradiction. This fact disproves Lotze's contention, which arises solely from inability to divest his imagination of Euclidean ideas.
+
+Lotze next attacks Helmholtz for the assertion that *B* would know nothing of parallel lines—parallel *straight* lines, as the context shows, he meant to say [#efg_fn104]_. Lotze, however, takes him
+
+----
+
+.. [#efg_fn104] *Vorträge und Reden*, Vol. II. p. 9: *"Parallele Linien würden die Bewohner der Kugel gar nicht kennen. Sie würden behaupten, dass jede beliebige zwei geradeste* Linien, gehörig verlangert, sich schliesslich nicht nur in einem, sondern in zwei Punkten schneiden müssten." (The italics are mine.) The omission of *straight* in such phrases is a frequent laxity of mathematicians.

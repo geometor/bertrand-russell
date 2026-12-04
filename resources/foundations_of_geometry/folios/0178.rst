@@ -1,0 +1,21 @@
+:folio: 0178
+:page: 154
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§§ 148–150)
+:title: Page 154 (§§ 148–150)
+:language: en
+:kind: body
+:status: transcribed
+
+comparison as to the precise how many times. To speak of differences of magnitude, therefore, in a case where comparison cannot reveal them, is logically absurd. Now in the case contemplated above, two magnitudes, which appear equal in one position, appear equal also when compared in another position. There is no sense, therefore, in supposing the two magnitudes unequal when separated, nor in supposing, consequently, that they have changed their magnitudes in motion. This senselessness of our hypothesis is the logical ground of the mathematical indeterminateness as to the law of variation. Since, then, there is no means of comparing two spatial figures, as regards magnitude, except superposition, the only logically possible axiom, if spatial magnitude is to be self-consistent, is the axiom of Free Mobility in the form first given above.
+
+**148.** Although this axiom is *à priori*, its application to the measurement of actual bodies, as we found in discussing Helmholtz's views, always involves an empirical element [#efg_fn156]_. Our axiom, then, only supplies the *à priori* condition for carrying out an operation which, in the concrete, is empirical—just as arithmetic supplies the *à priori* condition for a census. As this topic has been discussed at length in Chapter II., I shall say no more about it here.
+
+**149.** There remain, however, a few objections and difficulties to be discussed. First, how do we obtain equality in solids, and in Kant's cases of right and left hands, or of right and left-handed screws, where actual superposition is impossible? Secondly, how can we take congruence as the only possible basis of spatial measurement, when we have before us the case of time, where no such thing as congruence is conceivable? Thirdly, it might be urged that we can immediately estimate spatial equality by the eye, with more or less accuracy, and thus have a measure independent of congruence. Fourthly, how is metrical Geometry possible on non-congruent surfaces, if congruence be the basis of spatial measurement? I will discuss these objections successively.
+
+**150.** (1) How do we measure the equality of solids? These could only be brought into actual congruence if we had
+
+----
+
+.. [#efg_fn156] :ref:`Chapter II. § 72. <efg-72>`

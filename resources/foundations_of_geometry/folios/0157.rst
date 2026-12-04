@@ -1,0 +1,19 @@
+:folio: 0157
+:page: 133
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§ 124)
+:title: Page 133 (§ 124)
+:language: en
+:kind: body
+:status: transcribed
+
+have seen, projective Geometry discusses only what figures can be obtained from each other by projective transformations, *i.e.* by the operations of projection and section. These operations, in all their forms, presuppose the point, straight line, and plane [#efg_fn131]_, whose necessity for projective Geometry, from the purely mathematical point of view, is thus self-evident from the start. But philosophically, projective Geometry has, as we saw, a wider aim. This wider aim, which gives, to the investigation of projectively equivalent figures, its chief importance, consists in the determination of qualitative spatial similarity, in the determination, that is, of all the figures which, when any one figure is given, can be distinguished from the given figure, so long as quantity is excluded, only by the mere fact that they are external to it.
+
+**124.** Now when we consider what is involved in such absolute qualitative equivalence, we find at once, as its most obvious prerequisite, the perfect homogeneity of space. For it is assumed that a figure can be completely defined by its internal relations, and that the external relations, which constitute its position, though they suffice to distinguish it from other figures, in no way affect its internal properties, which are regarded as qualitatively identical with those of figures with quite different external relations. If this were not the case, anything analogous to projective transformation would be impossible. For such transformation always alters the position, *i.e.* the external relations, of a figure, and could not, therefore, if figures were dependent on their relations to other figures or to empty space, be studied without reference to other figures, or to the absolute position of the original figure. We require for our principle, in short, what may be called the mutual passivity and reciprocal independence of two parts or figures of space.
+
+This passivity and this independence involve the homogeneity of space, or its equivalent, the relativity of position.
+
+----
+
+.. [#efg_fn131] The straight line and plane, in all discussions of general Geometry, are not necessarily Euclidean. They are simply figures determined, in general, by two and by three points respectively; whether they conform to the axiom of parallels and to Euclid's form of the axiom of the straight line, is not to be considered in the general definition.

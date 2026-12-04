@@ -1,0 +1,19 @@
+:folio: 0075
+:page: 51
+:book: foundations_of_geometry
+:unit: ch_01/sec_04
+:section: ch_01 (§ 48)
+:title: Page 51 (§ 48)
+:language: en
+:kind: body
+:status: transcribed
+
+a space-constant, or constant measure of curvature, which is equivalent to the homogeneity of space. This is its first axiom.
+
+Its second axiom states that space has a finite integral number of dimensions, *i.e.* in metrical terms, that the position of a point, relative to any other figure in space, is uniquely determined by a finite number of spatial magnitudes, called coordinates.
+
+The third axiom of metrical Geometry may be called, to distinguish it from the corresponding projective axiom, the axiom of distance. There exists one relation, it says, between any two points, which can be preserved unaltered in a combined motion of both points, and which, in any motion of a system as one rigid body, is always unaltered. This relation we call distance.
+
+The above statement of the three essential axioms of metrical Geometry is taken from Helmholtz as amended by Lie. Lie's own statement of the axioms, as quoted above, has been too much influenced by projective methods to give a historically correct rendering of the spirit of the second period; Helmholtz's statement, on the other hand, requires, as Lie has shewn, very considerable modifications. The above compromise may, therefore, I hope be taken as accepting Lie's corrections while retaining Helmholtz's spirit.
+
+**48.** But metrical Geometry, though it is historically prior, is logically subsequent to projective Geometry. For projective Geometry deals directly with that qualitative likeness, which the judgment of quantitative comparison requires as its basis. Now the above three axioms of metrical Geometry, as we shall see in Chapter III. Section B, do not presuppose measurement, but are, on the contrary, the conditions presupposed by measurement. Without these axioms, which are common to all three spaces, measurement would be impossible; with them, so I shall contend, measurement is able, though only empirically, to decide approximately which of the three spaces is valid of our actual world. But if these three axioms themselves express, not results, but conditions, of measurement, must they not be equivalent to the statement of that qualitative likeness on which quantitative comparison depends? And if so, must we

@@ -1,0 +1,31 @@
+:folio: 0156
+:page: 132
+:book: foundations_of_geometry
+:unit: ch_03/sec_a3, ch_03/sec_a4
+:section: ch_03 (§§ 122–123)
+:title: Page 132 (§§ 122–123)
+:language: en
+:kind: body
+:status: transcribed
+
+externality, which notion forms the subject-matter of projective Geometry.
+
+**122.** We may now sum up the results of our analysis of projective Geometry, and state the axioms on which its reasoning is based. We shall then have to prove that these axioms are necessary to any form of externality, with which we shall pass, from mere analysis, to a transcendental argument.
+
+The axioms which have been assumed in the above analysis, and which, it would seem, suffice to found projective Geometry, may be roughly stated as follows:
+
+I. We can distinguish different parts of space, but all parts are qualitatively similar, and are distinguished only by the immediate fact that they lie outside one another.
+
+II. Space is continuous and infinitely divisible; the result of infinite division, the zero of extension, is called a *point* [#efg_fn129]_.
+
+III. Any two points determine a unique figure, called a straight line, any three in general determine a unique figure, the plane. Any four determine a corresponding figure of three dimensions, and for aught that appears to the contrary, the same may be true of any number of points. But this process comes to an end, sooner or later, with some number of points which determine the whole of space. For if this were not the case, no number of relations of a point to a collection of given points could ever determine its relation to fresh points, and Geometry would become impossible [#efg_fn130]_.
+
+This statement of the axioms is not intended to have any exclusive precision: other statements equally valid could easily be made. For all these axioms, as we shall see hereafter, are philosophically interdependent, and may, therefore, be enunciated in many ways. The above statement, however, includes, if I am not mistaken, everything essential to projective Geometry, and everything required to prove the principle of projective transformation. Before discussing the apriority of these axioms, let us once more briefly recapitulate the ends which they are intended to attain.
+
+**123.** From the exclusively mathematical standpoint, as we
+
+----
+
+.. [#efg_fn129] On this axiom, however, compare :ref:`§ 131. <efg-131>`
+
+.. [#efg_fn130] For the proof of this proposition, see Chap. III. Sec. B, Axiom of Dimensions.

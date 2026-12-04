@@ -1,0 +1,8 @@
+:folio: 0136
+:page: 112
+:kind: body
+
+Folio 0136 Notes (p. 112)
+=========================
+
+Verbatim first-edition transcription of printed page 112 (Cambridge University Press, 1897; Harvard College Library scan ``0136.png``, Internet Archive leaf ``n135``), aligned to unit ``ch_02/sec_06_delboeuf`` (§ 100). Carries authorial footnote(s): [112].

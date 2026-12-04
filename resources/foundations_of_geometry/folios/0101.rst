@@ -1,0 +1,19 @@
+:folio: 0101
+:page: 77
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (p. 77)
+:title: Page 77 (p. 77)
+:language: en
+:kind: body
+:status: transcribed
+
+he first gave it. The axiom of Congruence, we must agree, is logically distinguishable from the existence of rigid bodies. Nevertheless some reference to matter is logically involved in Geometry [#efg_fn90]_, but whether this reference makes Geometry empirical, or does not, rather, show an *à priori* element in dynamics, is a further question.
+
+The reference to matter is necessitated by the homogeneity of empty space. For so long as we leave matter out of account, one position is perfectly indistinguishable from another, and a science of the relations of positions is impossible. Indeed, before spatial relations can arise at all, the homogeneity of empty space must be destroyed, and this destruction must be effected by matter. The blank page is useless to the geometer until he defaces its homogeneity by lines in ink or pencil. No spatial figures, in short, are conceivable, without a reference to a not purely spatial matter. Again, if Congruence is ever to be used, there must be motion: but a purely geometrical point, being defined solely by its spatial attributes, cannot be supposed to move without a contradiction in terms. What moves, therefore, must be matter. Hence, in order that motion may afford a test of equality, we must have some *matter* which is known to be unaffected throughout the motion, that is, we must have some rigid bodies. And the difficulty is, that these bodies must not only undergo no change due solely to the nature of space, but must, further, be unchanged by their changing relation to other bodies. And here we have a requisite which can no longer be fulfilled *à priori*\ : which, indeed, we know to be, in strictness, untrue. For the forces acting on a body depend upon its spatial relations to other bodies, and changing forces are liable to produce changing configuration. Hence, it would seem, actual measurement must be purely empirical, and must depend on the degree of rigidity to be obtained, during the process of measurement, in the bodies with which we are conversant.
+
+This conclusion, I believe, is valid of all actual measurement. But the possibility of such empirical and approximate rigidity, I must insist, depends on the *à priori* law that *mere* motion, apart from the action of other matter, cannot effect a change
+
+----
+
+.. [#efg_fn90] See :ref:`Chap. IV. § 197 ff. <efg-197>`

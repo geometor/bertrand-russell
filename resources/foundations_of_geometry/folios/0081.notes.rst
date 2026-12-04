@@ -1,0 +1,8 @@
+:folio: 0081
+:page: 57
+:kind: body
+
+Folio 0081 Notes (p. 57)
+========================
+
+Verbatim first-edition transcription of printed page 57 (Cambridge University Press, 1897; Harvard College Library scan ``0081.png``, Internet Archive leaf ``n80``), aligned to unit ``ch_02/sec_01_kant`` (§§ 55–56). Carries authorial footnote(s): [71].

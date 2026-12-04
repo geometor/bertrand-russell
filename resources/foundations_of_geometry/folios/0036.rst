@@ -1,0 +1,19 @@
+:folio: 0036
+:page: 12
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (§ 15)
+:title: Page 12 (§ 15)
+:language: en
+:kind: body
+:status: transcribed
+
+and remained through life, was, as we have seen, the inspirer of Wolfgang Bolyai, and used to say that the latter was the only man who appreciated his philosophical speculations on the axioms of Geometry; nevertheless, Wolfgang appears to have left to his son Johann the detailed working out of the hyperbolic system. The works of both the Bolyai are very rare, and their method and results are known to me only through the renderings of Frischauf and Halsted [#efg_fn13]_. Both as to method and as to results, the system is very similar to Lobatchewsky's, so that neither need detain us here. Only the initial postulates, which are more explicit than Lobatchewsky's, demand a brief attention. Frischauf's introduction, which has a philosophical and Newtonian air, begins by setting forth that Geometry deals with absolute (empty) space, obtained by abstracting from the bodies in it, that two figures are called congruent when they differ only in position, and that the axiom of Congruence is indispensable in all determination of spatial magnitudes. Congruence was to refer to geometrical bodies, with none of the properties of ordinary bodies except impenetrability (Erdmann, *Axiome der Geometrie*, p. 26). A straight line is defined as determined by two of its points [#efg_fn14]_, and a plane as determined by three. These premisses, with a slight exception as to the straight line, we shall hereafter find essential to every Geometry. I have drawn attention to them, as it is often supposed that non-Euclideans deny the axiom of Congruence, which, here and elsewhere, is never the case. The stress laid on this axiom by Bolyai is probably due to the influence of Gauss, whose work on the curvature of surfaces laid the foundation for the use made of congruence by Helmholtz.
+
+**15.** It is important to remember that, throughout the period we have just reviewed, the purpose of hyperbolic Geometry is indirect: not the truth of the latter, but the logical independence of the axiom of parallels from the rest, is
+
+----
+
+.. [#efg_fn13] Frischauf, *Absolute Geometrie, nach Johann Bolyai*, Leipzig, 1872. Halsted, The Science Absolute of Space, translated from the Latin, 4th edition, Austin, Texas, U.S.A. 1896.
+
+.. [#efg_fn14] Both Lobatchewsky and Bolyai, as Veronese remarks, start rather from the point-pair than from distance. See Frischauf, Absolute Geometrie, Anhang.

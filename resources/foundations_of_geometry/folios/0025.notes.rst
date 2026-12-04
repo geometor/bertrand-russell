@@ -1,0 +1,8 @@
+:folio: 0025
+:page: 1
+:kind: body
+
+Folio 0025 Notes (p. 1)
+=======================
+
+Verbatim first-edition transcription of printed page 1 (Cambridge University Press, 1897; Harvard College Library scan ``0025.png``, Internet Archive leaf ``n24``), aligned to unit ``introduction/sec_01`` (§ 1).

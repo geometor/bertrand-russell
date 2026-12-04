@@ -1,0 +1,19 @@
+:folio: 0162
+:page: 138
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (p. 138)
+:title: Page 138 (p. 138)
+:language: en
+:kind: body
+:status: transcribed
+
+between any two things is infinitely divisible, and may be regarded, consequently, as made up of an infinite number of the would-be elements of our form, or again as the sum of two relations of externality [#efg_fn137]_. To speak of dividing or adding relations may well sound absurd—indeed it reveals the impropriety of the word relation in this connexion. It is difficult, however, to find an expression which shall be less improper. The fact seems to be, that externality is not so much a relation as bare relativity, or the bare possibility of a relation. On this subject, I shall enlarge in Chapter IV. [#efg_fn138]_ At this point it is only important to realize, what the subsequent argument will assume, that the relation—if we may so call it—of externality between two or more things must, since our form is homogeneous, be capable of continuous alteration, and must, since our infinitely divisible form is constituted by such relations, be capable of infinite division. But the result of infinite division is defined as the element of our form. (Our form has no elements, but we have to imagine elements in order to reason about it, as will be shown more fully in Chapter IV.) Hence it follows, that every relation of externality may be regarded, for scientific purposes, as an infinite congeries of elements, though philosophically, the relations alone are valid, and the elements are a self-contradictory result of hypostatizing the form of externality. This way of regarding relations of externality is important in understanding the meaning of such ideas as three or four collinear points.
+
+As this point is difficult and important, I will repeat, in somewhat greater detail, the explanation of the manner in which straight lines and planes come to be regarded as congeries of points. From the strictly projective standpoint, though all other figures *are* merely a collection of any required number of points, lines or planes, given by some projective construction, straight lines and planes themselves are given integrally, and are not to be considered as divisible or composed of parts. To
+
+----
+
+.. [#efg_fn137] It is important to observe, however, that this way of regarding spatial relations is metrical; from the projective standpoint, the relation between two points is the whole unbounded straight line on which they lie, and need not be regarded as divisible into parts or as built up of points.
+
+.. [#efg_fn138] :ref:`§§ 207 <efg-207>`, :ref:`208 <efg-208>`. Cf. Hegel, *Naturphilosophie*, § 254.

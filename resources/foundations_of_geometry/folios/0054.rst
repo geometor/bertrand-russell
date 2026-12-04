@@ -1,0 +1,23 @@
+:folio: 0054
+:page: 30
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§§ 33–34)
+:title: Page 30 (§§ 33–34)
+:language: en
+:kind: body
+:status: transcribed
+
+(hyperbolic) system; if it be imaginary, we get either spherical Geometry or a new system, analogous to that of Helmholtz, called by Klein elliptic; if the Absolute be an imaginary point-pair, we get parabolic Geometry, and if, in particular, the point-pair be the circular points, we get ordinary Euclid. In elliptic Geometry, two straight lines in the same plane meet in only one point, not two as in Helmholtz's system. The distinction between the two kinds of Geometry is difficult, and will be discussed later.
+
+**33.** Since these systems are all obtained from a Euclidean plane, by a mere alteration in the definition of distance, Cayley and Klein tend to regard the whole question as one, not of the nature of space, but of the definition of distance. Since this definition, on their view, is perfectly arbitrary, the philosophical problem vanishes—Euclidean *space* is left in undisputed possession, and the only problem remaining is one of convention and mathematical convenience [#efg_fn42]_. This view has been forcibly expressed by Poincaré: "What ought one to think," he says, "of this question: Is the Euclidean Geometry true? The question is nonsense." Geometrical axioms, according to him, are mere conventions: they are "definitions in disguise [#efg_fn43]_." Thus Klein blames Beltrami for regarding his auxiliary plane as merely auxiliary, and remarks that, if he had known Cayley's Memoir, he would have seen the relation between the plane and the pseudosphere to be far more intimate than he supposed [#efg_fn44]_. A view which removes the problem entirely from the arena of philosophy demands, plainly, a full discussion. To this discussion we will now proceed.
+
+**34.** The view in question has arisen, it would seem, from a natural confusion as to the nature of the coordinates employed. Those who hold the view have not adequately realised, I believe, that their coordinates are not *spatial* quantities, as in metrical Geometry, but mere conventional signs, by which different points can be distinctly designated. There is no reason, therefore, until we already have metrical Geometry,
+
+----
+
+.. [#efg_fn42] See p. 9 of Cayley's address to the Brit. Ass. 1883. Also a quotation from Klein in Erdmann's *Axiome der Geometrie*, p. 124 note.
+
+.. [#efg_fn43] *Nature*, Vol. XLV. p. 407.
+
+.. [#efg_fn44] *Nicht-Euklid*, I. p. 200.

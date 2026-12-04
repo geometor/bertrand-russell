@@ -1,0 +1,8 @@
+:folio: 0227
+:page: stamp
+:kind: archive_boilerplate
+
+Folio 0227 Notes (p. stamp)
+===========================
+
+Visually verified library binding control mark scan (``0227.png``).

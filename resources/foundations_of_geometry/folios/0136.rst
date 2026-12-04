@@ -1,0 +1,19 @@
+:folio: 0136
+:page: 112
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (§ 100)
+:title: Page 112 (§ 100)
+:language: en
+:kind: body
+:status: transcribed
+
+also, as in spherical space, form a vicious circle, and return again to the position from which it started. No reification of space, no independent existence of mere relations, seems involved in such a procedure. The whole of Metageometry, in short, is a proof that the relativity of position is compatible with absolute magnitude, in the only sense required by non-Euclidean spaces. We must conclude, therefore, that there is nothing incompatible, in a denial of homogeneity (in Delbœuf's sense), either with the relational nature of space, or with the comparative nature of magnitude. This last *à priori* objection to Metageometry, therefore, cannot be maintained, and the issue must be decided on empirical grounds alone.
+
+**100.** The foundations of Geometry have been the subject of much recent speculation in France, and this seems to demand some notice. But in spite of the splendid work which the French have done on the allied question of number and continuous quantity, I cannot persuade myself that they have succeeded in greatly advancing the subject of geometrical philosophy. The chief writers have been, from the mathematical side, *Calinon* and *Poincaré*, from the philosophical, *Renouvier* and *Delbœuf*; as a mediator between mathematics and philosophy, *Lechalas*.
+
+*Calinon*, in an interesting article on the geometrical indeterminateness of the universe, maintains that any Geometry may be applied to the actual world by a suitable hypothesis as to the course of light-rays. For the earth only is known to us otherwise than by Optics, and the earth is an infinitesimal part of the universe. This line of argument has been already discussed in connection with Lotze, but Calinon adds a new suggestion, that the space-constant may perhaps vary with the time. This would involve a causal connection between space and other things, which seems hardly conceivable, and which, if regarded as possible, must surely destroy Geometry, since Geometry depends throughout on the irrelevance of Causation [#efg_fn112]_. Moreover, in all operations of measurement, some time is spent; unless we knew that space was unchanging throughout the operation, it is hard to see how our results could be trustworthy, and how, consequently, a change in the parameter could be
+
+----
+
+.. [#efg_fn112] See :ref:`Chap. III., especially § 133. <efg-133>`

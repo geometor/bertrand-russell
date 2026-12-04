@@ -1,0 +1,23 @@
+:folio: 0219
+:page: 195
+:book: foundations_of_geometry
+:unit: ch_04/sec_03
+:section: ch_04 (§ 204)
+:title: Page 195 (§ 204)
+:language: en
+:kind: body
+:status: transcribed
+
+regarded it as purely subjective. The assertion of absolute space is the object of his second argument; for if space were mere relations between things, it would necessarily disappear with the disappearance of the things in it; but this the second argument denies [#efg_fn196]_. Now spatial order obviously does disappear with matter, but absolute or empty space may be supposed to remain. It is this, then, which Kant is arguing about, and it is this which he affirms to be a pure intuition, necessarily presupposed by spatial order [#efg_fn197]_.
+
+**204.** But can we agree in regarding empty space, the "infinite given whole," as really given? Must we not, in spite of Kant's argument, regard it as wholly conceptual? It is not required, in the first place, by the argument of the first half of this chapter, which required only that every *This* of sense-perception should be resolvable into *Thises*, and thus involved only an order among *Thises*, not anything given originally without reference to them at all. In the second place, Kant's two arguments [#efg_fn198]_ designed to prove that empty space is not conceptual, are inadequate to their purpose. The argument that the parts of space are not contained *under* it, but *in* it, proves certainly that space is not a general conception, of which spatial figures are the instances; but it by no means follows that empty space is not a conception. Empty space is undifferentiated and homogeneous; parts of space, or spatial figures, arise only by reference to some differentiating matter, and thus belong rather to spatial order than to empty space. If empty space be the pre-condition of spatial order, we cannot expect it to be connected with spatial relations as genus with species. But empty space may nevertheless be a universal conception; it may be related to spatial order as the state to the citizens. These are not instances of the state, but are contained in it; they also, in a sense, presuppose it, for a man can only become a citizen by being related to other citizens in a state [#efg_fn199]_.
+
+----
+
+.. [#efg_fn196] See Vaihinger's *Commentar*, II. pp. 189–190.
+
+.. [#efg_fn197] See ibid. p. 224 ff. for Kant's inconsistencies on this point.
+
+.. [#efg_fn198] The fourth and fifth in the first edition, the third and fourth in the second.
+
+.. [#efg_fn199] Cf. Vaihinger's *Commentar*, II. p. 218.

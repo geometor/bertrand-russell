@@ -1,0 +1,8 @@
+:folio: 0212
+:page: 188
+:kind: body
+
+Folio 0212 Notes (p. 188)
+=========================
+
+Verbatim first-edition transcription of printed page 188 (Cambridge University Press, 1897; Harvard College Library scan ``0212.png``, Internet Archive leaf ``n211``), aligned to unit ``ch_04/sec_02`` (§§ 194–195).

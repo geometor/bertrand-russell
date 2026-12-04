@@ -1,0 +1,19 @@
+:folio: 0217
+:page: 193
+:book: foundations_of_geometry
+:unit: ch_04/sec_02, ch_04/sec_03
+:section: ch_04 (§§ 201–202)
+:title: Page 193 (§§ 201–202)
+:language: en
+:kind: body
+:status: transcribed
+
+procedure, are defined only by points, and points only by straight lines. But points, now, are replaced by material atoms: the duality of points and lines, therefore, has disappeared, and the straight line may be defined as the spatial relation between two unextended atoms. These atoms have spatial adjectives, derived from their relations to other atoms; but they have no *intrinsic* spatial adjectives, such as could belong to them if they had extension or figure. Thus straight lines and planes are the true spatial units, and points result only from the attempt to find, within space, those terms for spatial relations which exist only in a more than spatial matter. Straight lines, planes and volumes are the spatial relations between two, three or four unextended atoms, and points are a merely convenient geometrical fiction, by which possible atoms are replaced. For, since space, as we saw, is a possibility, Geometry deals not with actually realized spatial relations, but with the whole scheme of possible relations.
+
+**201.** (3) *Space is at once relational and more than relational.* We have already touched on the question how far space is other than relations, but as this question is quite fundamental, as *relation* is an ambiguous and dangerous word, as I have made constant use of the relativity of space without attempting to define a relation, it will be necessary to discuss this antinomy at length.
+
+**202.** Now for this discussion it is essential to distinguish clearly between empty space and spatial figures. Empty space, as a form of externality, is not actual relations, but the possibility of relations: if we ascribe existential import to it, as the ground, in reality, of all diversity in relation, we at once have space as something not itself relations, though giving the possibility of all relations. In this sense, space is to be distinguished from spatial order. Spatial order, it may be said, presupposes space, as that in which this order is possible. Thus Stumpf says [#efg_fn195]_\ : "There is no order or relation without a positive absolute content, underlying it, and making it possible to order anything in this manner. Why and how should we otherwise distinguish one order from another?... To distinguish different orders from one another, we must everywhere recognize a
+
+----
+
+.. [#efg_fn195] *Ursprung der Raumvorstellung*, p. 15.

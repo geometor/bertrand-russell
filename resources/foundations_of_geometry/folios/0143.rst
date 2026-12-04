@@ -1,0 +1,21 @@
+:folio: 0143
+:page: 119
+:book: foundations_of_geometry
+:unit: ch_03/sec_a1
+:section: ch_03 (§§ 106–107)
+:title: Page 119 (§§ 106–107)
+:language: en
+:kind: body
+:status: transcribed
+
+when coordinates are used, in projective Geometry, they are not coordinates in the ordinary metrical sense, *i.e.* the numerical measures of certain spatial magnitudes. On the contrary, they are a set of numbers, arbitrarily but systematically assigned to different points, like the numbers of houses in a street, and serving only, from a philosophical standpoint, as convenient designations for points which the investigation wishes to distinguish. But for the brevity of the alphabet, in fact, they might, as in Euclid, be replaced by letters. How they are introduced, and what they mean, has been discussed in Chapter I. Here we have only to repeat a caution, whose neglect has led to much misunderstanding.
+
+**106.** The distinction between various points, then, is not a result, but a condition, of the projective coordinate system. The coordinate system is a wholly extraneous, and merely convenient, set of marks, which in no way touches the essence of projective Geometry. What we must begin with, in this domain, is the possibility of distinguishing various points from one another. This may be designated, with Veronese, as the first axiom of Geometry [#efg_fn119]_. How we are to define a point, and how we distinguish it from other points, is for the moment irrelevant; for here we only wish to discover the nature of projective Geometry, and the kind of properties which it uses and demonstrates. How, and with what justification, it uses and demonstrates them, we will discuss later.
+
+**107.** Now it is obvious that a mere collection of points, distinguished one from another, cannot found a Geometry: we must have some idea of the manner in which the points are interrelated, in order to have an adequate subject-matter for discussion. But since all ideas of quantity are excluded, the relations of points cannot be relations of distance in the ordinary sense, nor even, in the sense of ordinary Geometry, anharmonic ratios, for anharmonic ratios are usually defined as the ratios of four distances, or of four sines, and are thus quantitative. But since all quantitative comparison presupposes an identity of quality, we may expect to find, in projective Geometry, the qualitative substrata of the metrical superstructure.
+
+And this, we shall see, is actually the case. We have not
+
+----
+
+.. [#efg_fn119] Op. cit. p. 226.

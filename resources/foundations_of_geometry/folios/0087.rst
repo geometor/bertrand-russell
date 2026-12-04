@@ -1,0 +1,21 @@
+:folio: 0087
+:page: 63
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 60)
+:title: Page 63 (§ 60)
+:language: en
+:kind: body
+:status: transcribed
+
+for the discrete above the continuous, and finally his belief in the great importance of classifying space with other forms of series (*Reihenformen* [#efg_fn79]_), gave rise to many of Riemann's epoch-making speculations, and encouraged the attempt to explain the nature of space by its analytical and quantitative aspect alone [#efg_fn80]_. Through his influence on Riemann, he acquired, indirectly, a great importance in geometrical philosophy. To Riemann's dissertation, which we have already discussed in its mathematical aspect, we must now return, considering, this time, only its philosophical views.
+
+.. rubric:: Riemann.
+
+**60.** The aim of Riemann's dissertation, as we saw in Chapter I., was to define space as a species of manifold, *i.e.* as a particular kind of collection of magnitudes. It was thus assumed, to begin with, that spatial figures could be regarded as magnitudes, and the axioms which emerged, accordingly, determined only the particular place of these among the many algebraically possible varieties of magnitudes. The resulting formulation of the axioms—while, from the mathematical standpoint of metrical Geometry, it was almost wholly laudable—must, from the standpoint of philosophy, be regarded, in my opinion, as a *petitio principii*. For when we have arrived at regarding spatial figures as magnitudes, we have already traversed the most difficult part of the ground. The axioms of metrical Geometry—and it is metrical Geometry, exclusively, which is considered in Riemann's Essay—will appear, in Chapter III., to be divisible into two classes. Of these, the first class—which contains the axioms common to Euclid and Metageometry, the only axioms seriously discussed by Riemann—are not the results of measurement, nor of any conception of magnitude, but are conditions to be fulfilled before measurement becomes possible. The second class only—those which express the difference between Euclidean and non-Euclidean
+
+----
+
+.. [#efg_fn79] See *Psychologie als Wissenschaft*, I. Section III. Chap. VII.; II. Section I. Chap. III. and Section II. Chap. III. Compare also *Synechologie*, Section I. Chaps. II. and III.
+
+.. [#efg_fn80] On the influence of Herbart on Riemann, compare Erdmann, *Die Axiome der Geometrie*, p. 30.

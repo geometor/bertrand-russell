@@ -2,8 +2,8 @@
 :type: section
 :order: 7
 :canonical_id: III.B.3
-:folio: §158
-:folios: §158, §159, §160, §161
+:folio: 0185
+:folios: 0185, 0186, 0187, 0188
 :page: 161
 :title: II. The Axiom of Dimensions
 :excerpt: Deduces the Axiom of Dimensions requiring space to possess a finite integral number of dimensions while treating three-dimensionality itself as empirical.
@@ -15,10 +15,12 @@ II. The Axiom of Dimensions
 
 .. rubric:: Chapter III, Section B — Dimensions (§§ 158–161, pp. 161–163)
 
+.. rubric:: II. The Axiom of Dimensions. [#efg_fn163]_
+
 .. _efg-158:
 
 § 158. Space must have a finite integral number of dimensions
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------
 
 .. _efg-p162:
 
@@ -27,7 +29,7 @@ II. The Axiom of Dimensions
 .. _efg-159:
 
 § 159. But the restriction to three is empirical
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------
 
 **159.** So much, then, is *à priori* necessary to metrical Geometry. The restriction of the dimensions to three seems, on the contrary, to be wholly the work of experience [#efg_fn166]_. This restriction cannot be logically necessary, for as soon as we have formulated any analytical system, it appears wholly arbitrary. Why, we are driven to ask, cannot we add a fourth coordinate to our *x*, *y*, *z*, or give a geometrical meaning to :math:`x^{4}`? In this more special form, we are tempted to regard the axiom of dimensions, like the number of inhabitants of a town, as a purely statistical fact, with no greater necessity than such facts have.
 
@@ -36,7 +38,7 @@ Geometry affords intrinsic evidence of the truth of my division of the axiom of 
 .. _efg-160:
 
 § 160. The general axiom follows from the relativity of position
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------
 
 .. _efg-p163:
 
@@ -45,16 +47,15 @@ Geometry affords intrinsic evidence of the truth of my division of the axiom of 
 .. _efg-161:
 
 § 161. The limitation to three dimensions, unlike most empirical knowledge, is accurate and certain
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------------------------------------------
 
 .. _efg-p164:
 
 **161.** The limitation of the dimensions to three is, as we have seen, empirical; nevertheless, it is not liable to the inaccuracy and uncertainty which usually belong to empirical knowledge. For the alternatives which logic leaves to sense are discrete—if the dimensions are not three, they must be two or four or some other number—so that *small* errors are out of the question [#efg_fn169]_. Hence the final certainty of the axiom of three dimensions, though in part due to experience, is of quite a different order from that of (say) the law of Gravitation. In the latter, a small inaccuracy might exist and remain undetected; in the former, an error would have to be so considerable as to be utterly impossible to overlook. It follows that the certainty of our whole axiom, that the number of dimensions is three, is almost as great as that of the *à priori* element, since this element leaves to sense a definite disjunction of discrete possibilities.
 
-III. The Axiom of Distance.
----------------------------
-
 .. rubric:: Footnotes
+
+.. [#efg_fn163] This deduction is practically the same as that in Sec. A, but I have stated it here with more special reference to space and to metrical Geometry.
 
 .. [#efg_fn164] The question: "Relations to what?" is a question involving many difficulties. It will be touched on later in this chapter, and answered, as far as possible, in the fourth chapter. For the present, in spite of the glaring circle involved, I shall take the relations as relations to other positions.
 

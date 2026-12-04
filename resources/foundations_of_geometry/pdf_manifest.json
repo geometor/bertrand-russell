@@ -1,0 +1,1395 @@
+{
+  "edition": "foundations_of_geometry",
+  "source": "Internet Archive: anessayonfounda01russgoog",
+  "title": "An Essay on the Foundations of Geometry (Cambridge, 1897)",
+  "total_scans": 229,
+  "total_mb": 63.09,
+  "scans": [
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$2/full/1600,/0/default.jpg",
+      "bytes": 273259
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$3/full/1600,/0/default.jpg",
+      "bytes": 8726
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$4/full/1600,/0/default.jpg",
+      "bytes": 8732
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$5/full/1600,/0/default.jpg",
+      "bytes": 29236
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$6/full/1600,/0/default.jpg",
+      "bytes": 28642
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$7/full/1600,/0/default.jpg",
+      "bytes": 236125
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$8/full/1600,/0/default.jpg",
+      "bytes": 6547
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$9/full/1600,/0/default.jpg",
+      "bytes": 33456
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$10/full/1600,/0/default.jpg",
+      "bytes": 6853
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$11/full/1600,/0/default.jpg",
+      "bytes": 72460
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$12/full/1600,/0/default.jpg",
+      "bytes": 218143
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$13/full/1600,/0/default.jpg",
+      "bytes": 40540
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$14/full/1600,/0/default.jpg",
+      "bytes": 190162
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$15/full/1600,/0/default.jpg",
+      "bytes": 259886
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$16/full/1600,/0/default.jpg",
+      "bytes": 269600
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$17/full/1600,/0/default.jpg",
+      "bytes": 278530
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$18/full/1600,/0/default.jpg",
+      "bytes": 297813
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$19/full/1600,/0/default.jpg",
+      "bytes": 249803
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$20/full/1600,/0/default.jpg",
+      "bytes": 255900
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$21/full/1600,/0/default.jpg",
+      "bytes": 251395
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$22/full/1600,/0/default.jpg",
+      "bytes": 256005
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$23/full/1600,/0/default.jpg",
+      "bytes": 198083
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$24/full/1600,/0/default.jpg",
+      "bytes": 286333
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$25/full/1600,/0/default.jpg",
+      "bytes": 326116
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$26/full/1600,/0/default.jpg",
+      "bytes": 370074
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$27/full/1600,/0/default.jpg",
+      "bytes": 324176
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$28/full/1600,/0/default.jpg",
+      "bytes": 349560
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$29/full/1600,/0/default.jpg",
+      "bytes": 328058
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$30/full/1600,/0/default.jpg",
+      "bytes": 248151
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$31/full/1600,/0/default.jpg",
+      "bytes": 334262
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$32/full/1600,/0/default.jpg",
+      "bytes": 374157
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$33/full/1600,/0/default.jpg",
+      "bytes": 283692
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$34/full/1600,/0/default.jpg",
+      "bytes": 366907
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$35/full/1600,/0/default.jpg",
+      "bytes": 318957
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$36/full/1600,/0/default.jpg",
+      "bytes": 347052
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$37/full/1600,/0/default.jpg",
+      "bytes": 330109
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$38/full/1600,/0/default.jpg",
+      "bytes": 342493
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$39/full/1600,/0/default.jpg",
+      "bytes": 334666
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$40/full/1600,/0/default.jpg",
+      "bytes": 344463
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$41/full/1600,/0/default.jpg",
+      "bytes": 331163
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$42/full/1600,/0/default.jpg",
+      "bytes": 338434
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$43/full/1600,/0/default.jpg",
+      "bytes": 322749
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$44/full/1600,/0/default.jpg",
+      "bytes": 270610
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$45/full/1600,/0/default.jpg",
+      "bytes": 340262
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$46/full/1600,/0/default.jpg",
+      "bytes": 332586
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$47/full/1600,/0/default.jpg",
+      "bytes": 308640
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$48/full/1600,/0/default.jpg",
+      "bytes": 322840
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$49/full/1600,/0/default.jpg",
+      "bytes": 318810
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$50/full/1600,/0/default.jpg",
+      "bytes": 300860
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$51/full/1600,/0/default.jpg",
+      "bytes": 332059
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$52/full/1600,/0/default.jpg",
+      "bytes": 315093
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$53/full/1600,/0/default.jpg",
+      "bytes": 315420
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$54/full/1600,/0/default.jpg",
+      "bytes": 341652
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$55/full/1600,/0/default.jpg",
+      "bytes": 299612
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$56/full/1600,/0/default.jpg",
+      "bytes": 317419
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$57/full/1600,/0/default.jpg",
+      "bytes": 322620
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$58/full/1600,/0/default.jpg",
+      "bytes": 322384
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$59/full/1600,/0/default.jpg",
+      "bytes": 342464
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$60/full/1600,/0/default.jpg",
+      "bytes": 330772
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$61/full/1600,/0/default.jpg",
+      "bytes": 339001
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$62/full/1600,/0/default.jpg",
+      "bytes": 323839
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$63/full/1600,/0/default.jpg",
+      "bytes": 311249
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$64/full/1600,/0/default.jpg",
+      "bytes": 318389
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$65/full/1600,/0/default.jpg",
+      "bytes": 327246
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$66/full/1600,/0/default.jpg",
+      "bytes": 316813
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$67/full/1600,/0/default.jpg",
+      "bytes": 314398
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$68/full/1600,/0/default.jpg",
+      "bytes": 306600
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$69/full/1600,/0/default.jpg",
+      "bytes": 303688
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$70/full/1600,/0/default.jpg",
+      "bytes": 308459
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$71/full/1600,/0/default.jpg",
+      "bytes": 272417
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$72/full/1600,/0/default.jpg",
+      "bytes": 324559
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$73/full/1600,/0/default.jpg",
+      "bytes": 317299
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$74/full/1600,/0/default.jpg",
+      "bytes": 310934
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$75/full/1600,/0/default.jpg",
+      "bytes": 300329
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$76/full/1600,/0/default.jpg",
+      "bytes": 161378
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$77/full/1600,/0/default.jpg",
+      "bytes": 221135
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$78/full/1600,/0/default.jpg",
+      "bytes": 290937
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$79/full/1600,/0/default.jpg",
+      "bytes": 314424
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$80/full/1600,/0/default.jpg",
+      "bytes": 322584
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$81/full/1600,/0/default.jpg",
+      "bytes": 315390
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$82/full/1600,/0/default.jpg",
+      "bytes": 328162
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$83/full/1600,/0/default.jpg",
+      "bytes": 330119
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$84/full/1600,/0/default.jpg",
+      "bytes": 316187
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$85/full/1600,/0/default.jpg",
+      "bytes": 317209
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$86/full/1600,/0/default.jpg",
+      "bytes": 295343
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$87/full/1600,/0/default.jpg",
+      "bytes": 333475
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$88/full/1600,/0/default.jpg",
+      "bytes": 334095
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$89/full/1600,/0/default.jpg",
+      "bytes": 317261
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$90/full/1600,/0/default.jpg",
+      "bytes": 339194
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$91/full/1600,/0/default.jpg",
+      "bytes": 317923
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$92/full/1600,/0/default.jpg",
+      "bytes": 314963
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$93/full/1600,/0/default.jpg",
+      "bytes": 306152
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$94/full/1600,/0/default.jpg",
+      "bytes": 321703
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$95/full/1600,/0/default.jpg",
+      "bytes": 323962
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$96/full/1600,/0/default.jpg",
+      "bytes": 336017
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$97/full/1600,/0/default.jpg",
+      "bytes": 305634
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$98/full/1600,/0/default.jpg",
+      "bytes": 326639
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$99/full/1600,/0/default.jpg",
+      "bytes": 322968
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$100/full/1600,/0/default.jpg",
+      "bytes": 319739
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$101/full/1600,/0/default.jpg",
+      "bytes": 325689
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$102/full/1600,/0/default.jpg",
+      "bytes": 329189
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$103/full/1600,/0/default.jpg",
+      "bytes": 289418
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$104/full/1600,/0/default.jpg",
+      "bytes": 301212
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$105/full/1600,/0/default.jpg",
+      "bytes": 314197
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$106/full/1600,/0/default.jpg",
+      "bytes": 304390
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$107/full/1600,/0/default.jpg",
+      "bytes": 324181
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$108/full/1600,/0/default.jpg",
+      "bytes": 326259
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$109/full/1600,/0/default.jpg",
+      "bytes": 306329
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$110/full/1600,/0/default.jpg",
+      "bytes": 342903
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$111/full/1600,/0/default.jpg",
+      "bytes": 302671
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$112/full/1600,/0/default.jpg",
+      "bytes": 326642
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$113/full/1600,/0/default.jpg",
+      "bytes": 327750
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$114/full/1600,/0/default.jpg",
+      "bytes": 310785
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$115/full/1600,/0/default.jpg",
+      "bytes": 326411
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$116/full/1600,/0/default.jpg",
+      "bytes": 302934
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$117/full/1600,/0/default.jpg",
+      "bytes": 311657
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$118/full/1600,/0/default.jpg",
+      "bytes": 329114
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$119/full/1600,/0/default.jpg",
+      "bytes": 316808
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$120/full/1600,/0/default.jpg",
+      "bytes": 317273
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$121/full/1600,/0/default.jpg",
+      "bytes": 324060
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$122/full/1600,/0/default.jpg",
+      "bytes": 264864
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$123/full/1600,/0/default.jpg",
+      "bytes": 325293
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$124/full/1600,/0/default.jpg",
+      "bytes": 309944
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$125/full/1600,/0/default.jpg",
+      "bytes": 317638
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$126/full/1600,/0/default.jpg",
+      "bytes": 318209
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$127/full/1600,/0/default.jpg",
+      "bytes": 318808
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$128/full/1600,/0/default.jpg",
+      "bytes": 318763
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$129/full/1600,/0/default.jpg",
+      "bytes": 248625
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$130/full/1600,/0/default.jpg",
+      "bytes": 322462
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$131/full/1600,/0/default.jpg",
+      "bytes": 318277
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$132/full/1600,/0/default.jpg",
+      "bytes": 280447
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$133/full/1600,/0/default.jpg",
+      "bytes": 305904
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$134/full/1600,/0/default.jpg",
+      "bytes": 320722
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$135/full/1600,/0/default.jpg",
+      "bytes": 316998
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$136/full/1600,/0/default.jpg",
+      "bytes": 306447
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$137/full/1600,/0/default.jpg",
+      "bytes": 263476
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$138/full/1600,/0/default.jpg",
+      "bytes": 322669
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$139/full/1600,/0/default.jpg",
+      "bytes": 72827
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$140/full/1600,/0/default.jpg",
+      "bytes": 226847
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$141/full/1600,/0/default.jpg",
+      "bytes": 323518
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$142/full/1600,/0/default.jpg",
+      "bytes": 318788
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$143/full/1600,/0/default.jpg",
+      "bytes": 317645
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$144/full/1600,/0/default.jpg",
+      "bytes": 313352
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$145/full/1600,/0/default.jpg",
+      "bytes": 298846
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$146/full/1600,/0/default.jpg",
+      "bytes": 226273
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$147/full/1600,/0/default.jpg",
+      "bytes": 280978
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$148/full/1600,/0/default.jpg",
+      "bytes": 266545
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$149/full/1600,/0/default.jpg",
+      "bytes": 323511
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$150/full/1600,/0/default.jpg",
+      "bytes": 309249
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$151/full/1600,/0/default.jpg",
+      "bytes": 315852
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$152/full/1600,/0/default.jpg",
+      "bytes": 309406
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$153/full/1600,/0/default.jpg",
+      "bytes": 320402
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$154/full/1600,/0/default.jpg",
+      "bytes": 321088
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$155/full/1600,/0/default.jpg",
+      "bytes": 300496
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$156/full/1600,/0/default.jpg",
+      "bytes": 316894
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$157/full/1600,/0/default.jpg",
+      "bytes": 321628
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$158/full/1600,/0/default.jpg",
+      "bytes": 315417
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$159/full/1600,/0/default.jpg",
+      "bytes": 286784
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$160/full/1600,/0/default.jpg",
+      "bytes": 301624
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$161/full/1600,/0/default.jpg",
+      "bytes": 308814
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$162/full/1600,/0/default.jpg",
+      "bytes": 319883
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$163/full/1600,/0/default.jpg",
+      "bytes": 321863
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$164/full/1600,/0/default.jpg",
+      "bytes": 316826
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$165/full/1600,/0/default.jpg",
+      "bytes": 308381
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$166/full/1600,/0/default.jpg",
+      "bytes": 309438
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$167/full/1600,/0/default.jpg",
+      "bytes": 310794
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$168/full/1600,/0/default.jpg",
+      "bytes": 195562
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$169/full/1600,/0/default.jpg",
+      "bytes": 316736
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$170/full/1600,/0/default.jpg",
+      "bytes": 275254
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$171/full/1600,/0/default.jpg",
+      "bytes": 322136
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$172/full/1600,/0/default.jpg",
+      "bytes": 274559
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$173/full/1600,/0/default.jpg",
+      "bytes": 308210
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$174/full/1600,/0/default.jpg",
+      "bytes": 312281
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$175/full/1600,/0/default.jpg",
+      "bytes": 329195
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$176/full/1600,/0/default.jpg",
+      "bytes": 302015
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$177/full/1600,/0/default.jpg",
+      "bytes": 304701
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$178/full/1600,/0/default.jpg",
+      "bytes": 315701
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$179/full/1600,/0/default.jpg",
+      "bytes": 307520
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$180/full/1600,/0/default.jpg",
+      "bytes": 323165
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$181/full/1600,/0/default.jpg",
+      "bytes": 332627
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$182/full/1600,/0/default.jpg",
+      "bytes": 313397
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$183/full/1600,/0/default.jpg",
+      "bytes": 323598
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$184/full/1600,/0/default.jpg",
+      "bytes": 293739
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$185/full/1600,/0/default.jpg",
+      "bytes": 305069
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$186/full/1600,/0/default.jpg",
+      "bytes": 308028
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$187/full/1600,/0/default.jpg",
+      "bytes": 308743
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$188/full/1600,/0/default.jpg",
+      "bytes": 312619
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$189/full/1600,/0/default.jpg",
+      "bytes": 311410
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$190/full/1600,/0/default.jpg",
+      "bytes": 319367
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$191/full/1600,/0/default.jpg",
+      "bytes": 322811
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$192/full/1600,/0/default.jpg",
+      "bytes": 317795
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$193/full/1600,/0/default.jpg",
+      "bytes": 312126
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$194/full/1600,/0/default.jpg",
+      "bytes": 315727
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$195/full/1600,/0/default.jpg",
+      "bytes": 324058
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$196/full/1600,/0/default.jpg",
+      "bytes": 326063
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$197/full/1600,/0/default.jpg",
+      "bytes": 315760
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$198/full/1600,/0/default.jpg",
+      "bytes": 318337
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$199/full/1600,/0/default.jpg",
+      "bytes": 322047
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$200/full/1600,/0/default.jpg",
+      "bytes": 312906
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$201/full/1600,/0/default.jpg",
+      "bytes": 245059
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$202/full/1600,/0/default.jpg",
+      "bytes": 318742
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$203/full/1600,/0/default.jpg",
+      "bytes": 299359
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$204/full/1600,/0/default.jpg",
+      "bytes": 303976
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$205/full/1600,/0/default.jpg",
+      "bytes": 315164
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$206/full/1600,/0/default.jpg",
+      "bytes": 319343
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$207/full/1600,/0/default.jpg",
+      "bytes": 313316
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$208/full/1600,/0/default.jpg",
+      "bytes": 317741
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$209/full/1600,/0/default.jpg",
+      "bytes": 315988
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$210/full/1600,/0/default.jpg",
+      "bytes": 324132
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$211/full/1600,/0/default.jpg",
+      "bytes": 310644
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$212/full/1600,/0/default.jpg",
+      "bytes": 322685
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$213/full/1600,/0/default.jpg",
+      "bytes": 307220
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$214/full/1600,/0/default.jpg",
+      "bytes": 327962
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$215/full/1600,/0/default.jpg",
+      "bytes": 337560
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$216/full/1600,/0/default.jpg",
+      "bytes": 318592
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$217/full/1600,/0/default.jpg",
+      "bytes": 325274
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$218/full/1600,/0/default.jpg",
+      "bytes": 289461
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$219/full/1600,/0/default.jpg",
+      "bytes": 322407
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$220/full/1600,/0/default.jpg",
+      "bytes": 316807
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$221/full/1600,/0/default.jpg",
+      "bytes": 316695
+    },
+    {
+      "folio": "0223",
+      "leaf": 222,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$222/full/1600,/0/default.jpg",
+      "bytes": 288443
+    },
+    {
+      "folio": "0224",
+      "leaf": 223,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$223/full/1600,/0/default.jpg",
+      "bytes": 331605
+    },
+    {
+      "folio": "0225",
+      "leaf": 224,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$224/full/1600,/0/default.jpg",
+      "bytes": 259859
+    },
+    {
+      "folio": "0226",
+      "leaf": 225,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$225/full/1600,/0/default.jpg",
+      "bytes": 41438
+    },
+    {
+      "folio": "0227",
+      "leaf": 226,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$226/full/1600,/0/default.jpg",
+      "bytes": 31217
+    },
+    {
+      "folio": "0228",
+      "leaf": 227,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$227/full/1600,/0/default.jpg",
+      "bytes": 29676
+    },
+    {
+      "folio": "0229",
+      "leaf": 228,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$228/full/1600,/0/default.jpg",
+      "bytes": 8787
+    },
+    {
+      "folio": "0230",
+      "leaf": 229,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$229/full/1600,/0/default.jpg",
+      "bytes": 15423
+    },
+    {
+      "folio": "0231",
+      "leaf": 230,
+      "url": "https://iiif.archive.org/iiif/anessayonfounda01russgoog$230/full/1600,/0/default.jpg",
+      "bytes": 24606
+    }
+  ],
+  "skipped_leaves": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "reason": "Failed to fetch https://iiif.archive.org/iiif/anessayonfounda01russgoog$0/full/1600,/0/default.jpg: HTTP Error 500: Server Error"
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "reason": "Failed to fetch https://iiif.archive.org/iiif/anessayonfounda01russgoog$1/full/1600,/0/default.jpg: HTTP Error 403: Forbidden"
+    }
+  ]
+}

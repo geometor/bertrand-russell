@@ -1,0 +1,19 @@
+:folio: 0110
+:page: 86
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz, ch_02/sec_04_erdmann
+:section: ch_02 (§§ 80–81)
+:title: Page 86 (§§ 80–81)
+:language: en
+:kind: body
+:status: transcribed
+
+mathematicians naturally tend to assume, that quantity is everywhere and always applicable and adequate, and can deal with more than the mere comparison of things whose qualities are already known as similar [#efg_fn95]_.
+
+**80.** This suggests the fourth and last of the above points, that the *qualities* of space, even if space could be successfully regarded as a magnitude, would have to be entirely omitted in such a manner of regarding it, and that, therefore, none of its important or essential properties would emerge from such treatment. For to regard space as a magnitude involves, as we saw, a comparison with something qualitatively similar, and an abstraction from the similar qualities. To some extent and by the help of certain doubtful arguments, such a comparison is instituted by Riemann and Erdmann; but when they have instituted it, they forget all about the common qualities on which its possibility depends. But these are precisely the fundamental properties of space, and those from which, as I shall endeavour to prove in Chapter III., the axioms common to Euclid and Metageometry follow *à priori*. Such are the dangers of the quantitative bias.
+
+**81.** After this protest against the initial assumptions in Erdmann's deduction of space, let us return to consider the manner, in which this deduction is carried out. Here there will be less ground for criticism, as the deduction, given its presuppositions, is, I think, as good as such a deduction can be. To define space as a magnitude, he says, let us start with two of its most obvious properties, continuity and the three dimensions. Tones and colours afford other instances of a manifold with these two properties, but differ from space in that their dimensions are not homogeneous and interchangeable. To designate this difference, Erdmann introduces a useful pair of terms: in the general case, he calls a manifold *n*-determined (n-*bestimmt*); in the case where, as in space, the dimensions are homogeneous, he calls the manifold *n*-extended (n-*ausgedehnt*). Manifolds of the latter sort he calls extents (*Ausgedehntheiten*).
+
+----
+
+.. [#efg_fn95] The same irreducibility of space to mere magnitude is proved by Kant's hands and spherical triangles, in which a difference persists in spite of complete quantitative equality.

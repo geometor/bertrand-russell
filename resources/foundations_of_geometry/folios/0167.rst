@@ -1,0 +1,17 @@
+:folio: 0167
+:page: 143
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 137–138)
+:title: Page 143 (§§ 137–138)
+:language: en
+:kind: body
+:status: transcribed
+
+properties of time have been assumed, the above contention would remain valid of any second form whose relations were correlated with those of the first, as the analogue of Causality would require them to be.
+
+**137.** The next step in the argument, which assumes two or more dimensions, is concerned with the general analogues of straight lines and planes, *i.e.* with figures—which may be regarded either as relations between positions or as series of positions—uniquely determined by two or by three positions. If this step can be successfully taken, our deduction of the above projective axioms will be complete, and descriptive Geometry will be established as the abstract *à priori* doctrine of forms of externality.
+
+To prove this contention, consider of what nature the relations can be by which positions are defined. We have seen already that our form is purely relational and infinitely divisible, and that positions (points) are the self-contradictory outcome of the search for something other than relations. What we really mean, therefore, by the relations defining a position, is, when we undo our previous abstraction, the relations of externality by which some thing is related to other things. But how, when we remain in the abstract form, must such relations appear?
+
+**138.** We have to prove that two positions must have a relation independent of any reference to other positions. To prove this, let us recur to what was said, in connection with dimensions, as to the passivity and homogeneity of our form. Since positions are defined only by relations, there must be relations, within the form, between positions. But if there are such relations, there must be a relation which is intrinsic to two positions. For to suppose the contrary, is to attribute an interaction or causal connection, of some kind, between those two positions and other positions—a supposition which the perfect homogeneity of our form renders absurd, since all positions are qualitatively similar, and cannot be changed without losing their identity. We may put this argument thus: since positions are only defined by their relations, such definition could never begin, unless it began with a relation between only two positions. For suppose three positions *A*,

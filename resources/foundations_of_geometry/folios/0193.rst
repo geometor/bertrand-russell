@@ -1,0 +1,15 @@
+:folio: 0193
+:page: 169
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 170)
+:title: Page 169 (§ 170)
+:language: en
+:kind: body
+:status: transcribed
+
+determine a unique straight line, but fail to do so when they have to each other the special relation of being antipodes. In such a system every pair of straight lines in the same plane meet in two points, which are each other's antipodes; but two points, *in general*, still determine a unique straight line. We are still able, therefore, to obtain distances from unique straight lines, except in limiting cases; and in such cases, we can take any point intermediate between the two antipodes, join it by the *same* straight line to both antipodes, and measure its distance from those antipodes in the usual way. The sum of these distances then gives a unique value for the distance between the antipodes.
+
+Thus even in spherical space, we are greatly assisted by the axiom of the straight line; all linear measurement is effected by it, and exceptional cases can be treated, through its help, by the usual methods for limits. Spherical space, therefore, is not so adverse as it at first appeared to be to the *à priori* necessity of the axiom. Nevertheless we have, so far, not attacked the kernel of the objection which spherical space suggested. To this attack it is now our duty to proceed.
+
+**170.** It will be remembered that, in our *à priori* proof that two points must have one definite relation, we held it impossible for those two points to have, to the rest of space, any relation which would be unaltered by motion. Now in spherical space, in the particular case where the two points are antipodes, they *have* a relation, unaltered by motion, to the rest of space—the relation, namely, that their distance is half the circumference of the universe. In our former discussion, we assumed that any relation to outside space must be a relation of position—and a relation of position must be altered by motion. But with a finite space, in which we have absolute magnitude, another relation becomes possible, namely, a relation of magnitude. Antipodal points, accordingly, like coincident points, no longer determine a unique straight line. And it is instructive to observe that there is, in consequence, an ambiguity in the expression for distance, like the ordinary ambiguity in angular measurement. If 1/:math:`k^{2}` be the space constant, and *d* be one value for the distance between two points, 2\ *πkn* ± *d*, where *n* is any integer, is an equally good value.

@@ -1,0 +1,19 @@
+:folio: 0165
+:page: 141
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§ 135)
+:title: Page 141 (§ 135)
+:language: en
+:kind: body
+:status: transcribed
+
+possibility of such a definition follows from the Law of Excluded Middle, when this law is interpreted to mean, as Bosanquet makes it mean, that "Reality ... is a system of reciprocally determinate parts [#efg_fn141]_." For this implies that, given the relations of a part *A* to other parts *B*, *C* ..., a sufficient wealth of such relations throws light on the relations of *B* to *C*, etc. If this were not the case, the parts *A*, *B*, *C* ... could not be said to form such a system; for in such a system, to define *A* is to define, at the same time, all the other members, and to give an adjective to *A*, is to give an adjective to *B* and *C*. But the relations between positions are, when we restore the matter from which the positions were abstracted, relations between the things occupying those positions, and these relations, we have seen, can be studied without reference to the particular nature, in other respects, of the related things. It follows that, when we apply the general principle of systematic unity to these relations in particular, we find these relations to be dependent on each other, since they are not dependent, for their definition, on anything else. This gives the axiom of dimensions, in the above general form, as the result, on our abstract geometrical level, of the relativity of position and the law of excluded middle.
+
+**135.** Before proceeding further, it is necessary to discuss the important special case where a form of externality has only one dimension. Of the two such forms, given in experience, one, namely time, presents an instance of this special case. But it may be shown, I think, that the function, in constituting the possibility of experience, which we demand of such forms, could not be accomplished by a one-dimensional form alone. For in a one-dimensional form, the various contents may be arranged in a series, and cannot, without interpenetration, change the order of contents in the series. But interpenetration is impossible, since a form of externality is the mere expression of diversity among things, from which it follows that things cannot occupy the same position in a form, unless there is another form by which to differentiate them. For without externality, there is no diversity [#efg_fn142]_. Thus two bodies
+
+----
+
+.. [#efg_fn141] Logic, Vol. II. Chap. VII. p. 211.
+
+.. [#efg_fn142] Real, as opposed to logical, diversity is throughout intended. Diverse aspects may coexist in a thing at one time and place, but two diverse real things cannot so coexist.

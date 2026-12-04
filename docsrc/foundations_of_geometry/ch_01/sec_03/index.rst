@@ -2,8 +2,8 @@
 :type: section
 :order: 3
 :canonical_id: I.3
-:folio: §30
-:folios: §30, §31, §32, §33, §34, §35, §36, §37, §38, §39, §40, §41, §42, §43, §44, §45
+:folio: 0051
+:folios: 0051, 0052, 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074
 :page: 27
 :title: Third Period: The Projective Period
 :excerpt: Expounds the projective third period of Cayley and Klein, deriving Euclidean, hyperbolic, and elliptic metrics from cross-ratio invariance relative to the Absolute conic.
@@ -15,10 +15,12 @@ Third Period: The Projective Period
 
 .. rubric:: A Short History of Metageometry — Cayley, Klein, Lie (§§ 30–45, pp. 27–50)
 
+.. rubric:: Third Period.
+
 .. _efg-30:
 
 § 30. The third period abandons the metrical methods of the second, and extrudes the notion of spatial quantity
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------------------------------------------------------------------
 
 .. _efg-p28:
 
@@ -29,7 +31,7 @@ Nevertheless, the fundamental difference between this period and the former must
 .. _efg-31:
 
 § 31. Cayley reduced metrical properties to projective properties, relative to a certain conic or quadric, the Absolute;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------
 
 **31.** We shall find, throughout this period, that almost every important proposition, though misleading in its obvious interpretation, has nevertheless, when rightly interpreted, a wide philosophical bearing. So it is with the work of *Cayley*, the pioneer of the projective method.
 
@@ -42,7 +44,7 @@ The projective formula for angles, in Euclidean Geometry, was first obtained by 
 .. _efg-32:
 
 § 32. And Klein showed that the Euclidean or non-Euclidean systems result, according to the nature of the Absolute;
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p30:
 
@@ -51,14 +53,14 @@ The projective formula for angles, in Euclidean Geometry, was first obtained by 
 .. _efg-33:
 
 § 33. Hence Euclidean space appeared to give rise to all the kinds of Geometry, and the question, which is true, appeared reduced to one of convention
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **33.** Since these systems are all obtained from a Euclidean plane, by a mere alteration in the definition of distance, Cayley and Klein tend to regard the whole question as one, not of the nature of space, but of the definition of distance. Since this definition, on their view, is perfectly arbitrary, the philosophical problem vanishes—Euclidean *space* is left in undisputed possession, and the only problem remaining is one of convention and mathematical convenience [#efg_fn42]_. This view has been forcibly expressed by Poincaré: "What ought one to think," he says, "of this question: Is the Euclidean Geometry true? The question is nonsense." Geometrical axioms, according to him, are mere conventions: they are "definitions in disguise [#efg_fn43]_." Thus Klein blames Beltrami for regarding his auxiliary plane as merely auxiliary, and remarks that, if he had known Cayley's Memoir, he would have seen the relation between the plane and the pseudosphere to be far more intimate than he supposed [#efg_fn44]_. A view which removes the problem entirely from the arena of philosophy demands, plainly, a full discussion. To this discussion we will now proceed.
 
 .. _efg-34:
 
 § 34. But this view is due to a confusion as to the nature of the coordinates employed
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------
 
 .. _efg-p31:
 
@@ -67,7 +69,7 @@ The projective formula for angles, in Euclidean Geometry, was first obtained by 
 .. _efg-35:
 
 § 35. Projective coordinates have been regarded as dependent on distance, and thus really metrical
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------------
 
 .. _efg-p32:
 
@@ -76,7 +78,7 @@ The projective formula for angles, in Euclidean Geometry, was first obtained by 
 .. _efg-36:
 
 § 36. But this is not the case, since anharmonic ratio can be projectively defined
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------
 
 **36.** This objection is valid, we must admit, so long as anharmonic ratio is defined in the ordinary metrical manner. It would be valid, for example, against any attempt to found a new definition of distance on Cremona's account of anharmonic ratio [#efg_fn47]_, in which it appears as a metrical property unaltered by projective transformation. If a logical error is to be avoided, in fact, all reference to spatial magnitude of any kind must be avoided; for all spatial magnitude, as will be shown hereafter [#efg_fn48]_, is logically dependent on the fundamental magnitude of distance. Anharmonic ratio and coordinates must alike be defined by purely descriptive properties, if the use afterwards made of them is to be free from metrical presuppositions, and therefore from the objections of Sir R. Ball.
 
@@ -87,7 +89,7 @@ Such a definition has been satisfactorily given by Klein [#efg_fn49]_, who appea
 .. _efg-37:
 
 § 37. Projective coordinates, being purely descriptive, can give no information as to metrical properties, and the reduction of metrical to projective properties is purely technical
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **37.** With this coordinate system, then, to define distance as a certain function of the coordinates is not to be guilty of a vicious circle. But it by no means follows that the definition of distance is arbitrary. All reference to distance has been hitherto excluded, to avoid metrical ideas; but when distance is introduced, metrical ideas inevitably reappear, and we have to remember that our coordinates give no information, *primâ facie*, as to any of these metrical ideas. It is open to us, of course, if we choose, to continue to exclude distance in the ordinary sense, as the quantity of a finite straight line, and to define the *word* distance in any way we please. But the conception, for which the word has hitherto stood, will then require a new name, and the only result will be a confusion between the *apparent* meaning of our propositions, to those who retain the associations belonging to the old sense of the word, and the *real* meaning, resulting from the new sense in which the word is used.
 
@@ -106,7 +108,7 @@ But the arbitrary and conventional nature of distance, as maintained by Poincar�
 .. _efg-38:
 
 § 38. The true connection of Cayley's measure of distance with non-Euclidean Geometry is that suggested by Beltrami's Saggio, and worked out by Sir R. Ball,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p37:
 
@@ -119,7 +121,7 @@ The projective scheme of coordinates consists of a series of numbers, of which e
 .. _efg-39:
 
 § 39. Which provides a Euclidean equivalent for every non-Euclidean proposition, and so removes the possibility of contradictions in Metageometry
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p39:
 
@@ -128,7 +130,7 @@ The projective scheme of coordinates consists of a series of numbers, of which e
 .. _efg-40:
 
 § 40. Klein's elliptic Geometry has not been proved to have a corresponding variety of space
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------------------------------------------------------------
 
 **40.** We have still to discuss Klein's third kind of non-Euclidean Geometry, which he calls elliptic. The difference between this and spherical Geometry is difficult to grasp, but it may be illustrated by a simpler example. A plane, as every one knows, can be wrapped, without stretching, on a cylinder, and straight lines in the plane become, by this operation, geodesics on the cylinder. The Geometries of the plane and the cylinder, therefore, have much in common. But since the generating circle of the cylinder, which is one of its geodesics, is finite, only a portion of the plane is used up in wrapping it once round the cylinder. Hence, if we endeavour to establish a point-to-point correspondence between the plane and the cylinder, we shall find an infinite series of points on the plane for a single point on the cylinder. Thus it happens that geodesics, though on the plane they have only one point in common, may on the cylinder have an infinite number of intersections. Somewhat similar to this is the relation between the spherical and elliptic Geometries. To any one point in elliptic space, two points correspond in spherical space. Thus geodesics, which in spherical space may have two points in common, can never, in elliptic space, have more than one intersection.
 
@@ -138,20 +140,18 @@ But Klein's method can only prove that elliptic Geometry holds of the ordinary E
 
 In the first place, Klein's elliptic Geometry, which arises as one of the alternative metrical systems on a Euclidean plane or in a Euclidean space, does not by itself suffice, if the above discussion has been correct, to prove the possibility of an elliptic space, *i.e.* of a space having a point-to-point correspondence with the Euclidean space, and having as the ordinary distance between two of its points the elliptic definition of the distance between corresponding points of the Euclidean space. To prove this possibility, we must adopt the direct method of Newcomb (Crelle's Journal, Vol. 83). Now in the first place Newcomb has not proved that his postulates are self-consistent; he has only failed to prove that they are contradictory [#efg_fn57]_. This would leave elliptic space in the same position in which Lobatchewsky and Bolyai left hyperbolic space. But further there seems to be, at first sight, in *two*-dimensional elliptic space, a positive contradiction. To explain this, however, some account of the peculiarities of the elliptic plane will be necessary.
 
-.. figure:: /_static/diagrams/efg-fig-02-p041.svg
-   :align: center
-   :alt: efg-fig-02-p041.svg
-
-   Fig. 2 (p. 41, § 40) — Oriented circle in the two-dimensional elliptic plane.
-
 .. _efg-p41:
 
 The elliptic plane, regarded as a figure in three-dimensional elliptic space, is what is called a double surface [#efg_fn58]_, *i.e.* as Newcomb says (*loc. cit.* p. 298): "The two sides of a complete plane are not distinct, as in a Euclidean surface.... If ... a being should travel to distance 2\ *D*, he would, on his return, find himself on the opposite surface to that on which he started, and would have to repeat his journey in order to return to his original position without leaving the surface." Now if we imagine a *two*-dimensional elliptic space, the distinction between the sides of a plane becomes unmeaning, since it only acquires significance by reference to the third dimension. Nevertheless, some such distinction would be forced upon us. Suppose, for example, that we took a small circle provided with an arrow, as in the figure, and moved this circle once round the universe. Then the sense of the arrow would be reversed. We should thus be forced, either to regard the new position as distinct from the former, which transforms our plane into a spherical plane, or to attribute the reversal of the arrow to the action of a motion which restores our circle to its original place. It is to be observed that nothing short of moving round the universe would suffice to reverse the sense of the arrow. This reversal *seems* like an action of empty space, which would force us to regard the points which, from a three-dimensional point of view, are coincident though opposite, as really distinct, and so reduce the elliptic to the spherical plane. But motion, not space, really causes the change, and the elliptic plane is therefore not proved to be impossible. The question is not, however, of any great philosophic importance.
 
+.. picture:: 0065.g1.svg
+   :alt: Fig. 2 (p. 41, § 40) — Small oriented circle reversed after circuit of the elliptic plane
+   :caption: Fig. 2 (p. 41, § 40) — Small oriented circle before and after moving once round the two-dimensional elliptic plane.
+
 .. _efg-41:
 
 § 41. The geometrical use of imaginaries, of which Cayley demanded a philosophical discussion,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------
 
 **41.** In connection with the reduction of metrical to projective Geometry, we have one more topic for discussion. This is the geometrical use of imaginaries, by means of which, except in the case of hyperbolic space, the reduction is effected. I have already contended, on other grounds, that this reduction, in spite of its immense technical importance, and in spite of the complete logical freedom of projective Geometry from metrical ideas, is *purely* technical, and is not philosophically valid. The same conclusion will appear, if we take up Cayley's challenge at the British Association, in his Presidential Address of 1883.
 
@@ -164,11 +164,13 @@ In this address, Professor Cayley devoted most of his time to non-Euclidean syst
 .. _efg-42:
 
 § 42. Has a merely technical validity,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+--------------------------------------
+
+**42.** This right it is now my purpose to demonstrate. But for fear non-mathematicians should miss the point of Cayley's remark (which has sometimes been erroneously supposed to refer to non-Euclidean spaces), I may as well explain, at the outset, that this question is radically distinct from, and only indirectly connected with, the validity or import of Metageometry. An imaginary quantity is one which involves :math:`\sqrt{-1}` : its most general form is *a* + :math:`\sqrt{-1}` *b* where *a* and *b* are real; Cayley uses the word imaginary so as to include real, in order to cover the special case where *b* = 0. It will be convenient, in what follows, to exclude this wider meaning, and assume that *b* is not zero. An imaginary point is one whose coordinates involve :math:`\sqrt{-1}`, *i.e.* whose coordinates are imaginary quantities. An imaginary curve is one whose points are imaginary—or, in some special uses, one whose equation contains imaginary coefficients. The mathematical subtleties to which this notion leads need not be here discussed; the reader who is interested in them will find an excellent elementary account of their geometrical uses in Klein's Nicht-Euklid, II. pp. 38–46.
 
 .. _efg-p43:
 
-**42.** This right it is now my purpose to demonstrate. But for fear non-mathematicians should miss the point of Cayley's remark (which has sometimes been erroneously supposed to refer to non-Euclidean spaces), I may as well explain, at the outset, that this question is radically distinct from, and only indirectly connected with, the validity or import of Metageometry. An imaginary quantity is one which involves :math:`\sqrt{-1}` : its most general form is *a* + :math:`\sqrt{-1}` *b* where *a* and *b* are real; Cayley uses the word imaginary so as to include real, in order to cover the special case where *b* = 0. It will be convenient, in what follows, to exclude this wider meaning, and assume that *b* is not zero. An imaginary point is one whose coordinates involve :math:`\sqrt{-1}`, *i.e.* whose coordinates are imaginary quantities. An imaginary curve is one whose points are imaginary—or, in some special uses, one whose equation contains imaginary coefficients. The mathematical subtleties to which this notion leads need not be here discussed; the reader who is interested in them will find an excellent elementary account of their geometrical uses in Klein's Nicht-Euklid, II. pp. 38–46. But for our present purpose, we may confine ourselves to imaginary points. If these are found to have a merely technical import, and to be destitute of any philosophical meaning, then the same will hold of any collection of imaginary points, *i.e.* of any imaginary curve or surface.
+But for our present purpose, we may confine ourselves to imaginary points. If these are found to have a merely technical import, and to be destitute of any philosophical meaning, then the same will hold of any collection of imaginary points, *i.e.* of any imaginary curve or surface.
 
 That the notion of imaginary points is of supreme importance in Geometry, will be seen by any one who reflects that the circular points are imaginary, and that the reduction of metrical to projective Geometry, which is one of Cayley's greatest achievements, depends on these points. But to discuss adequately their philosophical import is difficult to me, since I am unacquainted with any satisfactory philosophy of imaginaries in pure Algebra. I will therefore adopt the most favourable hypothesis, and assume that no objection can be successfully urged against this use. Even on this hypothesis, I think, no case can be made out for imaginary points in Geometry.
 
@@ -185,7 +187,7 @@ Thus the distinction which is important is, not the distinction between real and
 .. _efg-43:
 
 § 43. And is capable of giving geometrical results only when it begins and ends with real points and figures
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------
 
 .. _efg-p46:
 
@@ -196,14 +198,14 @@ Finally, then, only a knowledge of space, not a knowledge of Algebra, can assure
 .. _efg-44:
 
 § 44. We have now seen that projective Geometry is logically prior to metrical Geometry, but cannot supersede it
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------------------------------------------------------------------------------
 
 **44.** We have now, I think, discussed most of the questions concerning the scope and validity of the projective method. We have seen that it is independent of all metrical presuppositions, and that its use of coordinates does not involve the assumption that spatial magnitudes are measured or expressed by them. We have seen that it is able to deal, by its own methods alone, with the question of the qualitative likeness of geometrical figures, which is logically prior to any comparison as to quantity, since quantity presupposes qualitative likeness. We have seen also that, so far as its legitimate use extends, it applies equally to all homogeneous spaces, and that its criterion of an independently possible space—the determination of a straight line by two points [#efg_fn60]_—is not subject to the qualifications and limitations which belong, as we have seen in the case of the cylinder, to the metrical criterion of constant curvature. But we have also seen that, when projective Geometry endeavours to grapple with spatial magnitude, and bring distance and the measurement of angles beneath its sway, its success, though technically valid and important, is philosophically an apparent success only. Metrical Geometry, therefore, if quantity is to be applied to space at all, remains a separate, though logically subsequent branch of Mathematics.
 
 .. _efg-45:
 
 § 45. Sophus Lie has applied projective methods to Helmholtz's formulation of the axioms, and has shown the axiom of Monodromy to be superfluous
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------------------------------------------------------------------------------------------------
 
 .. _efg-p47:
 

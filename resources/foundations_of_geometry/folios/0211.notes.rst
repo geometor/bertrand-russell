@@ -1,0 +1,8 @@
+:folio: 0211
+:page: 187
+:kind: body
+
+Folio 0211 Notes (p. 187)
+=========================
+
+Verbatim first-edition transcription of printed page 187 (Cambridge University Press, 1897; Harvard College Library scan ``0211.png``, Internet Archive leaf ``n210``), aligned to unit ``ch_04/sec_01`` (§ 193).

@@ -1,0 +1,8 @@
+:folio: 0119
+:page: 95
+:kind: body
+
+Folio 0119 Notes (p. 95)
+========================
+
+Verbatim first-edition transcription of printed page 95 (Cambridge University Press, 1897; Harvard College Library scan ``0119.png``, Internet Archive leaf ``n118``), aligned to unit ``ch_02/sec_04_erdmann`` (p. 95).

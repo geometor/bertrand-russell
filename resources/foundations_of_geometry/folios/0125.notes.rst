@@ -1,0 +1,8 @@
+:folio: 0125
+:page: 101
+:kind: body
+
+Folio 0125 Notes (p. 101)
+=========================
+
+Verbatim first-edition transcription of printed page 101 (Cambridge University Press, 1897; Harvard College Library scan ``0125.png``, Internet Archive leaf ``n124``), aligned to unit ``ch_02/sec_05_lotze`` (§ 93). Contains calibrated geometric figure ``0125.g1.svg`` (cropped from ``0125.g1.png``, bbox ``[964, 1358, 384, 383]``).

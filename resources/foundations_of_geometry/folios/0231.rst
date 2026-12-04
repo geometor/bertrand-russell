@@ -1,0 +1,11 @@
+:folio: 0231
+:page: blank
+:book: foundations_of_geometry
+:unit: 
+:section: blank
+:title: Back blank endpaper (verso)
+:language: en
+:kind: blank
+:status: blank
+
+*Back blank endpaper (verso) — intentionally blank in the 1897 Harvard College Library scan.*

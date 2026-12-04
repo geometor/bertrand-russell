@@ -1,0 +1,8 @@
+:folio: 0157
+:page: 133
+:kind: body
+
+Folio 0157 Notes (p. 133)
+=========================
+
+Verbatim first-edition transcription of printed page 133 (Cambridge University Press, 1897; Harvard College Library scan ``0157.png``, Internet Archive leaf ``n156``), aligned to unit ``ch_03/sec_a4`` (§ 124). Carries authorial footnote(s): [131].

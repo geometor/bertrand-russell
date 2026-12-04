@@ -1,0 +1,8 @@
+:folio: 0158
+:page: 134
+:kind: body
+
+Folio 0158 Notes (p. 134)
+=========================
+
+Verbatim first-edition transcription of printed page 134 (Cambridge University Press, 1897; Harvard College Library scan ``0158.png``, Internet Archive leaf ``n157``), aligned to unit ``ch_03/sec_a4`` (§§ 125–126).

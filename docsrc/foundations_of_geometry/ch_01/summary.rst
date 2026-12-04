@@ -1,6 +1,6 @@
+:layout: book
 :type: summary
 :title: Chapter I: A Short History of Metageometry — Chapter Summary
-:layout: book
 
 .. _efg-ch_01-chapter-summary:
 

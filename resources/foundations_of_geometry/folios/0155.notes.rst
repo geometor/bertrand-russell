@@ -1,0 +1,8 @@
+:folio: 0155
+:page: 131
+:kind: body
+
+Folio 0155 Notes (p. 131)
+=========================
+
+Verbatim first-edition transcription of printed page 131 (Cambridge University Press, 1897; Harvard College Library scan ``0155.png``, Internet Archive leaf ``n154``), aligned to unit ``ch_03/sec_a3`` (§ 121).

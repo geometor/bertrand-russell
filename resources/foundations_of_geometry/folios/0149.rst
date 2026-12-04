@@ -1,0 +1,23 @@
+:folio: 0149
+:page: 125
+:book: foundations_of_geometry
+:unit: ch_03/sec_a2
+:section: ch_03 (p. 125)
+:title: Page 125 (p. 125)
+:language: en
+:kind: body
+:status: transcribed
+
+But as they are all quantitative, they cannot be used for our present purpose. Nor are any definitions which involve bisection of lines or angles available. We must have a definition which proceeds entirely by the help of straight lines and points, without measurement of distances or angles. Now from the above definitions of a harmonic range, we see that *a*, *b*, *c*, *d* have the same anharmonic ratio as *c*, *b*, *a*, *d*. This gives us the property we require for our definition. For it shows that, in a harmonic range, we can find a projective transformation which will interchange *a* and *c*. This is a necessary and sufficient condition for a harmonic range, and the quadrilateral construction is the general method for giving effect to it.
+
+.. picture:: 0149.g1.svg
+   :alt: Fig. 8 (p. 125, § 113) — Von Staudt's Complete Quadrilateral Construction of harmonic fourth C
+   :caption: Fig. 8 (p. 125, § 113) — Von Staudt's Complete Quadrilateral Construction of the harmonic conjugate :math:`C` to :math:`A` with respect to :math:`B, D`.
+
+Given any three points :g:`A <0149.g1:A>`, :g:`B <0149.g1:B>`, :g:`D <0149.g1:D>` in one straight line, the quadrilateral construction finds the point :g:`C <0149.g1:C>` harmonic to :g:`A <0149.g1:A>` with respect to :g:`B <0149.g1:B>`, :g:`D <0149.g1:D>` by the following method: Take any point :g:`O <0149.g1:O>` outside the straight line :g:`ABD <0149.g1:/ A D />`, and join it to :g:`B <0149.g1:B>` and :g:`D <0149.g1:D>`. Through :g:`A <0149.g1:A>` draw any straight line cutting :g:`OD <0149.g1:/ O D />`, :g:`OB <0149.g1:/ O B />` in :g:`P <0149.g1:P>` and :g:`Q <0149.g1:Q>`. Join :g:`DQ <0149.g1:/ D Q />`, :g:`BP <0149.g1:/ B P />`, and let them intersect in :g:`R <0149.g1:R>`. Join :g:`OR <0149.g1:/ O C />`, and let :g:`OR <0149.g1:/ O C />` meet :g:`ABD <0149.g1:/ A D />` in :g:`C <0149.g1:C>`. Then :g:`C <0149.g1:C>` is the point required.
+
+To prove this, let :g:`DRQ <0149.g1:/ D T />` meet :g:`OA <0149.g1:/ O A />` in :g:`T <0149.g1:T>`, and draw :g:`AR <0149.g1:/ A S />`, meeting :g:`OD <0149.g1:/ O D />` in :g:`S <0149.g1:S>`. Then a projective transformation of :g:`A <0149.g1:A>`, :g:`B <0149.g1:B>`, :g:`C <0149.g1:C>`, :g:`D <0149.g1:D>` from :g:`R <0149.g1:R>` on to :g:`OD <0149.g1:/ O D />` gives the points :g:`S <0149.g1:S>`, :g:`P <0149.g1:P>`, :g:`O <0149.g1:O>`, :g:`D <0149.g1:D>`, which, projected from :g:`A <0149.g1:A>` on to :g:`DQ <0149.g1:/ D Q />`, give :g:`R <0149.g1:R>`, :g:`Q <0149.g1:Q>`, :g:`T <0149.g1:T>`, :g:`D <0149.g1:D>`. But these again, projected from :g:`O <0149.g1:O>` on to :g:`ABD <0149.g1:/ A D />`, give :g:`C <0149.g1:C>`, :g:`B <0149.g1:B>`, :g:`A <0149.g1:A>`, :g:`D <0149.g1:D>`. Hence *A*, *B*, *C*, *D* can be projectively transformed into *C*, *B*, *A*, *D*, and therefore form a harmonic range. From this point, the proof that the construction is unique and general follows simply [#efg_fn125]_.
+
+----
+
+.. [#efg_fn125] See Cremona, op. cit. Chapter VIII.

@@ -1,0 +1,8 @@
+:folio: 0161
+:page: 137
+:kind: body
+
+Folio 0161 Notes (p. 137)
+=========================
+
+Verbatim first-edition transcription of printed page 137 (Cambridge University Press, 1897; Harvard College Library scan ``0161.png``, Internet Archive leaf ``n160``), aligned to unit ``ch_03/sec_a4`` (§§ 130–131).

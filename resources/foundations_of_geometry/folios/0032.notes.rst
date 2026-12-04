@@ -1,0 +1,8 @@
+:folio: 0032
+:page: 8
+:kind: body
+
+Folio 0032 Notes (p. 8)
+=======================
+
+Verbatim first-edition transcription of printed page 8 (Cambridge University Press, 1897; Harvard College Library scan ``0032.png``, Internet Archive leaf ``n31``), aligned to unit ``ch_01/sec_01`` (p. 8). Carries authorial footnote(s): [6].

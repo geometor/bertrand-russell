@@ -1,0 +1,23 @@
+:folio: 0150
+:page: 126
+:book: foundations_of_geometry
+:unit: ch_03/sec_a2
+:section: ch_03 (§ 114)
+:title: Page 126 (§ 114)
+:language: en
+:kind: body
+:status: transcribed
+
+The introduction of numbers, by this construction, offers no difficulties of principle—except, indeed, those which always attend the application of number to continua—and may be studied satisfactorily in Klein's Nicht-Euklid (I. p. 337 ff.). The principle of it is, to assign the numbers 0, 1, ∞ to *A*, *B*, *D* and therefore the number 2 to *C*, in order that the differences *AB*, *AC*, *AD* may be in harmonic progression. By taking *B*, *C*, *D* as a new triad corresponding to *A*, *B*, *D*, we find a point harmonic to *B* with respect to *C*, *D* and assign to it the number 3, and so on. In this way, we can obtain any number of points, and we are sure of having no number and no point twice over, so that our coordinates have the essential property of a unique correspondence with the points they denote, and *vice versa*.
+
+**114.** The point of importance in the above construction, however, and the reason why I have reproduced it in detail, is that it proceeds entirely by means of the general principles of transformation enunciated above. From this stage onwards, everything is effected by means of the two fundamental ideas we have just discussed, and everything, therefore, depends on our general principle of projective equivalence. This principle, as regards two dimensions, may be stated more simply than in the passage quoted from Cremona. It starts, in two dimensions, from the following definitions:
+
+To project the points *A*, *B*, *C*, *D* ... from a centre *O*, is to construct the straight lines *OA*, *OB*, *OC*, *OD*....
+
+To cut a number of straight lines *a*, *b*, *c*, *d* ... by a transversal *s*, is to construct the points *sa*, *sb*, *sc*, *sd*.... [#efg_fn126]_
+
+The successive application of these two operations, provided the original figure consisted of points on one straight line or of straight lines through one point, gives a figure projectively indistinguishable from the former figure; and hence, by extension, if any points in one straight line in the original figure lie in one straight line in the derived figure, and reciprocally for straight lines through points, the two operations have given projectively similar figures. This general principle may be regarded as consisting of two parts, according to the order of the operations: if we begin with projection and end with
+
+----
+
+.. [#efg_fn126] The corresponding definitions, for the two-dimensional manifold of lines through a point, follow by the principle of duality.

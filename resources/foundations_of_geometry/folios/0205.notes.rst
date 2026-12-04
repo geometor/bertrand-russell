@@ -1,0 +1,8 @@
+:folio: 0205
+:page: 181
+:kind: body
+
+Folio 0205 Notes (p. 181)
+=========================
+
+Verbatim first-edition transcription of printed page 181 (Cambridge University Press, 1897; Harvard College Library scan ``0205.png``, Internet Archive leaf ``n204``), aligned to unit ``ch_04/sec_01`` (§§ 184–185). Carries authorial footnote(s): [182], [183], [184].

@@ -1,0 +1,28 @@
+{
+  "folio": "0130",
+  "page": "106",
+  "leaf": 129,
+  "kind": "body",
+  "unit": "ch_02/sec_05_lotze",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n129/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0130.g1.png",
+      "svg_file": "0130.g1.svg",
+      "svg": "0130.g1.svg",
+      "bbox": [
+        403,
+        1146,
+        832,
+        469
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 5 (p. 106, \u00a7 95) \u2014 Lotze's perpendicular :math:`OY` to the :math:`x`-axis :math:`OX` defined by equal distances from :math:`y` to :math:`-mx` and :math:`+mx`.",
+      "alt": "Fig. 5 (p. 106, \u00a7 95) \u2014 Lotze's perpendicular OY to x-axis OX via equidistant points \u2212mx and +mx"
+    }
+  ]
+}

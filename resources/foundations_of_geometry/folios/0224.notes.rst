@@ -1,0 +1,8 @@
+:folio: 0224
+:page: 200
+:kind: body
+
+Folio 0224 Notes (p. 200)
+=========================
+
+Verbatim first-edition transcription of printed page 200 (Cambridge University Press, 1897; Harvard College Library scan ``0224.png``, Internet Archive leaf ``n223``), aligned to unit ``ch_04/sec_04`` (p. 200).

@@ -1,0 +1,8 @@
+:folio: 0171
+:page: 147
+:kind: body
+
+Folio 0171 Notes (p. 147)
+=========================
+
+Verbatim first-edition transcription of printed page 147 (Cambridge University Press, 1897; Harvard College Library scan ``0171.png``, Internet Archive leaf ``n170``), aligned to unit ``ch_03/sec_a4, ch_03/sec_b1`` (§ 141). Carries authorial footnote(s): [145].

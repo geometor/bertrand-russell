@@ -1,0 +1,28 @@
+{
+  "folio": "0147",
+  "page": "123",
+  "leaf": 146,
+  "kind": "body",
+  "unit": "ch_03/sec_a2",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n146/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0147.g1.png",
+      "svg_file": "0147.g1.svg",
+      "svg": "0147.g1.svg",
+      "bbox": [
+        374,
+        446,
+        802,
+        593
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 6 (p. 123, \u00a7 111) \u2014 Central projection of collinear points :math:`a, b, c, d` from :math:`O` onto :math:`a', b', c', d'` and :math:`a'', b'', c'', d''` preserving anharmonic ratio.",
+      "alt": "Fig. 6 (p. 123, \u00a7 111) \u2014 Central projection of collinear ranges abcd, a'b'c'd', a''b''c''d'' from O"
+    }
+  ]
+}

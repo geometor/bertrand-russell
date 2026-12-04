@@ -1,0 +1,8 @@
+:folio: 0008
+:page: iii
+:kind: frontmatter
+
+Folio 0008 Notes (p. iii)
+=========================
+
+Visually transcribed directly from scan ``0008.png``. Note manuscript cataloguer expansion "Arthur William" penciled above "A. W." on the Harvard College Library copy; in this bound copy the title leaf precedes the half-title leaf (``0010.png``).

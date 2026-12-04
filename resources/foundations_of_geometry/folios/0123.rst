@@ -1,0 +1,17 @@
+:folio: 0123
+:page: 99
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§§ 91–92)
+:title: Page 99 (§§ 91–92)
+:language: en
+:kind: body
+:status: transcribed
+
+.. picture:: 0123.g1.svg
+   :alt: Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines aα and bβ
+   :caption: Fig. 3 (p. 99, § 91) — Lotze's definition of parallel straight lines :math:`a\alpha` and :math:`b\beta`.
+
+**91.** The mathematical criticism begins (§ 131) with a somewhat question-begging definition of parallel straight lines. Two straight lines :g:`aα <0123.g1:[ a alpha ]>`, :g:`bβ <0123.g1:[ b beta ]>`, according to this definition, are parallel when—:g:`a <0123.g1:a>` and :g:`b <0123.g1:b>` being arbitrary points on the two lines—if :g:`aα <0123.g1:/ a alpha />` = :g:`bβ <0123.g1:/ b beta />`, then :g:`ab <0123.g1:/ a b />` = :g:`αβ <0123.g1:/ alpha beta />`, where :g:`α <0123.g1:alpha>`, :g:`β <0123.g1:beta>` are two other points on the two straight lines respectively. This definition—which contains Euclid's axiom and definition combined in a very convenient and enticing form—is of course thoroughly suitable to Euclidean Geometry, and leads immediately to all the Euclidean propositions about parallels. But it is perhaps more honest to follow Euclid's course; when an axiom is thus buried in a definition, it is apt to seem, since definitions are supposed to be arbitrary, as though the difficulty had been overcome, while in reality, the possibility of parallels, as above defined, involves the very point in question, namely, the disputed axiom of parallels. For what this axiom asserts is simply the existence of lines conforming to Lotze's definition. The deduction of the principal propositions on parallels, with which Lotze follows up his definition, is of course a very simple proceeding—a proceeding, however, in which the first step begs the question.
+
+**92.** The next argument for the apriority of Euclidean Geometry has, oddly enough, an exactly opposite bearing, although it is a great favourite with opponents of Metageometry. Measurements of stellar triangles, and all similar attempts at an empirical determination of the space-constant are, according to Lotze, beside the mark; for any observed departure from two right angles, or any finite annual parallax for distant stars, would be attributed to some new kind of refraction, or, as in the case of aberration, to some other physical cause, and never to the geometrical nature of space. This is a

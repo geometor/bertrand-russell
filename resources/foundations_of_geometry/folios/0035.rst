@@ -1,0 +1,19 @@
+:folio: 0035
+:page: 11
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (§ 14)
+:title: Page 11 (§ 14)
+:language: en
+:kind: body
+:status: transcribed
+
+and German [#efg_fn12]_\ : even then, they do not appear to have obtained the notice they deserved, until, in 1868, Beltrami unearthed the article in Crelle, and made it the theme of a brilliant interpretation.
+
+In the introduction to his little German book, Lobatchewsky laments the slight interest shown in his writings by his compatriots, and the inattention of mathematicians, since Legendre's abortive attempt, to the difficulties in the theory of parallels. The body of the work begins with the enunciation of several important propositions which hold good in the system proposed as well as in Euclid: of these, some are in any case independent of the axiom of parallels, while others are rendered so by substituting, for the word "parallel," the phrase "not intersecting, however far produced." Then follows a definition, intentionally framed so as to contradict Euclid's: With respect to a given straight line, all others in the same plane may be divided into two classes, those which cut the given straight line, and those which do not cut it; a line which is the limit between the two classes is called *parallel* to the given straight line. It follows that, from any external point, two parallels can be drawn, one in each direction. From this starting-point, by the Euclidean synthetic method, a series of propositions are deduced; the most important of these is, that in a triangle the sum of the angles is always less than, or always equal to two right angles, while in the latter case the whole system becomes orthodox. A certain analogy with spherical Geometry—whose meaning and extent will appear later—is also proved, consisting roughly in the substitution of hyperbolic for circular functions.
+
+**14.** Very similar is the system of *Johann Bolyai*, so similar, indeed, as to make the independence of the two works, though a well-authenticated fact, seem all but incredible. Johann Bolyai first published his results in 1832, in an appendix to a work by his father Wolfgang, entitled; "Appendix, scientiam spatii absolute veram exhibens: a veritate aut falsitate Axiomatis XI. Euclidei (a priori haud unquam decidenda) independentem; adjecta ad casum falsitatis, quadratura circuli geometrica." Gauss, whose bosom friend he became at college
+
+----
+
+.. [#efg_fn12] *Theorie der Parallellinien*, Berlin, 1840. Republished, Berlin, 1887. Translated by Halsted, Austin, Texas, U.S.A. 4th edition, 1892.

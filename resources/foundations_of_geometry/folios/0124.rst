@@ -1,0 +1,15 @@
+:folio: 0124
+:page: 100
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (p. 100)
+:title: Page 100 (p. 100)
+:language: en
+:kind: body
+:status: transcribed
+
+strong argument for the empirical validity of Euclid, but as an argument for the apodeictic certainty of the orthodox system, it has an opposite tendency. For observations of the kind contemplated would have to be due to departures from Euclidean straightness, hitherto unknown, on the part of stellar light-rays. Such departure could, in certain cases, be accounted for by a finite space-constant, but it could also, probably, be accounted for by a change in Optics, for example, by attributing refractive properties to the ether. Such properties could only exist if ether were of varying density, if (say) it were denser in the neighbourhood of any of the heavenly bodies. But such an assumption would, I believe, destroy the utility of ether for Physics; a slight alteration in our Geometry, so slight as not appreciably to affect distances within the Solar System, would probably be in the end, therefore, should such errors ever be discovered, a simpler explanation than any that Physics could offer. But this is not the point of my contention. The point is that, if the physical explanation, as Lotze holds, be possible in the above case, the converse must also hold: it must be possible to explain the present phenomena by supposing ether refractive and space non-Euclidean. From this conclusion there is no escape. If every conceivable behaviour of light-rays can be explained, within Euclid, by physical causes, it must also be possible, by a suitable choice of hypothetical physical causes, to explain the actual phenomena as belonging to a non-Euclidean space. Such a hypothesis would be rightly rejected by Science, for the present, on account of its unnecessary complexity. Nevertheless it would remain, for philosophy, a possibility to be reckoned with, and the choice could only be decided upon empirical grounds of simplicity. It may well be doubted whether, in the world we know, the phenomena could be attributed to a distinctly non-Euclidean space, but this conclusion follows inevitably from the contention that no phenomena could force us to assume such a space. Lotze's argument, therefore, if pushed home, disproves his own view, and puts Euclidean space, as an empirical explanation of phenomena, on a level with luminiferous ether [#efg_fn103]_.
+
+----
+
+.. [#efg_fn103] Compare Calinon, *"Sur l'Indétermination géométrique de l'Univers,"* Revue Philosophique, 1893, Vol. XXXVI. pp. 595–607.

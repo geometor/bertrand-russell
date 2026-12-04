@@ -1,0 +1,19 @@
+:folio: 0158
+:page: 134
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 125–126)
+:title: Page 134 (§§ 125–126)
+:language: en
+:kind: body
+:status: transcribed
+
+For if the internal properties of a figure are the same, whatever its external relations may be, it follows that all parts of space are qualitatively similar, since a change of external relation is a change in the part of space occupied. It follows, also, that all position is relative and extrinsic, *i.e.*, that the position of a point, or the part of space occupied by a figure, is not, and has no effect upon, any intrinsic property of the point or figure, but is exclusively a relation to other points or figures in space, and remains without effect except where such relations are considered.
+
+**125.** The homogeneity of space and the relativity of position, therefore, are presupposed in the qualitative spatial comparison with which projective Geometry deals. The latter, as we saw, is also the basis of the principle of duality. But these properties, as I shall now endeavour to prove, belong of necessity to any form of externality, and are thus *à priori* properties of all possible spaces. To prove this, however, we must first define the notion of a form of externality in general.
+
+Let us observe, to begin with, that the distinction between Euclidean and non-Euclidean Geometries, so important in metrical investigations, disappears in projective Geometry proper. This suggests that projective Geometry, though originally invented as the science of Euclidean space, and subsequently of non-Euclidean spaces also, deals really with a wider conception, a conception which includes both, and neglects the attributes in which they differ. This conception I shall speak of as a form of externality.
+
+**126.** In Grassmann's profound philosophical introduction to his *Ausdehnungslehre* of 1844, he suggested that Geometry, though improperly regarded as pure, was really a branch of applied mathematics, since it dealt with a subject-matter not created, like number, by the intellect, but given to it, and therefore not wholly subject to its laws alone. But it must be possible—so he contended—to construct a branch of pure mathematics, a science, that is, in which our object should be wholly a creature of the intellect, which should yet deal, as Geometry does, with extension—extension as conceived, however, not as empirically perceived in sensation or intuition.
+
+From this point of view, the controversy between Kantians

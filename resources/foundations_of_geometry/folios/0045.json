@@ -1,0 +1,28 @@
+{
+  "folio": "0045",
+  "page": "21",
+  "leaf": 44,
+  "kind": "body",
+  "unit": "ch_01/sec_02",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n44/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0045.g1.png",
+      "svg_file": "0045.g1.svg",
+      "svg": "0045.g1.svg",
+      "bbox": [
+        780,
+        937,
+        513,
+        347
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 1 (p. 21, \u00a7 22) \u2014 Singly infinite pencil of geodesics :math:`dx_i = \\lambda' d'x_i + \\lambda'' d''x_i` forming a two-dimensional manifold.",
+      "alt": "Fig. 1 (p. 21, \u00a7 22) \u2014 Singly infinite pencil of geodesics forming a two-dimensional manifold"
+    }
+  ]
+}

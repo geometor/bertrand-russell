@@ -1,0 +1,19 @@
+:folio: 0106
+:page: 82
+:book: foundations_of_geometry
+:unit: ch_02/sec_03_helmholtz
+:section: ch_02 (§§ 75–76)
+:title: Page 82 (§§ 75–76)
+:language: en
+:kind: body
+:status: transcribed
+
+hesitation—to be incompatible with any system but that of Mill: there is apparently no distinction, to him, between the general and the universal, and consequently no concept not embodied in a series of instances. Such a theory of logic, to my mind, vitiates most of his work, as it vitiated Riemann's philosophy [#efg_fn93]_. This general criticism will find abundant illustration in the course of our account of Erdmann's views.
+
+**75.** After a general introduction, and a short history of the development of Metageometry, Erdmann proceeds, in his second chapter, to discuss what are the axioms of Euclidean Geometry. The arithmetical axioms, as they are called, he leaves aside, as applying to magnitude in general; what we want here, he says, is a definition of space, for which the geometrical axioms are alone relevant. But a definition of space, he says—following Riemann—demands a genus of which space shall be a species, and this, since our space is psychologically unique, can only be furnished by analytical mathematics (p. 36). Now the space-forms dealt with by Geometry are magnitudes, and conceptions of magnitude are everywhere applied in Geometry. But before Riemann, only particular determinations of space could be exhibited as magnitudes, and thus the desired definition was impossible to obtain. Now, however, we can subsume space as a whole under a general conception of magnitude, and thus obtain, besides the space-intuition and the space-conception, a third form, namely, the conception of space as a magnitude (*Grössenbegriff vom Raum*, pp. 38–39). The definition of this will give us the complete, but not redundant, system of axioms, which could not be obtained by transforming the general intuition of space into the space-conception, for want of a plurality of instances (p. 40).
+
+**76.** Before considering the subsequent method of definition, let us reflect on the theories involved in the above account of the conception of space as a magnitude. In the first place, it is assumed that conceptions cannot be formed unless we have a series of separate objects from which to abstract a common property—in other words, that the universal is always the general. In the second place, it is assumed that all
+
+----
+
+.. [#efg_fn93] On the influence of Mill, cf. Stallo, *Concepts of Modern Physics*, p. 216.

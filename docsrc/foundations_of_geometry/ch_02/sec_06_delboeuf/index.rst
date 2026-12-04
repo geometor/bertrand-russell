@@ -2,8 +2,8 @@
 :type: section
 :order: 6
 :canonical_id: II.6
-:folio: §98
-:folios: §98, §99, §100, §101
+:folio: 0134
+:folios: 0134, 0135, 0136, 0137, 0138, 0139, 0140
 :page: 110
 :title: Delbœuf and Recent French Geometrical Speculation
 :excerpt: Evaluates Joseph Delboeuf's attempt to ground Euclidean similarity on homogeneous isogenous spaces alongside recent French geometrical philosophy.
@@ -15,12 +15,14 @@ Delbœuf and Recent French Geometrical Speculation
 
 .. rubric:: Critical Account of Previous Philosophical Theories — Delbœuf (§§ 98–101, pp. 110–116)
 
+.. _efg-p110:
+
+.. rubric:: Delbœuf.
+
 .. _efg-98:
 
 § 98. One of which, the absence of similarity, has been made the basis of attack by Delbœuf,
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. _efg-p110:
+--------------------------------------------------------------------------------------------
 
 **98.** M. Delbœuf's four articles in the Revue Philosophique contain much matter that has already been dealt with in the criticism of Lotze, and much that is irrelevant for our present purpose. The only point, which I wish to discuss here, is the question of absolute magnitude, as it is called—the question, that is, whether the possibility of similar but unequal geometrical figures can be known *à priori* [#efg_fn109]_.
 
@@ -33,7 +35,7 @@ M. Delbœuf's position on this axiom—which he calls the postulate of homogenei
 .. _efg-99:
 
 § 99. But does not form a valid ground of objection
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------------
 
 **99.** Now we saw, in discussing Erdmann's views of the judgment of quantity, that in non-Euclidean space, as in Euclidean, a change of all spatial magnitudes, in the same ratio, would be no change at all; the ratios of all magnitudes to the space-constant would be unchanged, and the space-constant, as the ultimate standard of comparison, cannot, in any intelligible sense, be said to have any particular magnitude. The absolute magnitudes of Metageometry, therefore, are absolute only as against any other *particular* magnitude, not as against other magnitudes in general. If this were not the case, the comparative nature of the judgment of magnitude would be contradicted, and metrical Metageometry would become absurd. But as it is, the difference from Euclid consists only in this: that in Metageometry we have, while in Euclid we have not, a standard of comparison involved in the nature of our space as a whole, which we call the space-constant. We have to discuss whether the assertion of such a standard involves an undue reification of space.
 
@@ -44,7 +46,7 @@ I do not believe that this is the case. For an undue reification of space would 
 .. _efg-100:
 
 § 100. Recent French speculation on the foundations of Geometry has suggested few new views
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------------
 
 **100.** The foundations of Geometry have been the subject of much recent speculation in France, and this seems to demand some notice. But in spite of the splendid work which the French have done on the allied question of number and continuous quantity, I cannot persuade myself that they have succeeded in greatly advancing the subject of geometrical philosophy. The chief writers have been, from the mathematical side, *Calinon* and *Poincaré*, from the philosophical, *Renouvier* and *Delbœuf*; as a mediator between mathematics and philosophy, *Lechalas*.
 
@@ -65,7 +67,7 @@ I do not believe that this is the case. For an undue reification of space would 
 .. _efg-101:
 
 § 101. All homogeneous spaces are à priori possible, and the decision between them is empirical
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------------------------------------
 
 .. _efg-p115:
 

@@ -1,0 +1,8 @@
+:folio: 0088
+:page: 64
+:kind: body
+
+Folio 0088 Notes (p. 64)
+========================
+
+Verbatim first-edition transcription of printed page 64 (Cambridge University Press, 1897; Harvard College Library scan ``0088.png``, Internet Archive leaf ``n87``), aligned to unit ``ch_02/sec_01_kant`` (§ 61).

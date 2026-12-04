@@ -1,0 +1,21 @@
+:folio: 0070
+:page: 46
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§§ 44–45)
+:title: Page 46 (§§ 44–45)
+:language: en
+:kind: body
+:status: transcribed
+
+would be hooted from the field. But the mathematician may steal the horse with impunity.
+
+Finally, then, only a knowledge of space, not a knowledge of Algebra, can assure us that any given set of quantities will have a spatial correlate, and in the absence of such a correlate, operations with these quantities have no geometrical import. This is the case with imaginaries in Cayley's sense, and their use in Geometry, great as are its technical advantages, and rigid as is its technical validity, is wholly destitute of philosophical importance.
+
+**44.** We have now, I think, discussed most of the questions concerning the scope and validity of the projective method. We have seen that it is independent of all metrical presuppositions, and that its use of coordinates does not involve the assumption that spatial magnitudes are measured or expressed by them. We have seen that it is able to deal, by its own methods alone, with the question of the qualitative likeness of geometrical figures, which is logically prior to any comparison as to quantity, since quantity presupposes qualitative likeness. We have seen also that, so far as its legitimate use extends, it applies equally to all homogeneous spaces, and that its criterion of an independently possible space—the determination of a straight line by two points [#efg_fn60]_—is not subject to the qualifications and limitations which belong, as we have seen in the case of the cylinder, to the metrical criterion of constant curvature. But we have also seen that, when projective Geometry endeavours to grapple with spatial magnitude, and bring distance and the measurement of angles beneath its sway, its success, though technically valid and important, is philosophically an apparent success only. Metrical Geometry, therefore, if quantity is to be applied to space at all, remains a separate, though logically subsequent branch of Mathematics.
+
+**45.** It only remains to say a few words about *Sophus Lie*. As a mathematician, as the inventor of a new and immensely powerful method of analysis, he cannot be too highly praised. Geometry is only one of the numerous subjects to which his
+
+----
+
+.. [#efg_fn60] The exception to this axiom, in spherical space, presupposes metrical Geometry, and does not destroy the validity of the axiom for projective Geometry. See :ref:`Chap. III. Sec. B, § 171. <efg-171>`

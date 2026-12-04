@@ -1,0 +1,8 @@
+:folio: 0100
+:page: 76
+:kind: body
+
+Folio 0100 Notes (p. 76)
+========================
+
+Verbatim first-edition transcription of printed page 76 (Cambridge University Press, 1897; Harvard College Library scan ``0100.png``, Internet Archive leaf ``n99``), aligned to unit ``ch_02/sec_02_riemann, ch_02/sec_03_helmholtz`` (§ 71).

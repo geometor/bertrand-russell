@@ -1,0 +1,8 @@
+:folio: 0028
+:page: 4
+:kind: body
+
+Folio 0028 Notes (p. 4)
+=======================
+
+Verbatim first-edition transcription of printed page 4 (Cambridge University Press, 1897; Harvard College Library scan ``0028.png``, Internet Archive leaf ``n27``), aligned to unit ``introduction/sec_02`` (§§ 6–7).

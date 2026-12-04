@@ -1,0 +1,8 @@
+:folio: 0170
+:page: 146
+:kind: body
+
+Folio 0170 Notes (p. 146)
+=========================
+
+Verbatim first-edition transcription of printed page 146 (Cambridge University Press, 1897; Harvard College Library scan ``0170.png``, Internet Archive leaf ``n169``), aligned to unit ``ch_03/sec_a4`` (§§ 139–140).

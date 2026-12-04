@@ -1,0 +1,8 @@
+:folio: 0153
+:page: 129
+:kind: body
+
+Folio 0153 Notes (p. 129)
+=========================
+
+Verbatim first-edition transcription of printed page 129 (Cambridge University Press, 1897; Harvard College Library scan ``0153.png``, Internet Archive leaf ``n152``), aligned to unit ``ch_03/sec_a3`` (§§ 118–119). Carries authorial footnote(s): [128].

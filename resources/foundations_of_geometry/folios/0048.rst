@@ -1,0 +1,23 @@
+:folio: 0048
+:page: 24
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 26)
+:title: Page 24 (§ 26)
+:language: en
+:kind: body
+:status: transcribed
+
+**(3)** it follows, that if two systems *A* and *B* can be brought into congruence in any one position, this is also possible in every other position.
+
+**(4)** *As regards independence of rotation in rigid bodies* (Monodromy). If (*n* – 1) points of a body remain fixed, so that every other point can only describe a certain curve, then that curve is closed.
+
+These axioms, says Helmholtz, suffice to give, with the axiom of three dimensions, the Euclidean and non-Euclidean systems as the only alternatives. That they *suffice*, mathematically, cannot be denied, but they seem, in some respects, to go too far. In the first place, there is no necessity to make the axiom of Congruence apply to actual rigid bodies—on this subject I have enlarged in Chapter II. [#efg_fn29]_ Again, Free Mobility, as distinct from Congruence, hardly needs to be specially formulated: what barrier could empty space offer to a point's progress? The axiom is involved in the homogeneity of space, which is the same thing as the axiom of Congruence. Monodromy, also, has been severely criticized; not only is it evident that it might have been included in Congruence, but even from the purely analytical point of view, Sophus Lie has proved it to be superfluous [#efg_fn30]_. Thus the axiom of Congruence, rightly formulated, includes Helmholtz's third and fourth axioms and part of his second axiom. All the four, or rather, as much of them as is relevant to Geometry, are consequences, as we shall see hereafter, of the one fundamental principle of the relativity of position.
+
+**26.** The second article, which is mainly mathematical, supplies the promised proof of the arc-formula, which is Helmholtz's most important contribution to Geometry. Riemann had *assumed* this formula, as the simplest of a number of alternatives: Helmholtz proved it to be a necessary consequence of his axioms. The present paper begins with a short repetition of the first, including the statement of the axioms, to which, at the end of the paper, two more are added, (5) that space has three dimensions, and (6) that space is infinite. It
+
+----
+
+.. [#efg_fn29] See :ref:`§§ 69–73. <efg-69>`
+
+.. [#efg_fn30] *Grundlagen der Geometrie*, I. and II., Leipziger Berichte, 1890; v. end of present chapter, :ref:`§ 45. <efg-45>`

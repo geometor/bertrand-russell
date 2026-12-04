@@ -1,0 +1,8 @@
+:folio: 0096
+:page: 72
+:kind: body
+
+Folio 0096 Notes (p. 72)
+========================
+
+Verbatim first-edition transcription of printed page 72 (Cambridge University Press, 1897; Harvard College Library scan ``0096.png``, Internet Archive leaf ``n95``), aligned to unit ``ch_02/sec_02_riemann`` (§ 68). Carries authorial footnote(s): [87].

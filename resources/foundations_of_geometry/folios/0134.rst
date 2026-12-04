@@ -1,0 +1,23 @@
+:folio: 0134
+:page: 110
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (§ 98)
+:title: Page 110 (§ 98)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: Delbœuf.
+
+**98.** M. Delbœuf's four articles in the Revue Philosophique contain much matter that has already been dealt with in the criticism of Lotze, and much that is irrelevant for our present purpose. The only point, which I wish to discuss here, is the question of absolute magnitude, as it is called—the question, that is, whether the possibility of similar but unequal geometrical figures can be known *à priori* [#efg_fn109]_.
+
+In discussing this question, it is important, to begin with, to distinguish clearly the sense in which absolute magnitude *is* required in non-Euclidean Geometry, from another sense, in which it would be absurd to regard any magnitude as absolute. Judgments of magnitude can only result from comparison, and if Metageometry required magnitudes which could be determined without comparison, it would certainly deserve condemnation. But this is not required. All we require is, that it shall be impossible, while the rest of space is unaffected, to alter the magnitude of any figure, as compared with other figures, while leaving the relative internal magnitudes of its parts unchanged. This construction, which is possible in Euclid, is impossible in Metageometry. We have to discuss whether such an impossibility renders non-Euclidean spaces logically faulty.
+
+M. Delbœuf's position on this axiom—which he calls the postulate of homogeneity [#efg_fn110]_—is, that all Geometry must presuppose it, and that Metageometry, consequently, though logically sound, is logically subsequent to Euclid, and can only make its constructions within a Euclidean "homogeneous" space (Rev. Phil. Vol. XXXVII., pp. 380–1). He would appear to think, nevertheless, that homogeneity (in his sense) is learnt from experience, though on this point he is not very explicit. (See Vol. XXXVIII., p. 129.) No *à priori* proof, at any rate, is offered
+
+----
+
+.. [#efg_fn109] M. Delbœuf deserves credit for having based Euclid, already in 1860, in his *"Prolégomènes Philosophiques de la Géométrie,"* on this axiom—certainly a better basis, at first sight, than the axiom of parallels.
+
+.. [#efg_fn110] This meaning of homogeneity must not be confounded with the sense in which I have used the word. In Delbœuf's sense, it means that figures may be similar though of different sizes; in my sense it means that figures may be similar though in different places. This property of space is called by Delbœuf isogeneity.

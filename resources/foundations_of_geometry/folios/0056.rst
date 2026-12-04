@@ -1,0 +1,29 @@
+:folio: 0056
+:page: 32
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (§ 36)
+:title: Page 32 (§ 36)
+:language: en
+:kind: body
+:status: transcribed
+
+can we supersede our old notion of distance by the non-Euclidean notion, inasmuch as the very definition of the latter involves the former?"
+
+**36.** This objection is valid, we must admit, so long as anharmonic ratio is defined in the ordinary metrical manner. It would be valid, for example, against any attempt to found a new definition of distance on Cremona's account of anharmonic ratio [#efg_fn47]_, in which it appears as a metrical property unaltered by projective transformation. If a logical error is to be avoided, in fact, all reference to spatial magnitude of any kind must be avoided; for all spatial magnitude, as will be shown hereafter [#efg_fn48]_, is logically dependent on the fundamental magnitude of distance. Anharmonic ratio and coordinates must alike be defined by purely descriptive properties, if the use afterwards made of them is to be free from metrical presuppositions, and therefore from the objections of Sir R. Ball.
+
+Such a definition has been satisfactorily given by Klein [#efg_fn49]_, who appeals, for the purpose, to v. Staudt's quadrilateral construction [#efg_fn50]_. By this construction, which I have reproduced in outline in :ref:`Chapter III. Section A, § 112 ff. <efg-112>`, we obtain a purely descriptive definition of harmonic and anharmonic ratio, and, given a pair of points, we can obtain the harmonic conjugate to any third point on the same straight line. On this construction, the introduction of projective coordinates is based. Starting with any three points on a straight line, we assign to them arbitrarily the numbers 0, 1, ∞. We then find the harmonic conjugate to the first with respect to 1, ∞, and assign to it the number 2. The object of assigning this number rather than any other, is to obtain the value –1 for the anharmonic ratio of the four numbers corresponding to the four points [#efg_fn51]_. We then find the harmonic conjugate to the point 1, with respect to 2, ∞, and assign to it the number 3; and so on. Klein has shown that by this construction, we can obtain any number of points, and
+
+----
+
+.. [#efg_fn47] *Elements of Projective Geometry*, Second Edition, Oxford, 1893, Chap. IX.
+
+.. [#efg_fn48] Chap. III. Section B.
+
+.. [#efg_fn49] See *Nicht-Euklid*, I. p. 338 ff.
+
+.. [#efg_fn50] See his *Geometrie der Lage*, § 8, Harmonische Gebilde.
+
+.. [#efg_fn51] The anharmonic ratio of four numbers, *p*, *q*, *r*, *s*, is defined as
+
+   (*p* - *q*).(*r* - *s*) / (*p* - *r*).(*q* - *s*).

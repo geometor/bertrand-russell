@@ -1,0 +1,8 @@
+:folio: 0156
+:page: 132
+:kind: body
+
+Folio 0156 Notes (p. 132)
+=========================
+
+Verbatim first-edition transcription of printed page 132 (Cambridge University Press, 1897; Harvard College Library scan ``0156.png``, Internet Archive leaf ``n155``), aligned to unit ``ch_03/sec_a3, ch_03/sec_a4`` (§§ 122–123). Carries authorial footnote(s): [129], [130].

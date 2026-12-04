@@ -1,0 +1,13 @@
+:folio: 0114
+:page: 90
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (§ 84)
+:title: Page 90 (§ 84)
+:language: en
+:kind: body
+:status: transcribed
+
+I have criticised this argument in discussing Helmholtz; at present we are concerned with Erdmann's criterion of apriority. The subjectivity-criterion—though he certainly uses it in discussing the apriority of space, and solemnly decides, by its means, that space is both *à priori* and empirical since a change either in us or in the outer world could change it (p. 97)—would seem, like several of his other tests, to be a lapse on his part: the criterion which he means to use is Helmholtz's. This criterion, I think, with a slight change of wording, might be accepted; it seems to me a necessary, but not a sufficient condition. The *à priori*, we may say, is not only that which no experience can change, but that without which experience would become impossible. It is the omission to discuss the conditions which render geometrical (and mechanical) experience possible, to my mind, which vitiates the empirical conclusions of Helmholtz and Erdmann. Why certain conditions should be necessary for experience—whether on account of the constitution of the mind, or for some other reason—is a further question, which introduces the relation of the *à priori* to the subjective. But in discussing the question as to what knowledge is *à priori*, as opposed to the question concerning the further consequences of apriority, it is well to keep to the purely logical criterion, and so preserve our independence of psychological controversies. The fact, if it be a fact, that the world might be such as to defy our attempts to know it, will not, with the above criterion, invalidate the conclusion that certain elements in knowledge are *à priori*; for whether fulfilled or not, they remain necessary conditions for the existence of any knowledge at all.
+
+**84.** With this caution as to the meaning of apriority, we shall find, I think, that the conclusions of Erdmann's final chapter, on the principles of a theory of Geometry, are largely invalidated by the diversity and inadequacy of his tests of the *à priori*. He begins by asserting, in conformity with the quantitative bias noticed above, that the question as to the nature of geometrical axioms is completely analogous to the corresponding question of the foundations of pure mathematics (p. 138). This is, I think, a radical error: for the function of the axioms seems to be, to establish that qualitative basis on

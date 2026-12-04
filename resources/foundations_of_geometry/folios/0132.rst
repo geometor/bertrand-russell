@@ -1,0 +1,17 @@
+:folio: 0132
+:page: 108
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§ 96)
+:title: Page 108 (§ 96)
+:language: en
+:kind: body
+:status: transcribed
+
+throughout. Lotze shows, here and elsewhere, that he has not taken the pains to find out what Metageometry really is. I hold myself, and have tried to prove in this Essay, that Congruence is an *à priori* axiom, without which Geometry would be impossible; but the wish to uphold this axiom is, as Lotze ought to have known, the precise motive which led Metageometry to limit itself to spaces of constant measure of curvature. We see here the importance of distinguishing between Helmholtz the philosopher and Helmholtz the mathematician. Though the philosopher wished to dispense with Congruence, the mathematician, as we saw in Chapter I., retained and strongly emphasized it. A little later Lotze shows, again, how he has been misled by the unfortunate analogy of Sphereland. A spherical *surface*, he says, he can understand; but how are we to pass from this to a spherical space? Either this surface is the whole of our space, as in Sphereland, or it generates space by a gradually growing radius. Such concentric spheres, as Lotze triumphantly points out, of course generate Euclidean space. His disjunction, however, is utterly and entirely false, and could never have been suggested by any one with even a superficial knowledge of Metageometry. This point is less laboured than the former, which, in all its nakedness, is thus re-stated in the last sentence of the Chapter: "I cannot persuade myself that one could, without the elements of homogeneous space, even form or define the presentation of heterogeneous spaces, or of such as had variable measures of curvature." As though such spaces were ever set up by non-Euclidean mathematics!
+
+In conclusion, Lotze expresses a hope that Philosophy, on this point, will not allow itself to be imposed upon by Mathematics. I must, instead, rejoice that Mathematics has not been imposed upon by Philosophy, but has developed freely an important and self-consistent system, which deserves, for its subtle analysis into logical and factual elements, the gratitude of all who seek for a philosophy of space.
+
+**96.** The objections to non-Euclidean Geometry which have just been discussed fall under four heads:
+
+I. Non-Euclidean spaces are not homogeneous; Metageometry therefore unduly reifies space.

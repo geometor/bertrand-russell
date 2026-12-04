@@ -1,0 +1,28 @@
+{
+  "folio": "0123",
+  "page": "99",
+  "leaf": 122,
+  "kind": "body",
+  "unit": "ch_02/sec_05_lotze",
+  "source_url": "https://archive.org/details/anessayonfounda01russgoog/page/n122/mode/1up",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "diagram",
+      "file": "0123.g1.png",
+      "svg_file": "0123.g1.svg",
+      "svg": "0123.g1.svg",
+      "bbox": [
+        384,
+        402,
+        788,
+        394
+      ],
+      "white_point": 254,
+      "publish_png": false,
+      "invert_png": true,
+      "caption": "Fig. 3 (p. 99, \u00a7 91) \u2014 Lotze's definition of parallel straight lines :math:`a\\alpha` and :math:`b\\beta`.",
+      "alt": "Fig. 3 (p. 99, \u00a7 91) \u2014 Lotze's definition of parallel straight lines a\u03b1 and b\u03b2"
+    }
+  ]
+}

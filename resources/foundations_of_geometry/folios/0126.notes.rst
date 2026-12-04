@@ -1,0 +1,8 @@
+:folio: 0126
+:page: 102
+:kind: body
+
+Folio 0126 Notes (p. 102)
+=========================
+
+Verbatim first-edition transcription of printed page 102 (Cambridge University Press, 1897; Harvard College Library scan ``0126.png``, Internet Archive leaf ``n125``), aligned to unit ``ch_02/sec_05_lotze`` (p. 102). Carries authorial footnote(s): [104].

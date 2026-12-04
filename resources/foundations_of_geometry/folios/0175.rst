@@ -1,0 +1,17 @@
+:folio: 0175
+:page: 151
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 145)
+:title: Page 151 (§ 145)
+:language: en
+:kind: body
+:status: transcribed
+
+wholly *à priori*; (2) that metrical Geometry, if it refused this axiom, would be unable, without a logical absurdity, to establish the notion of spatial magnitude at all. The conclusion will be, that the axiom cannot be proved or disproved by experience, but is an *à priori* condition of metrical Geometry. As I shall thus be maintaining a position which has been much controverted, especially by Helmholtz and Erdmann, I shall have to enter into the arguments at some length.
+
+**145.** A. *Philosophical Argument.* The denial of the axiom involves absolute position, and an action of mere space, *per se*, on things. For the axiom does not assert that real bodies, as a matter of empirical fact, never change their shape in any way during their passage from place to place: on the contrary, we know that such changes do occur, sometimes in a very noticeable degree, and always to some extent. But such changes are attributed, not to the change of place as such, but to physical causes: changes of temperature, pressure, etc. What our axiom has to deal with is not actual material bodies, but geometrical figures [#efg_fn152]_, and it asserts that a figure which is possible in any one position in space is possible in every other. Its meaning will become clearer by reference to a case where it does not hold, say the space formed by the surface of an egg. Here, a triangle drawn near the equator cannot be moved without distortion to the point, as it would no longer fit the greater curvature of the new position: a triangle drawn near the point cannot be fitted on to the flatter end, and so on. Thus the method of superposition, such as Euclid employs in Book I. Prop. IV., becomes impossible; figures cannot be freely moved about, indeed, given any figure, we can determine a certain series of possible positions for it on the egg, outside which it becomes impossible. What I assert is, then, that there is a philosophic absurdity in supposing space in general to be of this nature. On the egg we have marked points, such as the two ends; the space formed by its surface is not homogeneous, and if things are moved about in it, it must of itself exercise a distorting effect upon them, quite independently of physical causes; if it did not exercise such an effect, the things
+
+----
+
+.. [#efg_fn152] For the sense in which these figures are to be regarded as material, see criticism of Helmholtz, :ref:`Chapter II. §§ 69 ff. <efg-69>`

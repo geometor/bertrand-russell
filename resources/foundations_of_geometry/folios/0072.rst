@@ -1,0 +1,39 @@
+:folio: 0072
+:page: 48
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 48)
+:title: Page 48 (p. 48)
+:language: en
+:kind: body
+:status: transcribed
+
+the attack. In two papers "On the foundations of Geometry [#efg_fn62]_," undertaken at Klein's urgent request, he takes premisses which roughly correspond to those of Helmholtz, omitting Monodromy, and applies the theory of groups to the deduction of their consequences [#efg_fn63]_. Helmholtz's work, he says, can hardly be looked upon as *proving* its conclusions, and indeed the more searching analysis of the group-theory reveals several possibilities unknown to Helmholtz. Nevertheless, as a pioneer, devoid of Lie's machinery, Helmholtz deserves, I think, more praise than Lie is willing to give him [#efg_fn64]_.
+
+Lie's method is perfectly exhaustive; omitting the premiss of Monodromy, the others show that a body has six degrees of freedom, *i.e.* that the group giving all possible motions of a body will have six independent members; if we keep one point fixed, the number of independent members is reduced to three. He then, from his general theory, enumerates all the groups which satisfy this condition. In order that such a group should
+
+----
+
+.. [#efg_fn62] *"Ueber die Grundlagen der Geometrie,"* Leipziger Berichte, 1890. The problem of these two papers is really metrical, since it is concerned, not with collineations in general, but with motions. The problem, however, is dealt with by the projective method, motions being regarded as collineations which leave the Absolute unchanged. It seemed impossible, therefore, to discuss Lie's work, until some account had been given of the projective method.
+
+.. [#efg_fn63] Lie's premisses, to be accurate, are the following:
+
+   Let
+
+   :math:`x_{1}` = *f* (*x*, *y*, *z*, :math:`a_{1}`, :math:`a_{2}`...) :math:`x_{2}` = *φ* (*x*, *y*, *z*, :math:`a_{1}`, :math:`a_{2}`...) :math:`x_{3}` = *ψ* (*x*, *y*, *z*, :math:`a_{1}`, :math:`a_{2}`...)
+
+   give an infinite family of real transformations of space, as to which we make the following hypotheses:
+
+   A. The functions *f*, *φ*, *ψ*, are *analytical* functions of
+
+   *x*, *y*, *z*, :math:`a_{1}`, :math:`a_{2}`....
+
+   B. Two points :math:`x_{1}y_{1}z_{1}`, :math:`x_{2}y_{2}z_{2}` possess an invariant, *i.e.*
+
+   Ω(:math:`x_{1}`, :math:`y_{1}`, :math:`z_{1}`, :math:`x_{2}`, :math:`y_{2}`, :math:`z_{2}`) = Ω(:math:`x_{1}'`, :math:`y_{1}'`, :math:`z_{1}'`, :math:`x_{2}'`, :math:`y_{2}'`, :math:`z_{2}'`)
+
+   where :math:`x_{1}'`..., :math:`x_{2}'`..., are the transformed coordinates of the two points.
+
+   C. Free Mobility: *i.e.*, any point can be moved into any other position; when one point is fixed, any other point of general position can take up :math:`\infty^{2}` positions; when two points are fixed, any other of general position can take up :math:`\infty^{1}` positions; when three, no motion is possible—these limitations being results of the equations given by the invariant Ω.
+
+.. [#efg_fn64] On this point, cf. Klein, *Höhere Geometrie*, Göttingen, 1893, II. pp. 225–244, especially pp. 230–1.

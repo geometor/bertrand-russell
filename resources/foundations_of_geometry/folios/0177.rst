@@ -1,0 +1,21 @@
+:folio: 0177
+:page: 153
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2
+:section: ch_03 (§ 147)
+:title: Page 153 (§ 147)
+:language: en
+:kind: body
+:status: transcribed
+
+along the line and measure successive infinitesimal arcs, the measuring rod will change its size as we move, so that an arc which appears by the measure to be *ds* will really be *f(s).ds*, where *s* is the previously traversed distance. If, on the other hand, we move our line *Op* slowly through the origin, and measure each piece as it passes through, our measure, it is true, will not alter, but now we have no means of discovering the law by which any element has changed its length in coming to the origin. Hence, until we assume our function *f(p)*, we have no means of determining *p*, for we have just seen that distances from the origin can only be estimated by means of the law *f(p)*. It follows that experience can neither prove nor disprove the constancy of shapes throughout motion, since, if shapes were not constant, we should have to *assume* a law of their variation before measurement became possible, and therefore measurement could not itself reveal that variation to us [#efg_fn154]_.
+
+Nevertheless, such an arbitrarily assumed law *does*, at first sight, give a mathematically possible Geometry. The fundamental proposition, that two magnitudes which can be superposed in any one position can be superposed in any other, still holds. For two infinitesimal arcs, whose lengths in the standard position are :math:`ds_{1}` and :math:`ds_{2}`, would, in any other position *p*, have lengths :math:`f(p).ds_{1}` and :math:`f(p).ds_{2}`, so that their ratio would be unaltered. From this constancy of ratio, as we know through Riemann and Helmholtz, the above proposition follows. Hence all that Geometry requires, it would seem, as a basis for measurement, is an axiom that the alteration of shapes during motion follows a definite known law, such as that assumed above.
+
+**147.** There is, however, in such a view, as I remarked above, a logical error as to the nature of magnitude. This error has been already pointed out in dealing with Erdmann [#efg_fn155]_, and need only be briefly repeated here. A judgment of magnitude is essentially a judgment of comparison: in unmeasured quantity, comparison as to the mere more or less, but in measured magnitude,
+
+----
+
+.. [#efg_fn154] The view of Helmholtz and Erdmann, that mechanical experience suffices here, though geometrical experience fails us, has been discussed above, :ref:`Chapter II. §§ 73 <efg-73>`, :ref:`82. <efg-82>`
+
+.. [#efg_fn155] :ref:`Chapter II. § 81. <efg-81>`

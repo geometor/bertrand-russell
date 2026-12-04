@@ -1,0 +1,8 @@
+:folio: 0162
+:page: 138
+:kind: body
+
+Folio 0162 Notes (p. 138)
+=========================
+
+Verbatim first-edition transcription of printed page 138 (Cambridge University Press, 1897; Harvard College Library scan ``0162.png``, Internet Archive leaf ``n161``), aligned to unit ``ch_03/sec_a4`` (p. 138). Carries authorial footnote(s): [137], [138].

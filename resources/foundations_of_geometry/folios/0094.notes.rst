@@ -1,0 +1,8 @@
+:folio: 0094
+:page: 70
+:kind: body
+
+Folio 0094 Notes (p. 70)
+========================
+
+Verbatim first-edition transcription of printed page 70 (Cambridge University Press, 1897; Harvard College Library scan ``0094.png``, Internet Archive leaf ``n93``), aligned to unit ``ch_02/sec_02_riemann`` (§ 66). Carries authorial footnote(s): [83].

@@ -1,0 +1,13 @@
+:folio: 0088
+:page: 64
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 61)
+:title: Page 64 (§ 61)
+:language: en
+:kind: body
+:status: transcribed
+
+spaces—can be deduced as results of measurement or of conceptions of magnitude. As regards the first class, on the contrary, we shall see that the relativity of position—by which space is distinguished from all other known manifolds, except time—leads logically to the necessity of three of the most distinctive axioms of Geometry, and yet this relativity cannot be called a deduction from conceptions of magnitude. In analytical Geometry, owing to the fact that coordinate systems start from points, and hence build up lines and surfaces, it is easy to suppose that points can be given independently of lines and of each other, and thus the relativity of position is lost sight of. The error thus suggested by mathematics was probably reinforced by Herbart's theory of space, which, by its serial character, as we have seen, appeared to him to facilitate a construction out of successive points, and to which Riemann acknowledges his indebtedness both in his Dissertation and elsewhere. The same error reappears in Helmholtz, in whom it is probably due wholly to the methods of analytical Geometry. It is a striking fact that, throughout the writings of these two men, there is not, so far as I know, one allusion to the relativity of position, that property of space from which, as our next chapter will shew, the richest quarry of consequences can be extracted. This is not a result of any conception of magnitude, but follows from the nature of our space-intuition; yet no one, surely, could call it empirical, since it is bound up in the very possibility of locating things *there* as opposed to *here*.
+
+**61.** Indeed we can see, from a purely logical consideration of the judgment of quantity, that Riemann's manner of approaching the problem can never, by legitimate methods, attain to a philosophically sound formulation of the axioms. For quantity is a result of comparison of two qualitatively similar objects, and the judgment of quantity neglects altogether the qualitative aspect of the objects compared. Hence a knowledge of the essential properties of space can never be obtained from judgments of quantity, which neglect these properties, while they yet presuppose them. As well might one hope to learn the nature of man from a census. Moreover, the judgment of quantity is the result of comparison, and therefore presupposes

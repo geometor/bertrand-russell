@@ -1,0 +1,19 @@
+:folio: 0081
+:page: 57
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§§ 55–56)
+:title: Page 57 (§§ 55–56)
+:language: en
+:kind: body
+:status: transcribed
+
+Kant's position cannot be upset by Metageometry alone, but must also be attacked, if it is to be successfully attacked, on its purely philosophical side.
+
+**55.** For such an attack, two roads lie open: either we may disprove the first two arguments of the Aesthetic, or we may criticize, from the standpoint of general logic, the Kantian doctrine of synthetic *à priori* judgments and their connection with subjectivity. Both these attacks, I believe, could be conducted with some success; but if we are to disprove the apodeictic certainty of Geometry, one or other is essential, and both, I believe, will be found only partially successful. It will be my aim to prove, in discussing these two lines of attack, (1) that the distinction of synthetic and analytic judgments is untenable, and further, that the principle of contradiction can only give fruitful results on the assumption that experience in general, or, in a particular science, some special branch of experience, is to be formally possible; (2) that the first two arguments of the Transcendental Aesthetic suffice to prove, not Euclidean space, but *some* form of externality—which may be sensational or intuitional, but not merely conceptual—a necessary prerequisite of experience of an external world. In the third and fourth chapters, I shall contend, as a result of these conclusions, that those axioms, which Euclid and Metageometry have in common, coincide with those properties of any form of externality which are deducible, by the principle of contradiction, from the possibility of experience of an external world. These properties, then, may be said, though not quite in the Kantian sense, to be *à priori* properties of space, and as to these, I think, a modified Kantian position may be maintained. But the question of the subjective or objective nature of space may be left wholly out of account during the course of this discussion, which will gain by dealing exclusively with logical, as opposed to psychological points of view.
+
+**56.** (1) *Kant's logical position.* The doctrine of synthetic and analytic judgments—at any rate if this is taken as the corner-stone of Epistemology—has been so completely rejected by most modern logicians [#efg_fn71]_, that it would demand little attention
+
+----
+
+.. [#efg_fn71] Cf. Bradley's *Logic*, Bk. III. Pt. I. Chap. VI.; Bosanquet's Logic, Bk. I. Chap. I. pp. 97–103.

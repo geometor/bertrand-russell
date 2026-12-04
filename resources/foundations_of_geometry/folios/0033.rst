@@ -1,0 +1,17 @@
+:folio: 0033
+:page: 9
+:book: foundations_of_geometry
+:unit: ch_01/sec_01
+:section: ch_01 (p. 9)
+:title: Page 9 (p. 9)
+:language: en
+:kind: body
+:status: transcribed
+
+is the Absolute (*Grundgebild*), a figure by relation to which all metrical properties become projective. Cayley's work, which was very brief, and attracted little attention, has been perfected and elaborated by F. Klein, and through him has found general acceptance. Klein has added to the two kinds of non-Euclidean Geometry already known, a third, which he calls elliptic; this third kind closely resembles Helmholtz's spherical Geometry, but is distinguished by the important difference that, in it, two straight lines meet in only one point [#efg_fn7]_. The distinctive mark of the spaces represented by both is that, like the surface of a sphere, they are finite but unbounded. The reduction of metrical to projective properties, as will be proved hereafter, has only a technical importance; at the same time, projective Geometry is able to deal directly with those purely descriptive or qualitative properties of space which are common to Euclid and Metageometry alike. The third period has, therefore, great philosophical importance, while its method has, mathematically, much greater beauty and unity than that of the second; it is able to treat all kinds of space at once, so that every symbolic proposition is, according to the meaning given to the symbols, a proposition in whichever Geometry we choose. This has the advantage of proving that further research cannot lead to contradictions in non-Euclidean systems, unless it at the same moment reveals contradictions in Euclid. These systems, therefore, are logically as sound as that of Euclid himself.
+
+After this brief sketch of the characteristics of the three periods, I will proceed to a more detailed account. It will be my aim to avoid, as far as possible, all technical mathematics, and bring into relief only those fundamental points in the
+
+----
+
+.. [#efg_fn7] Klein's first account of elliptic Geometry, as a result of Cayley's projective theory of distance, appeared in two articles entitled *"Ueber die sogenannte Nicht-Euklidische Geometrie, I, II,"* Math. Annalen 4, 6 (1871–2). It was afterwards independently discovered by Newcomb, in an article entitled "Elementary Theorems relating to the geometry of a space of three dimensions, and of uniform positive curvature in the fourth dimension," Crelle's *Journal für die reine und angewandte Mathematik*, Vol. 83 (1877). For an account of the mathematical controversies concerning elliptic Geometry, see Klein's *"Vorlesungen über Nicht-Euklidische Geometrie,"* Göttingen 1893, I. p. 284 ff. A bibliography of the relevant literature up to the year 1878 was given by Halsted in the American Journal of Mathematics, Vols. 1, 2.

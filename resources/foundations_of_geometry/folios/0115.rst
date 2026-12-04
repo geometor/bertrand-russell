@@ -1,0 +1,19 @@
+:folio: 0115
+:page: 91
+:book: foundations_of_geometry
+:unit: ch_02/sec_04_erdmann
+:section: ch_02 (p. 91)
+:title: Page 91 (p. 91)
+:language: en
+:kind: body
+:status: transcribed
+
+which, as we saw, all qualitative comparison must rest. But in pure mathematics, this qualitative basis is irrelevant, for we deal there with pure quantity, *i.e.* with the merely quantitative result of quantitative comparison, wherever it is possible, independently of the qualities underlying the comparison. Geometry, as Grassmann insists [#efg_fn98]_, ought not to be classed with pure mathematics, for it deals with a matter which is given to the intellect, not created by it. The axioms give the means by which this matter is made amenable to quantity, and cannot, therefore, be themselves deduced from purely quantitative considerations.
+
+Leaving this point aside, however, let us return to Erdmann. He distinguishes, within space, a form and a matter: the form is to contain the properties common to all extents, the matter the properties which distinguish space from other extents. This distinction, he says, is purely logical, and does not correspond with Kant's: matter and form, for Erdmann, are alike empirical. The axioms and definitions of Geometry, he says, deal exclusively with the matter of space. It seems a pity, having made this distinction, to put it to so little use: after a few pages, it is dropped, and no epistemological consequences are drawn from it. The reason is, I think, that Erdmann has not perceived how much can be deduced from his definition of an extent, as a manifold in which the dimensions are homogeneous and interchangeable. For this property suffices to prove the complete homogeneity of an extent, and hence—from the absence of qualitative differences among elements—the relativity of position and the axiom of Congruence. This deduction will be made at length in the sequel [#efg_fn99]_; at present, I have only to observe that every extent, on this view, possesses all the properties (except the three dimensions) common to Euclidean and non-Euclidean spaces. The axioms which express these properties, therefore, apply to the form of space, and follow from homogeneity alone, which Erdmann allows (p. 171) as the principle of any theory of space. The above distinction of form and matter, therefore, corresponds, when its full consequences are deduced, to the distinction between the axioms which follow from the
+
+----
+
+.. [#efg_fn98] *Ausdehnungslehre von 1844*, 2nd edition, pp. xxii. xxiii.
+
+.. [#efg_fn99] See :ref:`§ 129 ff. <efg-129>`

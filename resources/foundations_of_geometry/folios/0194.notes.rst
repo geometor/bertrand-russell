@@ -1,0 +1,8 @@
+:folio: 0194
+:page: 170
+:kind: body
+
+Folio 0194 Notes (p. 170)
+=========================
+
+Verbatim first-edition transcription of printed page 170 (Cambridge University Press, 1897; Harvard College Library scan ``0194.png``, Internet Archive leaf ``n193``), aligned to unit ``ch_03/sec_b4`` (§§ 171–172). Carries authorial footnote(s): [174], [175].

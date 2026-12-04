@@ -1,0 +1,8 @@
+:folio: 0168
+:page: 144
+:kind: body
+
+Folio 0168 Notes (p. 144)
+=========================
+
+Verbatim first-edition transcription of printed page 144 (Cambridge University Press, 1897; Harvard College Library scan ``0168.png``, Internet Archive leaf ``n167``), aligned to unit ``ch_03/sec_a4`` (p. 144). Carries authorial footnote(s): [144].

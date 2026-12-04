@@ -1,0 +1,17 @@
+:folio: 0200
+:page: 176
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 178)
+:title: Page 176 (§ 178)
+:language: en
+:kind: body
+:status: transcribed
+
+sciences, by actual investigation of the given subject-matter—in this instance, experienced space.
+
+**178.** In summing up the distinctive argument of this Section, we may give it a more general form, and discuss the conditions of measurement in any continuous manifold, *i.e.*, the qualities necessary to the manifold, in order that quantities in it may be determinable, not only as to the more or less, but as to the precise *how much*.
+
+Measurement, we may say, is the application of number to continua, or, if we prefer it, the transformation of mere quantity into number of units. Using *quantity* to denote the vague more or less, and *magnitude* to denote the precise number of units, the problem of measurement may be defined as the transformation of quantity into magnitude.
+
+Now a number, to begin with, is a whole consisting of smaller units, all of these units being qualitatively alike. In order, therefore, that a continuous quantity may be expressible as a number, it must, on the one hand, be itself a whole, and must, on the other hand, be divisible into qualitatively similar parts. In the aspect of a whole, the quantity is *intensive*; in the aspect of an aggregate of parts, it is *extensive*. A purely intensive quantity, therefore, is not numerable—a purely extensive quantity, if any such could be imagined, would not be a single quantity at all, since it would have to consist of wholly unsynthesized particulars. A measurable quantity, therefore, is a whole divisible into similar parts. But a continuous quantity, if divisible at all, must be *infinitely* divisible. For otherwise the points at which it could be divided would form natural barriers, and so destroy its continuity. But further, it is not sufficient that there should be a possibility of division into mutually external parts; while the parts, to be perceptible as parts, must be mutually external, they must also, to be knowable as *equal* parts, be capable of overcoming their mutual externality. For this, as we have seen, we require superposition, which involves Free Mobility and homogeneity—the absence of Free Mobility in time, where all other requisites of measurement are fulfilled, renders direct measurement of time impossible. Hence infinite divisibility, free mobility, and homogeneity are necessary for

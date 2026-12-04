@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0171
+:folios: 0171, 0172, 0173, 0174
 
 .. _efg-ch-03b-metrical-summary:
 .. _efg-ch-03b-summary:

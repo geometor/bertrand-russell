@@ -1,0 +1,8 @@
+:folio: 0195
+:page: 171
+:kind: body
+
+Folio 0195 Notes (p. 171)
+=========================
+
+Verbatim first-edition transcription of printed page 171 (Cambridge University Press, 1897; Harvard College Library scan ``0195.png``, Internet Archive leaf ``n194``), aligned to unit ``ch_03/sec_b4`` (§ 173). Carries authorial footnote(s): [176].

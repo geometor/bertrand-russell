@@ -1,0 +1,8 @@
+:folio: 0177
+:page: 153
+:kind: body
+
+Folio 0177 Notes (p. 153)
+=========================
+
+Verbatim first-edition transcription of printed page 153 (Cambridge University Press, 1897; Harvard College Library scan ``0177.png``, Internet Archive leaf ``n176``), aligned to unit ``ch_03/sec_b2`` (§ 147). Carries authorial footnote(s): [154], [155].

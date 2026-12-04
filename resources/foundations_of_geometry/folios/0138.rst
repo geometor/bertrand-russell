@@ -1,0 +1,17 @@
+:folio: 0138
+:page: 114
+:book: foundations_of_geometry
+:unit: ch_02/sec_06_delboeuf
+:section: ch_02 (§ 101)
+:title: Page 114 (§ 101)
+:language: en
+:kind: body
+:status: transcribed
+
+been discussed, in connection with Kant, at the beginning of the present Chapter [#efg_fn115]_.
+
+**101.** Before beginning the constructive argument of the next Chapter, let us endeavour briefly to sum up the theories which have been polemically advocated throughout the criticisms we have just concluded. We agreed to accept, with Kant, necessity for any possible experience as the test of the *à priori*, but
+
+----
+
+.. [#efg_fn115] The following is a list of the most important recent French philosophical writings on Geometry, so far as I am acquainted with them.

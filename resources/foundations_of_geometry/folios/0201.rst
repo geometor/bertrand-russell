@@ -1,0 +1,17 @@
+:folio: 0201
+:page: 177
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 179)
+:title: Page 177 (§ 179)
+:language: en
+:kind: body
+:status: transcribed
+
+the possibility of measurement in *any* continuous manifold, and these, as we have seen, are equivalent to our three axioms. These axioms are necessary, therefore, not only for spatial measurement, but for all measurement. The only manifold given in experience, in which these conditions are satisfied, is space. All other exact measurement—as could be proved, I believe, for every separate case—is effected, as we saw in the case of time, by reduction to a spatial correlative. This explains the paramount importance, to exact science, of the mechanical view of nature, which reduces all phenomena to motions in time and space. For number is, of all conceptions, the easiest to operate with, and science seeks everywhere for an opportunity to apply it, but finds this opportunity only by means of spatial equivalents to phenomena [#efg_fn177]_.
+
+**179.** We have now seen in what the *à priori* element of Geometry consists. This *à priori* element may be defined as the axioms common to Euclidean and non-Euclidean spaces, as the axioms deducible from the conception of a form of externality, or—in metrical Geometry—as the axioms required for the possibility of measurement. It remains to discuss, in a final chapter, some questions of a more general philosophic nature, in which we shall have to desert the firm ground of mathematics and enter on speculations which I put forward very tentatively, and with little faith in their ultimate validity. The chief questions for this final chapter will be two: (1) How is such *à priori* and purely logical necessity possible, as applied to an actually given subject-matter like space? (2) How can we remove the contradictions which have haunted us in this chapter, arising out of the relativity, infinite divisibility, and unbounded extension of space? These two questions are forced upon us by the present chapter, but as they open some of the fundamental problems of philosophy, it would be rash to expect a conclusive or wholly satisfactory answer. A few hints and suggestions may be hoped for, but a complete solution could only be obtained from a complete philosophy, of which the prospects are far too slender to encourage a confident frame of mind.
+
+----
+
+.. [#efg_fn177] Cf. Hannequin, *Essai critique sur l'hypothèse des atomes*, Paris, 1895, passim.

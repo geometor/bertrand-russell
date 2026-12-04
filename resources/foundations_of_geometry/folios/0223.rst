@@ -1,0 +1,17 @@
+:folio: 0223
+:page: 199
+:book: foundations_of_geometry
+:unit: ch_04/sec_03, ch_04/sec_04
+:section: ch_04 (§ 209)
+:title: Page 199 (§ 209)
+:language: en
+:kind: body
+:status: transcribed
+
+Empty space, then, in the above sense of the possibility of spatial relations, contains only one aspect of a relation, namely the aspect of diversity; but spatial order, by its reference to matter, becomes more concrete, and contains also the element of unity, arising out of the connection of the different material atoms. Spatial order, then, consists of relations in the ordinary sense; its merely spatial element, however—if one may make such a distinction—the element, that is, which can be abstracted from matter and regarded as constituting empty space, is only one aspect of a relation, but an aspect which, in the concrete, must be inseparably bound up with the other aspect. Here, once more, we see the ground of the contradictions in empty space, and the reason why spatial order is free from these contradictions.
+
+.. rubric:: Conclusion.
+
+**209.** We have now completed our review of the foundations of Geometry. It will be well, before we take leave of the subject, briefly to review and recapitulate the results we have won.
+
+In the first chapter, we watched the development of a branch of Mathematics designed, at first, only to establish the logical independence of Euclid's axiom of parallels, and the possibility of a self-consistent Geometry which dispensed with it. We found the further development of the subject entangled, for a while, in philosophical controversy; having shown one axiom to be superfluous, the geometers of the second period hoped to prove the same conclusion of all the others, but failed to construct any system free from three fundamental axioms. Being concerned with analytical and metrical Geometry, they tended to regard Algebra as *à priori*, but held that those properties of spatial magnitudes, which were not deducible from the laws of Algebra, must be empirical. In all this, they aimed as much at discrediting Kant as at advancing Mathematics. But with the third period, the interest in Philosophy diminishes, the opposition to Euclid becomes less marked, and most important of all, measurement is no longer regarded as fundamental, and space is dealt with by descriptive rather than

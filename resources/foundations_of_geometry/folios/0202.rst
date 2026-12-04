@@ -1,0 +1,15 @@
+:folio: 0202
+:page: 178
+:book: foundations_of_geometry
+:unit: ch_04/sec_01
+:section: ch_04 (§§ 180–181)
+:title: Page 178 (§§ 180–181)
+:language: en
+:kind: body
+:status: transcribed
+
+.. rubric:: CHAPTER IV. — PHILOSOPHICAL CONSEQUENCES.
+
+**180.** In the present chapter, we have to discuss two questions which, though scarcely geometrical, are of fundamental importance to the theory of Geometry propounded above. The first of these questions is this: What relation can a purely logical and deductive proof, like that from the nature of a form of externality, bear to an experienced subject-matter such as space? You have merely framed a general conception, I may be told, containing space as a particular species, and you have then shown, what should have been obvious from the beginning, that this general conception contained some of the attributes of space. But what ground does this give for regarding these attributes as *à priori*? The conception Mammal has some of the attributes of a horse; but are these attributes therefore *à priori* adjectives of the horse? The answer to this obvious objection is so difficult, and involves so much general philosophy, that I have kept it for a final chapter, in order not to interrupt the argument on specially geometrical topics.
+
+**181.** I have already indicated, in general terms, the ground for regarding as *à priori* the properties of any form of externality. This ground is transcendental, *i.e.* it is to be found in the conditions required for the possibility of experience. The form of externality, like Riemann's manifolds, is a general class-conception, including time as well as Euclidean and non-Euclidean spaces. It is not motived, however, like the manifolds, by a *quantitative* resemblance to space, but by the fact that it fulfils, if it has more than one dimension, all those functions which, in our actual world, are fulfilled by space. But a form

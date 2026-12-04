@@ -1,0 +1,25 @@
+:folio: 0146
+:page: 122
+:book: foundations_of_geometry
+:unit: ch_03/sec_a1, ch_03/sec_a2
+:section: ch_03 (§§ 110–111)
+:title: Page 122 (§§ 110–111)
+:language: en
+:kind: body
+:status: transcribed
+
+*s* lying in the same plane; the figure which results is formed by the points *sa*, *sb*, *sc*...."
+
+**110.** The successive application, to any figure, of two reciprocal operations of projection and section, is regarded as producing a figure protectively indistinguishable from the first, provided only that the dimensions of the original figure were the same as those of the resulting figure, that, for example, if the second operation be section by a plane, the original figure shall have been a plane figure. The figures obtained from a given figure, by projection or section alone, are related to that figure by the principle of duality, of which we shall have to speak later on.
+
+I shall endeavour to show, in what follows, first, in what sense figures obtained from each other by projective transformation are qualitatively alike; secondly, what axioms, or adjectives of space, are involved in the principle of projective transformation; and thirdly, that these adjectives must belong to any form of externality with more than one dimension, and are, therefore, *à priori* properties of any possible space.
+
+For the sake of simplicity, I shall in general confine myself to two dimensions. In so doing, I shall introduce no important difference of principle, and shall greatly simplify the mathematics involved.
+
+**111.** The two mathematically fundamental things in projective Geometry are anharmonic ratio, and the quadrilateral construction. Everything else follows mathematically from these two. Now what is meant, in projective Geometry, by anharmonic ratio?
+
+If we start from anharmonic ratio as ordinarily defined, we are met by the difficulty of its quantitative nature [#efg_fn122]_. But among the properties deduced from this definition, many, if not most, are purely qualitative. The most fundamental of these is that, if through any four points in a straight line we draw four straight lines which meet in a point, and if we then draw a new straight line meeting these four, the four new
+
+----
+
+.. [#efg_fn122] Cremona (op. cit. Chap. IX. p. 50) defines anharmonic ratio as a metrical property which is unaltered by projection. This, however, destroys the logical independence of projective Geometry, which can only be maintained by a purely descriptive definition.

@@ -1,0 +1,36 @@
+:folio: 0017
+:page: ix
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. ix)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. ix)
+
+* **35.** Projective coordinates have been regarded as dependent on distance, and thus really metrical — p. 31
+* **36.** But this is not the case, since anharmonic ratio can be projectively defined — p. 32
+* **37.** Projective coordinates, being purely descriptive, can give no information as to metrical properties, and the reduction of metrical to projective properties is purely technical — p. 33
+* **38.** The true connection of Cayley's measure of distance with non-Euclidean Geometry is that suggested by Beltrami's Saggio, and worked out by Sir R. Ball, — p. 36
+* **39.** Which provides a Euclidean equivalent for every non-Euclidean proposition, and so removes the possibility of contradictions in Metageometry — p. 38
+* **40.** Klein's elliptic Geometry has not been proved to have a corresponding variety of space — p. 39
+* **41.** The geometrical use of imaginaries, of which Cayley demanded a philosophical discussion, — p. 41
+* **42.** Has a merely technical validity, — p. 42
+* **43.** And is capable of giving geometrical results only when it begins and ends with real points and figures — p. 45
+* **44.** We have now seen that projective Geometry is logically prior to metrical Geometry, but cannot supersede it — p. 46
+* **45.** Sophus Lie has applied projective methods to Helmholtz's formulation of the axioms, and has shown the axiom of Monodromy to be superfluous — p. 46
+* **46.** Metageometry has gradually grown independent of philosophy, but has grown continually more interesting to philosophy — p. 50
+* **47.** Metrical Geometry has three indispensable axioms, — p. 50
+* **48.** Which we shall find to be not results, but conditions, of measurement, — p. 51
+* **49.** And which are nearly equivalent to the three axioms of projective Geometry — p. 52
+* **50.** Both sets of axioms are necessitated, not by facts, but by logic — p. 52
+
+**CHAPTER II.**
+
+**CRITICAL ACCOUNT OF SOME PREVIOUS PHILOSOPHICAL THEORIES OF GEOMETRY.**
+
+
+* **51.** A criticism of representative modern theories need not begin before Kant — p. 54
+* **52.** Kant's doctrine must be taken, in an argument about Geometry, on its purely logical side — p. 55

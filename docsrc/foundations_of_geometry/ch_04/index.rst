@@ -1,10 +1,11 @@
 :layout: book
 :type: chapter
 :order: 6
-:canonical_id: Cap. IV
 :title: Chapter IV: Philosophical Consequences
 :excerpt: Draws the overarching philosophical consequences of the 1897 Essay: the relativity of spatial position, the antinomy of the point, and the dialectical limits of empty space.
-:card_image: _static/diagrams/efg-fig-09-p145.svg
+:card_image: foundations_of_geometry/ch_03/sec_a4/0169.g1.svg
+:media_style: vector
+:canonical_id: Cap. IV
 
 .. _efg-ch-04-chapter:
 

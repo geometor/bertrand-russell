@@ -1,0 +1,19 @@
+:folio: 0198
+:page: 174
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 176)
+:title: Page 174 (§ 176)
+:language: en
+:kind: body
+:status: transcribed
+
+possibility of spatial magnitude, and cannot, therefore, be contradicted by any experience resulting from the measurement of space; while they are consequences, on the other hand, of the necessary properties of any form of externality which is to render possible experience of an external world.
+
+**176.** In connection with the straight line, it will be convenient to discuss the conditions of a metrical coordinate system. The projective coordinate system, as we have seen, aims only at a convenient nomenclature for different points, and can be set up without introducing the notion of spatial quantity. But a metrical coordinate system does much more than this. It defines every point quantitatively, by its quantitative spatial relations to a certain coordinate figure. Only when the system of coordinates is thus metrical, *i.e.*, when every coordinate represents some spatial magnitude, which is itself a relation of the point defined to some other point or figure—can operations with coordinates lead to a metrical result. When, as in projective Geometry, the coordinates are not spatial magnitudes, no amount of transformation can give a metrical result. I wish to prove, here, that a metrical coordinate system necessarily involves the straight line, and cannot, without a logical fallacy, be set up on any other basis. The projective system of coordinates, as we saw, is entirely based on the straight line; but the metrical system is more important, since its quantities embody actual information as to spatial magnitudes, which, in projective Geometry, is not the case.
+
+In the first place, a point's metrical coordinates constitute a complete quantitative definition of it; now a point can only be defined, as we have seen, by its relations to other points, and these relations can only be defined by means of the straight line. Consequently, any metrical system of coordinates must involve the straight line, as the basis of its definitions of points.
+
+This *à priori* argument, however, though I believe it to be quite sound, is not likely to carry conviction to any one persuaded of the opposite. Let us, therefore, examine metrical coordinate systems in detail, and show, in each case, their dependence on the straight line.
+
+We have already seen that the notion of distance is impossible without the straight line. We cannot, therefore, define

@@ -1,0 +1,19 @@
+:folio: 0216
+:page: 192
+:book: foundations_of_geometry
+:unit: ch_04/sec_02
+:section: ch_04 (§ 200)
+:title: Page 192 (§ 200)
+:language: en
+:kind: body
+:status: transcribed
+
+can be destitute of the properties with which Physics is cognizant, but that we abstract from these properties, as being irrelevant to Geometry. All that we require, for our immediate purpose, is a subject of that diversity which space renders possible, or terms for those relations by which empty space, if space is to be studied at all, must be differentiated. But how must a matter, which is to fulfil this function, be regarded?
+
+Empty space, we have said, is a possibility of diversity in relation, but spatial figures, with which Geometry necessarily deals, are the actual relations rendered possible by empty space. Our matter, therefore, must supply the terms for these relations. It must be differentiated, since such differentiation, as we have seen, is the special work of space. We must find, therefore, in our matter, that unit of differentiation, or atom [#efg_fn194]_, which in space we could not find. This atom must be simple, *i.e.* it must contain no real diversity; it must be a *This* not resolvable into *Thises*. Being simple, it can contain no relations within itself, and consequently, since spatial figures are mere relations, it cannot appear as a spatial figure; for every spatial figure involves some diversity of matter. But our atom must have spatial relations with other atoms, since to supply terms for these relations is its only function. It is also capable of having these relations, since it is differentiated from other atoms. Hence we obtain an unextended term for spatial relations, precisely of the kind we require. So long as we sought this term without reference to anything more than space, the self-contradictory notion of the point was the only outcome of our search; but now that we allow a reference to the matter differentiated by space, we find at once the term which was needed, namely, a non-spatial simple element, with spatial relations to other elements. To Geometry such a term will appear, owing to its spatial relations, as a point; but the contradiction of the point, as we now see, is a result only of the undue abstraction with which Geometry deals.
+
+**200.** (2) *The circle in the definition of straight lines and planes.* This difficulty need not long detain us, since we have already, with the material atom, broken through the relativity which caused our circle. Straight lines, in the purely geometrical
+
+----
+
+.. [#efg_fn194] This atom, of course, must not be confounded with the atom of Chemistry.

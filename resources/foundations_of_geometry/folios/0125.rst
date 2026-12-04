@@ -1,0 +1,19 @@
+:folio: 0125
+:page: 101
+:book: foundations_of_geometry
+:unit: ch_02/sec_05_lotze
+:section: ch_02 (§ 93)
+:title: Page 101 (§ 93)
+:language: en
+:kind: body
+:status: transcribed
+
+**93.** Lotze now proceeds (§ 132) to a detailed criticism of Helmholtz, whom he regards as a typical exponent of Metageometry. It is possible that, at the time when he wrote, Helmholtz really did occupy this position; but it is unfortunate that, in the minds of philosophers, he should still continue to do so, after the very material advances brought about by the projective treatment of the subject. It is also unfortunate that his somewhat careless attempts to popularise mathematical results have so often been disposed of, without due attention to his more technical and solid contributions. Thus his romances about Flatland and Sphereland—at best only fairy-tale analogies of doubtful value—have been attacked as if they formed an essential feature of Metageometry.
+
+But to proceed to particulars: Lotze readily allows that the Flatlanders would set up Plane Geometry, as we know it, but refuses to admit that the Spherelanders could, without inferring the third dimension, set up a two-dimensional spherical Geometry which should be free from contradictions. I will endeavour to give a free rendering of Lotze's argument on this point.
+
+.. picture:: 0125.g1.svg
+   :alt: Fig. 4 (p. 101, § 93) — Lotze's Sphereland globe with poles N, S, equator EW, and meridian NBS
+   :caption: Fig. 4 (p. 101, § 93) — Lotze's Sphereland great circles: poles :math:`N, S`, equator :math:`EW`, and meridian :math:`NBS`.
+
+Suppose, he says, a north and south pole, :g:`N <0125.g1:N>` and :g:`S <0125.g1:S>`, arbitrarily fixed, and an equator :g:`EW <0125.g1:/ E W />`. Suppose a being, :g:`B <0125.g1:B>`, capable of impressions only from things on the surface of the sphere, to move in a meridian :g:`NBS <0125.g1:/ N B S />`. Let *B* start from some point :g:`a <0125.g1:a>`, and finally, after describing a great circle, return to the same point *a*. If *a* is known only by the quality of the impression it makes on *B*, *B* may imagine he has not reached the same point *a*, but another similar point *a′*, bearing a relation to *a* similar to that of the octave in singing: he might even not arrange his impressions spatially at all. In order that this may occur, we require the further assumption, that every difference in the above-mentioned feelings (as he describes the meridian) may be presented as a spatial distance between two places. Even now, *B* may think he is describing a Euclidean straight line, containing similar points at certain intervals. Allowing, however, that he realizes the identity of *a* with his initial position,

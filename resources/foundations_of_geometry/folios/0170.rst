@@ -1,0 +1,21 @@
+:folio: 0170
+:page: 146
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (§§ 139–140)
+:title: Page 146 (§§ 139–140)
+:language: en
+:kind: body
+:status: transcribed
+
+externality is homogeneous, this relation can be kept unchanged while the two positions change their relations to other positions. Hence their relation is intrinsic, and independent of other positions. Since the form is a mere complex of relations, the relation in question must, if the form is sensuous or intuitive, be itself sensuous or intuitive, and not a mere inference. In this case, a unique relation must be a unique figure—in spatial terms, the straight line joining the two points.
+
+**139.** With this, our deduction of projective Geometry from the *à priori* conceptual properties of a form of externality is completed. That such a form, when regarded as an independent thing, is self-contradictory, has been abundantly evident throughout the discussion. But the science of the form has been founded on the opposite way of regarding it: we have held it throughout to be a mere complex of relations, and have deduced its properties exclusively from this view of it. The many difficulties, in applying such an *à priori* deduction to intuitive space, and in explaining, as logical necessities, properties which appear as sensuous or intuitional data, must be postponed to Chapter IV. For the present, I wish to point out that projective Geometry is wholly *à priori*; that it deals with an object whose properties are logically deduced from its definition, not empirically discovered from data; that its definition, again, is founded on the possibility of experiencing diversity in relation, or multiplicity in unity; and that our whole science, therefore, is logically implied in, and deducible from, the possibility of such experience.
+
+**140.** In metrical Geometry, on the contrary, we shall find a very different result. Although the geometrical conditions which render spatial measurement possible, will be found identical, except for slight differences in the form of statement, with the *à priori* axioms discussed above, yet the actual
+
+----
+
+.. rubric:: Footnote 144 (concluded)
+
+the plane, we shall have proved all that is required, since *pq* may be transformed, by successive repetitions of the same construction, into any straight line joining two points of the plane. But we have seen that the same plane is determined by *O*, *p*, *q* and by *O*, *P*, *Q*. The straight lines *PQ*, *pq* have, therefore, the same relation to the plane. But *PQ* lies wholly in the plane; therefore *pq* also lies wholly in the plane. Hence our axiom is proved.

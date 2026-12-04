@@ -14,12 +14,12 @@
      - Bindings
    * - :doc:`An Essay on the Foundations of Geometry </foundations_of_geometry/index>`
      - 1897
-     - —
+     - 229
      - 26
      - EN · Summary · Notes
+     - 9
      - —
-     - —
-     - —
+     - 97
    * - :doc:`The Principles of Mathematics </principles_of_mathematics/index>`
      - 1903
      - —
@@ -30,11 +30,11 @@
      - —
    * - **Total**
      - —
-     - **—**
+     - **229**
      - **43**
      - —
+     - **9**
      - **—**
-     - **—**
-     - **—**
+     - **97**
 
-**Apparatus Registry:** :doc:`Sources </sources/index>` (1) · :doc:`Bibliography </bibliography/index>` (24) · :doc:`People </people/index>` (43)
+**Apparatus Registry:** :doc:`Sources </sources/index>` (2) · :doc:`Bibliography </bibliography/index>` (24) · :doc:`People </people/index>` (43)

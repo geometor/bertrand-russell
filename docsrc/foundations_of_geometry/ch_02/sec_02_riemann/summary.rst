@@ -1,5 +1,7 @@
-:type: summary
 :layout: book
+:type: summary
+:folio: 0093
+:folios: 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100
 
 .. _efg-ch_02-sec_02_riemann-summary:
 

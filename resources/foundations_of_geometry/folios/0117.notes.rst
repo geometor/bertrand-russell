@@ -1,0 +1,8 @@
+:folio: 0117
+:page: 93
+:kind: body
+
+Folio 0117 Notes (p. 93)
+========================
+
+Verbatim first-edition transcription of printed page 93 (Cambridge University Press, 1897; Harvard College Library scan ``0117.png``, Internet Archive leaf ``n116``), aligned to unit ``ch_02/sec_04_erdmann`` (§§ 85–86). Carries authorial footnote(s): [100], [101].

@@ -1,0 +1,17 @@
+:folio: 0144
+:page: 120
+:book: foundations_of_geometry
+:unit: ch_03/sec_a1
+:section: ch_03 (§ 108)
+:title: Page 120 (§ 108)
+:language: en
+:kind: body
+:status: transcribed
+
+distance, but we *have* the straight line; we have not quantitative anharmonic ratio, but we *have* the property, in any four points on a line, of being the intersections with the rays of a given pencil. And from this basis, we can build up a qualitative science of abstract externality, which is projective Geometry. How this happens, I shall now proceed to show.
+
+**108.** All geometrical reasoning is, in the last resort, circular: if we start by assuming points, they can only be defined by the lines or planes which relate them; and if we start by assuming lines or planes, they can only be defined by the points through which they pass. This is an inevitable circle, whose ground of necessity will appear as we proceed. It is, therefore, somewhat arbitrary to start either with points or with lines, as the eminently projective principle of duality mathematically illustrates; nevertheless we will elect, with most geometers, to start with points [#efg_fn120]_. We suppose, therefore, as our datum, a set of discrete points, for the moment without regard to their interconnections. But since connections are essential to any reasoning about them as a system, we introduce, to begin with, the axiom of the straight line. Any two of our points, we say, lie on a line which those two points completely define. This line, being determined by the two points, may be regarded as a relation of the two points, or an adjective of the system formed by both together. This is the only purely qualitative adjective—as will be proved later—of a system of two points. Now projective Geometry can only take account of qualitative adjectives, and can distinguish between different points only by their relations to other points, since all points, *per se*, are qualitatively similar. Hence it comes that, for projective Geometry, when two points only are given, they are qualitatively indistinguishable from any two other points on the same straight line, since any two such other points have the same qualitative relation. Reciprocally, since one straight line is a figure determined by any two of its points, and all points are qualitatively similar, it follows that all straight lines are qualitatively similar. We may regard a point, therefore, as determined by two straight lines which meet in it, and the
+
+----
+
+.. [#efg_fn120] Some ground for this choice will appear when we come to metrical Geometry.

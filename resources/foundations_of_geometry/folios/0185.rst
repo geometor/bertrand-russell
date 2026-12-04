@@ -1,0 +1,21 @@
+:folio: 0185
+:page: 161
+:book: foundations_of_geometry
+:unit: ch_03/sec_b2, ch_03/sec_b3
+:section: ch_03 (§ 158)
+:title: Page 161 (§ 158)
+:language: en
+:kind: body
+:status: transcribed
+
+comparison will only be unambiguous, if spatial magnitudes and shapes are unaltered by motion in space, if, in other words, shapes do not depend upon absolute position in space. But this axiom can only be true if space is homogeneous and position merely relative. Conversely, if position is assumed to be merely relative, a change of magnitude in motion—involving as it does, the assertion of absolute position—is impossible, and our test of spatial equality is therefore adequate. But position in any form of externality must be purely relative, since externality cannot be an intrinsic property of anything. Our axiom, therefore, is *à priori* in a double sense. It is presupposed in all spatial measurement, and it is a necessary property of any form of externality. A similar double apriority, we shall see, appears in our other necessary axioms.
+
+.. rubric:: II. The Axiom of Dimensions. [#efg_fn163]_
+
+**158.** We have seen, in discussing the axiom of Free Mobility, that all position is relative, that is, a position exists only by virtue of relations [#efg_fn164]_. It follows that, if positions can be defined at all, they must be uniquely and exhaustively defined by some finite number of such relations. If Geometry is to be possible, it must happen that, after enough relations have been given to determine a point uniquely, its relations to any fresh known point are deducible from the relations already given. Hence we obtain, as an *à priori* condition of Geometry, logically indispensable to its existence, the axiom that *Space must have a finite integral number of Dimensions*. For every relation required in the definition of a point constitutes a dimension, and a fraction of a relation is meaningless. The number of relations required must be finite, since an infinite number of dimensions would be practically impossible to determine. If we remember our axiom of Free Mobility,
+
+----
+
+.. [#efg_fn163] This deduction is practically the same as that in Sec. A, but I have stated it here with more special reference to space and to metrical Geometry.
+
+.. [#efg_fn164] The question: "Relations to what?" is a question involving many difficulties. It will be touched on later in this chapter, and answered, as far as possible, in the fourth chapter. For the present, in spite of the glaring circle involved, I shall take the relations as relations to other positions.

@@ -1,0 +1,8 @@
+:folio: 0135
+:page: 111
+:kind: body
+
+Folio 0135 Notes (p. 111)
+=========================
+
+Verbatim first-edition transcription of printed page 111 (Cambridge University Press, 1897; Harvard College Library scan ``0135.png``, Internet Archive leaf ``n134``), aligned to unit ``ch_02/sec_06_delboeuf`` (§ 99). Carries authorial footnote(s): [111].

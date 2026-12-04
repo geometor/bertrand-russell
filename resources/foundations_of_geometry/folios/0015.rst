@@ -1,0 +1,35 @@
+:folio: 0015
+:page: vii
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. vii)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. vii)
+
+**INTRODUCTION.**
+
+**OUR PROBLEM DEFINED BY ITS RELATIONS TO LOGIC, PSYCHOLOGY AND MATHEMATICS.**
+
+
+* **1.** The problem first received a modern form through Kant, who connected the à priori with the subjective — p. 1
+* **2.** A mental state is subjective, for Psychology, when its immediate cause does not lie in the outer world — p. 2
+* **3.** A piece of knowledge is à priori, for Epistemology, when without it knowledge would be impossible — p. 2
+* **4.** The subjective and the à priori belong respectively to Psychology and to Epistemology. The latter alone will be investigated in this essay — p. 3
+* **5.** My test of the à priori will be purely logical: what knowledge is necessary for experience? — p. 3
+* **6.** But since the necessary is hypothetical, we must include, in the à priori, the ground of necessity — p. 4
+* **7.** This may be the essential postulate of our science, or the element, in the subject-matter, which is necessary to experience; — p. 4
+* **8.** Which, however, are both at bottom the same ground — p. 5
+* **9.** Forecast of the work — p. 5
+
+**CHAPTER I.**
+
+**A SHORT HISTORY OF METAGEOMETRY.**
+
+
+* **10.** Metageometry began by rejecting the axiom of parallels — p. 7
+* **11.** Its history may be divided into three periods: the synthetic, the metrical and the projective — p. 7
+* **12.** The first period was inaugurated by Gauss, — p. 10

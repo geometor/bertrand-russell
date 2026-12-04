@@ -1,0 +1,8 @@
+:folio: 0042
+:page: 18
+:kind: body
+
+Folio 0042 Notes (p. 18)
+========================
+
+Verbatim first-edition transcription of printed page 18 (Cambridge University Press, 1897; Harvard College Library scan ``0042.png``, Internet Archive leaf ``n41``), aligned to unit ``ch_01/sec_02`` (p. 18). Carries authorial footnote(s): [22], [23], [24].

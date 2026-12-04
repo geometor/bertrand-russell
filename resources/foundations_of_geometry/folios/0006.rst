@@ -1,0 +1,11 @@
+:folio: 0006
+:page: blank
+:book: foundations_of_geometry
+:unit: 
+:section: blank
+:title: Front blank endpaper (recto)
+:language: en
+:kind: blank
+:status: blank
+
+*Front blank endpaper (recto) — intentionally blank in the 1897 Harvard College Library scan.*

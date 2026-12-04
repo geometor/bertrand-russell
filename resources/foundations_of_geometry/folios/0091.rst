@@ -1,0 +1,17 @@
+:folio: 0091
+:page: 67
+:book: foundations_of_geometry
+:unit: ch_02/sec_01_kant
+:section: ch_02 (§ 64)
+:title: Page 67 (§ 64)
+:language: en
+:kind: body
+:status: transcribed
+
+are relations between points, and it is for this reason that superposition is essential to space-measurement. There is no inherent quality in a single point, as there is in a single colour, by which it can be quantitatively distinguished from another. Thus the conception of a manifold, as defined by Riemann, either does not include colours, or does not involve superposition as the only means of measurement. From this dilemma there is no escape.
+
+**64.** But if "measurement *consists* in a superposition of the magnitudes compared" (p. 256), does it not follow immediately that measurement is logically possible *only* where such superposition leaves the magnitudes unchanged? And therefore that measurement, as above defined, involves, as an *à priori* condition, that magnitudes are unchanged by motion? This consequence is not drawn by Riemann; indeed he proceeds immediately (pp. 256–7) to consider what he calls a general portion of the doctrine of magnitude (*Grössenlehre*), independent of measurement. But how is any doctrine of magnitude possible, in which the magnitudes cannot be measured? The reason of the confusion is, that Riemann's definition of measurement is applicable to no single manifold except space, since it depends on the noteworthy property that what we measure in Geometry is not points, but relations between points, and the latter, though not the former, may of course be unaltered by motion. Let us try, in illustration, to apply Riemann's definition of measurement to colours. We must remember that motion, in dealing with the colour manifold, means—not motion in space but—motion in the colour manifold itself. Now since every point of the colour manifold is completely determined by three magnitudes, which are given in fact, and cannot be arbitrarily chosen, it is plain that measurement by superposition—involving, as it does, motion, and therefore change in these determining magnitudes—is totally out of the question. The superposition of one colour on another, as a means of measurement, is sheer nonsense. And yet measurement is possible in the colour-manifold, by means of Helmholtz's law of mixture (*Mischungsgesetz*); but the measurement is of every separate element, not of the relations between elements, and is thus radically different from space-measurement [#efg_fn81]_. The elements are not, like points in space, qualitatively
+
+----
+
+.. [#efg_fn81] I do not mean that measurement of colours is effected without reference to their relations, since all measurement is essentially comparison. But in colours, it is the elements which are compared, while in space, it is the relations between elements.

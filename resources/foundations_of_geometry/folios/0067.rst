@@ -1,0 +1,17 @@
+:folio: 0067
+:page: 43
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 43)
+:title: Page 43 (p. 43)
+:language: en
+:kind: body
+:status: transcribed
+
+But for our present purpose, we may confine ourselves to imaginary points. If these are found to have a merely technical import, and to be destitute of any philosophical meaning, then the same will hold of any collection of imaginary points, *i.e.* of any imaginary curve or surface.
+
+That the notion of imaginary points is of supreme importance in Geometry, will be seen by any one who reflects that the circular points are imaginary, and that the reduction of metrical to projective Geometry, which is one of Cayley's greatest achievements, depends on these points. But to discuss adequately their philosophical import is difficult to me, since I am unacquainted with any satisfactory philosophy of imaginaries in pure Algebra. I will therefore adopt the most favourable hypothesis, and assume that no objection can be successfully urged against this use. Even on this hypothesis, I think, no case can be made out for imaginary points in Geometry.
+
+In the first place, we must exclude, from the imaginary points considered, those whose coordinates are only imaginary with certain special systems of coordinates. For example, if one of a point's coordinates be the tangent from it to a sphere, this coordinate will be imaginary for any point inside the sphere, and yet the point is perfectly real. A point, then, is only to be called imaginary, when, whatever real system of coordinates we adopt, one or more of the quantities expressing these coordinates remains imaginary. For this purpose, it is mathematically sufficient to suppose our coordinates Cartesian—a point whose Cartesian coordinates are imaginary, is a true imaginary point in the above sense.
+
+To discuss the meaning of such a point, it is necessary to consider briefly the fundamental nature of the correspondence between a point and its coordinates. Assuming that elementary Geometry has proved—what I think it does satisfactorily prove—that spatial relations are susceptible of quantitative measurement, then a given point will have, with a suitable system of coordinates, in a space of *n* dimensions, *n* quantitative relations to the fixed spatial figure forming the axes of coordinates, and these *n* quantitative relations will, under certain reservations, be unique—*i.e.*, no other point will have the same

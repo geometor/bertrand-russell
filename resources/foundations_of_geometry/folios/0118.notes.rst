@@ -1,0 +1,8 @@
+:folio: 0118
+:page: 94
+:kind: body
+
+Folio 0118 Notes (p. 94)
+========================
+
+Verbatim first-edition transcription of printed page 94 (Cambridge University Press, 1897; Harvard College Library scan ``0118.png``, Internet Archive leaf ``n117``), aligned to unit ``ch_02/sec_04_erdmann`` (p. 94).

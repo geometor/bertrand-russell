@@ -1,0 +1,46 @@
+:folio: 0021
+:page: xiii
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: Table of Contents
+:title: Table of Contents (p. xiii)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+.. rubric:: TABLE OF CONTENTS (p. xiii)
+
+* **123.** And are required for qualitative spatial comparison, — p. 132
+* **124.** Which involves the homogeneity, relativity and passivity of space — p. 133
+* **125.** The conception of a form of externality, — p. 134
+* **126.** Being a creature of the intellect, can be dealt with by pure mathematics — p. 134
+* **127.** The resulting doctrine of extension will be, for the moment, hypothetical — p. 135
+* **128.** But is rendered assertorical by the necessity, for experience, of some form of externality — p. 136
+* **129.** Any such form must be relational — p. 136
+* **130.** And homogeneous — p. 137
+* **131.** And the relations constituting it must appear infinitely divisible — p. 137
+* **132.** It must have a finite integral number of dimensions, — p. 139
+* **133.** Owing to its passivity and homogeneity — p. 140
+* **134.** And to the systematic unity of the world — p. 140
+* **135.** A one-dimensional form alone would not suffice for experience — p. 141
+* **136.** Since its elements would be immovably fixed in a series — p. 142
+* **137.** Two positions have a relation independent of other positions, — p. 143
+* **138.** Since positions are wholly defined by mutually independent relations — p. 143
+* **139.** Hence projective Geometry is wholly à priori, — p. 146
+* **140.** Though metrical Geometry contains an empirical element — p. 146
+
+**Section B. the axioms of metrical geometry.**
+
+
+* **141.** Metrical Geometry is distinct from projective, but has the same fundamental postulate — p. 147
+* **142.** It introduces the new idea of motion, and has three à priori axioms — p. 148
+
+**I. The Axiom of Free Mobility.**
+
+
+* **143.** Measurement requires a criterion of spatial equality — p. 149
+* **144.** Which is given by superposition, and involves the axiom of Free Mobility — p. 150
+* **145.** The denial of this axiom involves an action of empty space on things — p. 151
+* **146.** There is a mathematically possible alternative to the axiom, — p. 152
+* **147.** Which, however, is logically and philosophically untenable — p. 153
+* **148.** Though Free Mobility is à priori, actual measurement is empirical — p. 154

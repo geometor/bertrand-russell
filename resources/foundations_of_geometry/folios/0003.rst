@@ -1,0 +1,13 @@
+:folio: 0003
+:page: bookplate
+:book: foundations_of_geometry
+:unit: 
+:section: archive_boilerplate
+:title: Harvard College Library Bookplate (Farrar Fund)
+:language: en
+:kind: archive_boilerplate
+:status: archive_boilerplate
+
+.. rubric:: Archive Bookplate
+
+Harvard College Library bookplate: *From the Farrar Fund — The bequest of Mrs. Eliza Farrar in memory of her husband, John Farrar, Hollis Professor of Mathematics, Astronomy and Natural Philosophy, 1807–1836.* Manuscript shelfmark at top: ``Math 5038.97 A``.

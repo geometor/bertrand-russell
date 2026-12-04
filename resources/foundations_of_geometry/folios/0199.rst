@@ -1,0 +1,13 @@
+:folio: 0199
+:page: 175
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 177)
+:title: Page 175 (§ 177)
+:language: en
+:kind: body
+:status: transcribed
+
+our coordinates in any of the ordinary ways, as the distances from three planes, lines, points, spheres, or what not. Polar coordinates are impossible, since,—waiving the straightness of the radius vector—the length of the radius vector becomes unmeaning. Triangular coordinates involve not only angles, which must in the limit be rectilinear, but straight lines, or at any rate some well-defined curves. Now curves can only be metrically defined in two ways: *Either* by relation to the straight line, as, *e.g.*, by the curvature at any point, *or* by purely analytical equations, which presuppose an intelligible system of metrical coordinates. What methods remain for assigning these arbitrary values to different points? Nay, how are we to get any estimate of the difference—to avoid the more special notion of distance—between two points? The very notion of a point has become illusory. When we have a coordinate system, we may define a point by its three coordinates; in the absence of such a system, we may define the notion of point *in general* as the intersection of three surfaces or of two curves. Here we take surfaces and curves as notions which intuition makes plain, but if we wish them to give us a precise numerical definition of *particular* points, we must specify the kind of surface or curve to be used. Now this, as we have seen, is only possible when we presuppose either the straight line, or a coordinate system. It follows that every coordinate system presupposes the straight line, and is logically impossible without it.
+
+**177.** The above three axioms, we have seen, are *à priori* necessary to metrical Geometry. No others can be necessary, since metrical systems, logically as unassailable as Euclid's, and dealing with spaces equally homogeneous and equally relational, have been constructed by the metageometers, without the help of any other axioms. The remaining axioms of Euclidean Geometry—the axiom of parallels, the axiom that the number of dimensions is three, and Euclid's form of the axiom of the straight line (two straight lines cannot enclose a space)—are not essential to the possibility of metrical Geometry, *i.e.*, are not deducible from the fact that a science of spatial magnitudes is possible. They are rather to be regarded as empirical laws, obtained, like the empirical laws of other

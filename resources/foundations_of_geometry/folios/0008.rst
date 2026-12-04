@@ -1,0 +1,25 @@
+:folio: 0008
+:page: iii
+:book: foundations_of_geometry
+:unit: frontmatter
+:section: frontmatter
+:title: Title Page (1897)
+:language: en
+:kind: frontmatter
+:status: transcribed
+
+AN ESSAY ON THE FOUNDATIONS OF GEOMETRY
+=======================================
+
+| **AN ESSAY**
+| ON THE
+| **FOUNDATIONS OF GEOMETRY**
+|
+| BY
+| **BERTRAND A. W. RUSSELL, M.A.**
+| FELLOW OF TRINITY COLLEGE, CAMBRIDGE.
+|
+| **CAMBRIDGE:**
+| **AT THE UNIVERSITY PRESS.**
+| **1897**
+| *[All Rights reserved.]*

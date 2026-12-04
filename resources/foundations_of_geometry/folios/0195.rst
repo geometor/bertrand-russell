@@ -1,0 +1,19 @@
+:folio: 0195
+:page: 171
+:book: foundations_of_geometry
+:unit: ch_03/sec_b4
+:section: ch_03 (§ 173)
+:title: Page 171 (§ 173)
+:language: en
+:kind: body
+:status: transcribed
+
+"Just as, in the field of quantity, the relation between two numbers is another number, so in the field of space the relations are facts of the same order with the facts they relate.... When we speak of the relation of direction of two points towards each other, we mean simply the sensation of the line that joins the two points together. *The line is the relation....* The relation of position between the top and bottom points of a vertical line is that line, and nothing else."
+
+If I had been willing to use this doctrine at the beginning, I might have avoided all discussion. A unique relation between two points *must* in this case, involve a unique line between them. But it seemed better to avoid a doctrine not universally accepted, the more so as I was approaching the question from the logical, not the psychological, side. After disposing of the objections, however, it is interesting to find this confirmation of the above theory from so different a standpoint. Indeed, I believe James's doctrine could be proved to be a logical necessity, as well as a psychological fact. For what sort of thing can a spatial relation between two distinct points be? It must be something spatial, and it must, since points are wholly constituted by their relations, be something at least as real and tangible as the points it relates. There seems nothing which can satisfy these requirements, except a line joining them. Hence, once more, a unique relation must involve a unique line. That is, linear magnitude is logically impossible, unless space allows of curves uniquely determined by any two of their points.
+
+**173.** (3) But farther, the existence of curves uniquely determined by two points can be deduced from the nature of any form of externality [#efg_fn176]_. For we saw, in discussing Free Mobility, that this axiom, together with homogeneity and the relativity of position, can be so deduced, and we saw in the beginning of our discussion on distance, that the existence of a unique relation between two points could be deduced from the homogeneity of space. Since position is relative, we may say, any two points must have *some* relation to each other: since
+
+----
+
+.. [#efg_fn176] This step in the argument has been put very briefly, since it is a mere repetition of the corresponding argument in Section A, and is inserted here only for the sake of logical completeness. See :ref:`§ 137 ff. <efg-137>`

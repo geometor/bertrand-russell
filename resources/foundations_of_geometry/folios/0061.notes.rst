@@ -1,0 +1,8 @@
+:folio: 0061
+:page: 37
+:kind: body
+
+Folio 0061 Notes (p. 37)
+========================
+
+Verbatim first-edition transcription of printed page 37 (Cambridge University Press, 1897; Harvard College Library scan ``0061.png``, Internet Archive leaf ``n60``), aligned to unit ``ch_01/sec_03`` (p. 37).

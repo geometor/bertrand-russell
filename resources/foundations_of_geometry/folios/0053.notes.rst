@@ -1,0 +1,8 @@
+:folio: 0053
+:page: 29
+:kind: body
+
+Folio 0053 Notes (p. 29)
+========================
+
+Verbatim first-edition transcription of printed page 29 (Cambridge University Press, 1897; Harvard College Library scan ``0053.png``, Internet Archive leaf ``n52``), aligned to unit ``ch_01/sec_03`` (§ 32). Carries authorial footnote(s): [38], [39], [40], [41].

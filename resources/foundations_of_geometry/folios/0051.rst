@@ -1,0 +1,23 @@
+:folio: 0051
+:page: 27
+:book: foundations_of_geometry
+:unit: ch_01/sec_02, ch_01/sec_03
+:section: ch_01 (§§ 29–30)
+:title: Page 27 (§§ 29–30)
+:language: en
+:kind: body
+:status: transcribed
+
+get alternative Geometries on one and the same plane. The bearing of these remarks will appear more fully when we come to consider Cayley and Klein.
+
+**29.** The value of Beltrami's Saggio, in his own eyes, lies in the intelligible Euclidean sense which it gives to Lobatchewsky's planimetry: the corresponding system of Solid Geometry, since it has no meaning for Euclidean space, is barely mentioned in this work. In a second paper [#efg_fn37]_, however, almost contemporaneous with the first, he proceeds to consider the general theory of *n*-dimensional manifolds of constant negative curvature. This paper is greatly influenced by Riemann's dissertation; it begins with the formula for the linear element, and proves from this first, that Congruence holds for such spaces, and next, that they have, according to Riemann's definition, a constant negative measure of curvature. (It is instructive to observe, that both in this and in the former Essay, great stress is laid on the necessity of the Axiom of Congruence.)
+
+This work has less philosophical interest than the former, since it does little more than repeat, in a general form, the results which the Saggio had obtained for two dimensions—results which sink, when extended to *n* dimensions, to the level of mere mathematical constructions. Nevertheless, the paper is important, both as a restoration of negative curvature, which had been overlooked by Helmholtz, and as an analytical treatment of Lobatchewsky's results—a treatment which, together with the Saggio, at last restored to them the prominence they deserved.
+
+.. rubric:: Third Period.
+
+**30.** The third period differs radically, alike in its methods and aims, and in the underlying philosophical ideas, from the period which it replaced. Whereas everything, in the second period, turned on measurement, with its apparatus of Congruence, Free Mobility, Rigid Bodies, and the rest, these vanish completely in the third period, which, swinging to the opposite extreme, regards quantity as a perfectly irrelevant
+
+----
+
+.. [#efg_fn37] *"Teoria fondamentale degli spazii di curvatura costanta," Annali di Matematica*, II. Vol. 2, 1868–9. Also translated by J. Hoüel, *loc. cit.*

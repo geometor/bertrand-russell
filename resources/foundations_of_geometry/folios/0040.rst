@@ -1,0 +1,15 @@
+:folio: 0040
+:page: 16
+:book: foundations_of_geometry
+:unit: ch_01/sec_02
+:section: ch_01 (§ 20)
+:title: Page 16 (§ 20)
+:language: en
+:kind: body
+:status: transcribed
+
+To the absence of this conception Riemann attributes the "obscurity" which, on the subject of the axioms, "lasted from Euclid to Legendre" (p. 254). And Riemann certainly has succeeded, from an algebraic point of view, in exhibiting, far more clearly than any of his predecessors, the axioms which distinguish spatial quantity from other quantities with which mathematics is conversant. But by the assumption, from the start, that space can be regarded as a quantity, he has been led to state the problem as: What sort of magnitude is space? rather than: What must space be in order that we may be able to regard it as a magnitude at all? He does not realise, either—indeed in his day there were few who realized—that an elaborate Geometry is possible which does not deal with space as a quantity at all. His definition of space as a species of manifold, therefore, though for analytical purposes it defines, most satisfactorily, the nature of spatial magnitudes, leaves obscure the true ground for this nature, which lies in the nature of space as a system of relations, and is anterior to the possibility of regarding it as a system of magnitudes at all.
+
+But to proceed with the mathematical development of Riemann's ideas. We have seen that he declared measurement to consist in a superposition of the magnitudes to be compared. But in order that this may be a possible means of determining magnitudes, he continues, these magnitudes must be independent of their position in the manifold (p. 259). This can occur, he says, in several ways, as the simplest of which, he assumes that the lengths of lines are independent of their position. One would be glad to know what other ways are possible: for my part, I am unable to imagine any other hypothesis on which magnitude would be independent of place. Setting this aside, however, the problem, owing to the fact that measurement consists in superposition, becomes identical with the determination of the most general manifold in which magnitudes are independent of place. This brings us to Riemann's other fundamental conception, which seems to me even more fruitful than that of a manifold.
+
+**20.** (2) *Measure of curvature.* This conception is due to Gauss, but was applied by him only to surfaces; the novelty in Riemann's dissertation was its extension to a manifold of *n*

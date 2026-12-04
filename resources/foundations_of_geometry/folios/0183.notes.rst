@@ -1,0 +1,8 @@
+:folio: 0183
+:page: 159
+:kind: body
+
+Folio 0183 Notes (p. 159)
+=========================
+
+Verbatim first-edition transcription of printed page 159 (Cambridge University Press, 1897; Harvard College Library scan ``0183.png``, Internet Archive leaf ``n182``), aligned to unit ``ch_03/sec_b2`` (§§ 154–155). Carries authorial footnote(s): [161].

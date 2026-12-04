@@ -1,0 +1,31 @@
+:folio: 0064
+:page: 40
+:book: foundations_of_geometry
+:unit: ch_01/sec_03
+:section: ch_01 (p. 40)
+:title: Page 40 (p. 40)
+:language: en
+:kind: body
+:status: transcribed
+
+Newcomb (Crelle's Journal, Vol. 83). Now in the first place Newcomb has not proved that his postulates are self-consistent; he has only failed to prove that they are contradictory [#efg_fn57]_. This would leave elliptic space in the same position in which Lobatchewsky and Bolyai left hyperbolic space. But further there seems to be, at first sight, in *two*-dimensional elliptic space, a positive contradiction. To explain this, however, some account of the peculiarities of the elliptic plane will be necessary.
+
+The elliptic plane, regarded as a figure in three-dimensional elliptic space, is what is called a double surface [#efg_fn58]_, *i.e.* as Newcomb says (*loc. cit.* p. 298): "The two sides of a complete plane are not distinct, as in a Euclidean surface.... If ... a being should travel to distance 2\ *D*, he would, on his return, find himself on the opposite surface to that on which he started, and would have to repeat his journey in order to return to his original position without leaving the surface." Now if we imagine a
+
+----
+
+.. [#efg_fn57] Newcomb says (*loc. cit.* p. 293): "The system here set forth is founded on the following three postulates.
+
+   "1. I assume that space is triply extended, unbounded, without properties dependent either on position or direction, and possessing such planeness in its smallest parts that both the postulates of the Euclidean Geometry, and our common conceptions of the relations of the parts of space are true for every indefinitely small region in space.
+
+   "2. I assume that this space is affected with such curvature that a right line shall always return into itself at the end of a finite and real distance 2\ *D* without losing, in any part of its course, that symmetry with respect to space on all sides of it which constitutes the fundamental property of our conception of it.
+
+   "3. I assume that if two right lines emanate from the same point, making the indefinitely small angle *a* with each other, their distance apart at the distance *r* from the point of intersection will be given by the equation
+
+   *s* = :math:`\frac{2aD}{\pi}` sin :math:`\frac{r\pi}{2D}` .
+
+   The right line thus has this property in common with the Euclidean right line that two such lines intersect only in a single point. It may be that the number of points in which two such lines can intersect admit of being determined from the laws of curvature, but not being able so to determine it, I assume as a postulate the fundamental property of the Euclidean right line."
+
+   It is plain that in the absence of the determination spoken of, the possibility of elliptic space is not established. It may be possible, for example, to prove that, in a space where there is a maximum to distance, there must be an infinite number of straight lines joining two points of maximum distance. In this event, elliptic space would become impossible.
+
+.. [#efg_fn58] For an elucidation of this term, see Klein, *Nicht-Euklid*, I. p. 99 ff.

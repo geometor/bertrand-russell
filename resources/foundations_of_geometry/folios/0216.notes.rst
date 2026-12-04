@@ -1,0 +1,8 @@
+:folio: 0216
+:page: 192
+:kind: body
+
+Folio 0216 Notes (p. 192)
+=========================
+
+Verbatim first-edition transcription of printed page 192 (Cambridge University Press, 1897; Harvard College Library scan ``0216.png``, Internet Archive leaf ``n215``), aligned to unit ``ch_04/sec_02`` (§ 200). Carries authorial footnote(s): [194].

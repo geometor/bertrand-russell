@@ -1,0 +1,19 @@
+:folio: 0168
+:page: 144
+:book: foundations_of_geometry
+:unit: ch_03/sec_a4
+:section: ch_03 (p. 144)
+:title: Page 144 (p. 144)
+:language: en
+:kind: body
+:status: transcribed
+
+*B*, *C* were necessary, and gave rise to the relation *abc* between the three. Then there would remain no means of defining the different pairs *BC*, *CA*, *AB*, since the only relation defining them would be one common to all three pairs. Nothing would be gained, in this case, by reference to fresh points, for it follows, from the homogeneity and passivity of the form, that these fresh points could not affect the internal relations of our triad, which relations, if they can give definiteness at all, must give it without the aid of external reference. Two positions must, therefore, if definition is to be possible, have some relation which they by themselves suffice to define. Precisely the same argument applies to three positions, or to four; the argument loses its scope only when we have exhausted the dimensions of the form considered. Thus, in three dimensions, five positions have no fresh relation, not deducible from those already known, for by the definition of dimensions, all the relations involved can be deduced from those of the fourth point to the first three, together with those of the fifth to the first three.
+
+We may give the argument a more concrete, and perhaps a more convincing shape, by considering the matter arranged in our form. If two things are mutually external, they must since they belong to the same world, have some relation of externality; there is, therefore, a relation of externality between two things. But since our form is homogeneous, the same relation of externality may subsist in other parts of the form, *i.e.* while the two things considered alter their relations of externality to other things. The relation of externality between two things is, therefore, independent of other things. Hence, when we return to the abstract language of the form, two positions have a relation determined by those two positions alone, and independent of other positions.
+
+Precisely the same argument applies to the relations of three positions, and in each case the relation must appear in the form as not a mere inference from the positions it relates. For relations, as we have seen, actually constitute a form of externality, and are not mere inferences from terms, which are nowhere to be found in the form [#efg_fn144]_.
+
+----
+
+.. [#efg_fn144] Geometrically, the axiom of the plane is, not that three points determine a figure at all, which follows from the axiom of the straight line, but that the
