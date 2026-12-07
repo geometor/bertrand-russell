@@ -5,15 +5,15 @@
 :folio: 0217
 :folios: 0217, 0218, 0219, 0220, 0221, 0222, 0223
 :page: 193
-:title: Contradictions of Empty Space vs. Real Spatial Order
+:title: Philosophical Consequences (§§ 201–208)
 :excerpt: Analyzes the contradictions inherent in empty space versus real spatial order, pointing toward matter and dynamics to resolve purely geometrical antinomies.
 
 .. _efg-ch_04-sec_03-en:
 
-Contradictions of Empty Space vs. Real Spatial Order
-====================================================
+Philosophical Consequences (§§ 201–208)
+=======================================
 
-.. rubric:: Chapter IV: Philosophical Consequences — Space vs. Matter (§§ 201–208, pp. 193–199)
+.. rubric:: Chapter IV: Philosophical Consequences (pp. 193–199)
 
 .. _efg-201:
 

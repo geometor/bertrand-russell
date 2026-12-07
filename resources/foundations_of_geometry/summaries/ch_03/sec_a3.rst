@@ -5,8 +5,10 @@
 
 .. _efg-ch_03-sec_a3-summary:
 
-Summary — The Principle of Duality and the Antinomy of the Point
-================================================================
+Summary — Section A: The Axioms of Projective Geometry (§§ 115–122)
+===================================================================
+
+.. rubric:: The Principle of Duality and the Antinomy of the Point (§§ 115–122, pp. 127–132)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_03-sec_a3-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_03-sec_a3-notes>`
 

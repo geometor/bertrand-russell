@@ -1,7 +1,7 @@
 :folio: 0117
 :page: 93
 :book: foundations_of_geometry
-:unit: ch_02/sec_04_erdmann
+:unit: ch_02/sec_05_lotze
 :section: ch_02 (§§ 85–86)
 :title: Page 93 (§§ 85–86)
 :language: en

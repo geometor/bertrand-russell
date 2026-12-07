@@ -1,7 +1,7 @@
 :folio: 0097
 :page: 73
 :book: foundations_of_geometry
-:unit: ch_02/sec_02_riemann
+:unit: ch_02/sec_03_helmholtz
 :section: ch_02 (p. 73)
 :title: Page 73 (p. 73)
 :language: en

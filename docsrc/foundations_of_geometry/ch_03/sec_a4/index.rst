@@ -5,15 +5,15 @@
 :folio: 0156
 :folios: 0156, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169, 0170, 0171
 :page: 132
-:title: Transcendental Deduction of the Projective Axioms
+:title: Section A: The Axioms of Projective Geometry (§§ 123–140)
 :excerpt: Deduces the projective axioms transcendentally from the general form of externality required for any experience of mutually external differentiated positions.
 
 .. _efg-ch_03-sec_a4-en:
 
-Transcendental Deduction of the Projective Axioms
-=================================================
+Section A: The Axioms of Projective Geometry (§§ 123–140)
+=========================================================
 
-.. rubric:: Chapter III, Section A — Deduction of the Projective Axioms (§§ 123–140, pp. 132–147)
+.. rubric:: Chapter III, Section A: The Axioms of Projective Geometry (pp. 132–147)
 
 .. _efg-123:
 

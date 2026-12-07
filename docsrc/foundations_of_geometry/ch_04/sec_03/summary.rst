@@ -5,8 +5,10 @@
 
 .. _efg-ch_04-sec_03-summary:
 
-Summary — Contradictions of Empty Space vs. Real Spatial Order
-==============================================================
+Summary — Philosophical Consequences (§§ 201–208)
+=================================================
+
+.. rubric:: Contradictions of Empty Space vs. Real Spatial Order (§§ 201–208, pp. 193–199)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_04-sec_03-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_04-sec_03-notes>`
 

@@ -5,7 +5,7 @@
 :folio: 0031
 :folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037
 :page: 7
-:title: First Period: The Synthetic Period
+:title: First Period
 :excerpt: Traces the synthetic first period of Lobatchewsky, Bolyai, and Gauss, showing how negating Euclid's parallel postulate generates consistent hyperbolic geometry.
 
 .. _efg-ch-01-metageometry:
@@ -14,10 +14,10 @@
 .. _efg-ch-01-en:
 .. _efg-ch_01-sec_01-en:
 
-First Period: The Synthetic Period
-==================================
+First Period
+============
 
-.. rubric:: A Short History of Metageometry — Gauss, Lobachevsky, Bolyai (§§ 10–15, pp. 7–13)
+.. rubric:: Chapter I: A Short History of Metageometry (§§ 10–15, pp. 7–13)
 
 .. _efg-10:
 

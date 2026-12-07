@@ -5,15 +5,15 @@
 :folio: 0074
 :folios: 0074, 0075, 0076, 0077
 :page: 50
-:title: Philosophical Outcome: The Indispensable Axioms of Geometry
+:title: A Short History of Metageometry (§§ 46–50)
 :excerpt: Synthesizes the philosophical outcome of metageometry: free mobility, finite dimensionality, and unique straight-line determination survive as general spatial axioms.
 
 .. _efg-ch_01-sec_04-en:
 
-Philosophical Outcome: The Indispensable Axioms of Geometry
-===========================================================
+A Short History of Metageometry (§§ 46–50)
+==========================================
 
-.. rubric:: A Short History of Metageometry — Essential Axioms (§§ 46–50, pp. 50–53)
+.. rubric:: Chapter I: A Short History of Metageometry (pp. 50–53)
 
 .. _efg-46:
 

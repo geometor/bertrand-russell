@@ -9,7 +9,7 @@
 The Principles of Mathematics — Sources & Build
 ===============================================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read The Principles of Mathematics </principles_of_mathematics/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read The Principles of Mathematics </principles_of_mathematics/index>`
 
 The Journey
 -----------
@@ -22,13 +22,11 @@ Semantic Assembly & Graphics
 * **Parallel Track Assembly** — Primary witness texts and English translations are organized into folder-per-unit codex nodes (EN · Summary · Notes) via ``photon-platform/publish``, keeping primary translations separate from summaries and notes.
 * **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
 
-.. include:: _stats.rst.inc
-
 Specimen Pages
 --------------
 
-* :doc:`Pure Mathematics as Formal Implication (p implies q) </principles_of_mathematics/ch_01/sec_01/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Logical Constants, Variables, and Relation to Pure Logic </principles_of_mathematics/ch_01/sec_02/index>` — Synchronized parallel reading unit.
+* :doc:`Definition of Pure Mathematics (§§ 1–5) </principles_of_mathematics/ch_01/sec_01/index>` — Opening unit of the compiled Book Codex.
+* :doc:`Metrical Geometry (§§ 388–391) </principles_of_mathematics/ch_47/sec_01/index>` — Russell's critique of Euclid ``I.1`` and superposition in ``I.4``.
 
 Witnesses & Apparatus
 ---------------------

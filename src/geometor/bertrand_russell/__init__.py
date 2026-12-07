@@ -17,7 +17,7 @@ from geometor.bertrand_russell.concordance import (
 )
 from geometor.bertrand_russell.diagrams import generate_all_diagrams, write_folio_svgs
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 
 __all__ = [
     "ConcordanceEntry",

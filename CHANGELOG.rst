@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Structural Parity**: Verified all 26 units of *An Essay on the Foundations of Geometry* (1897) directly against the 300-DPI Harvard/IA scans (``0013``–``0223``) and all 17 units of *The Principles of Mathematics* (1903) against the 1903 TOC/witness, realigning Chapter II philosopher boundaries (``Kant`` §§ 51–59, ``Riemann`` §§ 60–65, ``Helmholtz`` §§ 66–73, ``Erdmann`` §§ 74–84, ``Lotze`` §§ 85–97, ``Delbœuf`` §§ 98–101) and moving ``§ 143`` under its printed heading ``I. The Axiom of Free Mobility``, fixing the Preface dedication excerpt (John McTaggart Ellis McTaggart), restoring Russell's authentic 1897 and 1903 chapter/section headings verbatim, and moving editorial synopses cleanly into ``:excerpt:`` cards and ``.. rubric::`` headers inside ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/bertrand_russell/assemble.py`` to use shared ``render_provenance_colophon`` across all 43 unit ``notes.rst`` files of both books, preserved clean ``docsrc/sources/`` without ``_stats.rst.inc``, removed ``:math:`` from summary headings, and added ``tests/test_title_parity.py``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (758/758 badges resolved), ``pytest`` (12 passed), ``ruff`` (``0`` issues), title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.0 (2026-12-04)
 ------------------
 

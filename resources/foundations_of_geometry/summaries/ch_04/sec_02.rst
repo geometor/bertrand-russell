@@ -5,8 +5,10 @@
 
 .. _efg-ch_04-sec_02-summary:
 
-Summary — The Antinomy of the Point and Geometrical Order
-=========================================================
+Summary — Philosophical Consequences (§§ 194–200)
+=================================================
+
+.. rubric:: The Antinomy of the Point and Geometrical Order (§§ 194–200, pp. 188–193)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_04-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_04-sec_02-notes>`
 

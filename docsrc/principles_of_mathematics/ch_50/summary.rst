@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter L: The Continuity of Space — Chapter Summary
+:title: Summary — Chapter L: The Continuity of Space
 :layout: book
 
 .. _pom-ch_50-chapter-summary:
 
-==================================================
+============================================
 Summary — Chapter L: The Continuity of Space
-==================================================
+============================================
 
 .. rubric:: Part VI — Space (§§ 416–422, pp. 437–444)
 

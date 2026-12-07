@@ -5,8 +5,10 @@
 .. _pom-ch-51-summary:
 .. _pom-ch_51-sec_01-summary:
 
-Summary — Logical Arguments Against Points and Vindication of Absolute Position
-===============================================================================
+Summary — Logical Arguments Against Points (§§ 423–431)
+=======================================================
+
+.. rubric:: Logical Arguments Against Points and Vindication of Absolute Position (§§ 423–431, pp. 445–453)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_51-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_51-sec_01-notes>`
 

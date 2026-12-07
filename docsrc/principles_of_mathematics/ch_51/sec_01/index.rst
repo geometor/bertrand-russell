@@ -5,7 +5,7 @@
 :folio: §423
 :folios: §423, §424, §425, §426, §427, §428, §429, §430, §431
 :page: 445
-:title: Logical Arguments Against Points and Vindication of Absolute Position
+:title: Logical Arguments Against Points (§§ 423–431)
 :excerpt: Refutes relationalist reductions of space and vindicates absolute spatial points as genuine logical individuals needed for exact geometrical order.
 
 .. _pom-ch-51-points:
@@ -14,10 +14,10 @@
 .. _pom-ch-51-en:
 .. _pom-ch_51-sec_01-en:
 
-Logical Arguments Against Points and Vindication of Absolute Position
-=====================================================================
+Logical Arguments Against Points (§§ 423–431)
+=============================================
 
-.. rubric:: Logical Arguments Against Points (§§ 423–431, pp. 445–453)
+.. rubric:: Part VI: Space — Chapter LI (pp. 445–453)
 
 .. _pom-423:
 

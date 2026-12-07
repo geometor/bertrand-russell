@@ -1,7 +1,7 @@
 :folio: 0089
 :page: 65
 :book: foundations_of_geometry
-:unit: ch_02/sec_01_kant
+:unit: ch_02/sec_02_riemann
 :section: ch_02 (§ 62)
 :title: Page 65 (§ 62)
 :language: en

@@ -2,13 +2,13 @@
 :type: chapter
 :order: 1
 :canonical_id: Preface
-:title: Preface (1903)
+:title: Preface
 :excerpt: Sets forth the logicist program of the 1903 Principles of Mathematics, announcing the reduction of all pure mathematics—including geometry—to symbolic logic and relations.
 
 .. _pom-preface-chapter:
 
-Preface (1903)
-==============
+Preface
+=======
 
 .. rubric:: Front Matter (1903 First Edition) · pp. v–ix
 

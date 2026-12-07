@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLVII: Metrical Geometry — Chapter Summary
+:title: Summary — Chapter XLVII: Metrical Geometry
 :layout: book
 
 .. _pom-ch_47-chapter-summary:
 
-================================================
+==========================================
 Summary — Chapter XLVII: Metrical Geometry
-================================================
+==========================================
 
 .. rubric:: Part VI — Space (§§ 388–404, pp. 404–418)
 

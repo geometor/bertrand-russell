@@ -3,8 +3,10 @@
 
 .. _pom-ch_47-sec_03-notes:
 
-Critical Notes — Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
-===============================================================================
+Critical Notes — Metrical Geometry (§§ 400–404)
+===============================================
+
+.. rubric:: Angles as Stretches of Rays, Areas, and the Metrical Hierarchy (§§ 400–404, pp. 414–418)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_47-sec_03-en>` · *Summary:* :ref:`Executive Summary Track <pom-ch_47-sec_03-summary>`
 
@@ -24,3 +26,9 @@ Heath's Commentary on Euclid Book I (C.N. 4 & Prop. 4)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In ``geometor/euclid``, :person:`Sir Thomas L. Heath <heath>` (:cite:`Vol. I, p. 227 & p. 249 <euclid:elements:i-4>`) cites :ref:`PoM p. 405 (§§389–390) <pom-p405>` and Russell's :cite:`1902 *Britannica* article <russell:1902:britannica>` when concluding that Euclid used superposition reluctantly and that modern axiomatics rightly postulates ``I.4`` with Hilbert.
+
+Primary witness: Bertrand Russell, *The Principles of Mathematics*, Vol. I (Cambridge: At the University Press, 1903).
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``§400``–``§404`` (pp. 414–418) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/bertrand-russell/tree/main/resources/bertrand_russell/sources>`_ · `Edit this unit <https://github.com/geometor/bertrand-russell/tree/main/docsrc/principles_of_mathematics/ch_47/sec_03>`_.

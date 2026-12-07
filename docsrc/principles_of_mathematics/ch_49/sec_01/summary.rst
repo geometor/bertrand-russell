@@ -5,8 +5,10 @@
 .. _pom-ch-49-summary:
 .. _pom-ch_49-sec_01-summary:
 
-Summary — Definitions of Various Spaces as Classes of Relations
-===============================================================
+Summary — Definitions of Various Spaces (§§ 412–415)
+====================================================
+
+.. rubric:: Definitions of Various Spaces as Classes of Relations (§§ 412–415, pp. 429–436)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_49-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_49-sec_01-notes>`
 

@@ -5,15 +5,15 @@
 :folio: §367
 :folios: §367, §368, §369, §370, §371, §372, §373
 :page: 386
-:title: Möbius Nets, Projective Order, and Duality
+:title: Projective Geometry (§§ 367–373)
 :excerpt: Constructs Mobius nets, projective order, continuity, and duality strictly as deductive consequences of Pieri's indefinables.
 
 .. _pom-ch_45-sec_02-en:
 
-Möbius Nets, Projective Order, and Duality
-==========================================
+Projective Geometry (§§ 367–373)
+================================
 
-.. rubric:: Projective Geometry (§§ 367–373, pp. 386–392)
+.. rubric:: Part VI: Space — Chapter XLV (pp. 386–392)
 
 .. _pom-367:
 

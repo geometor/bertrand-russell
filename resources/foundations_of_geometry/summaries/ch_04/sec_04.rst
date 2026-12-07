@@ -5,8 +5,10 @@
 
 .. _efg-ch_04-sec_04-summary:
 
-Summary — Conclusion: The Epistemological Outcome
-=================================================
+Summary — Conclusion
+====================
+
+.. rubric:: Conclusion: The Epistemological Outcome (§ 209, pp. 199–201)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_04-sec_04-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_04-sec_04-notes>`
 

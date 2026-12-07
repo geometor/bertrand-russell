@@ -1,12 +1,12 @@
 :type: summary
-:title: The Principles of Mathematics (1903) — Treatise Summary
+:title: Summary — The Principles of Mathematics
 :layout: book
 
 .. _pom-book-summary:
 
-========================================================
-Summary — The Principles of Mathematics (1903, 1st Ed.)
-========================================================
+=======================================
+Summary — The Principles of Mathematics
+=======================================
 
 .. rubric:: Analytical Overview of Preface, Part I Ch. I (§§ 1–10), and Part VI: Space (Chapters XLIV–LII, §§ 351–436)
 

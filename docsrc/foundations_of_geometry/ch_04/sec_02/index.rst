@@ -5,15 +5,15 @@
 :folio: 0212
 :folios: 0212, 0213, 0214, 0215, 0216, 0217
 :page: 188
-:title: The Antinomy of the Point and Geometrical Order
+:title: Philosophical Consequences (§§ 194–200)
 :excerpt: Exposes the antinomy of the point—that points must be both zero-dimensional unextended limits and the constituent elements of extended figures.
 
 .. _efg-ch_04-sec_02-en:
 
-The Antinomy of the Point and Geometrical Order
-===============================================
+Philosophical Consequences (§§ 194–200)
+=======================================
 
-.. rubric:: Chapter IV: Philosophical Consequences — Antinomy of the Point (§§ 194–200, pp. 188–193)
+.. rubric:: Chapter IV: Philosophical Consequences (pp. 188–193)
 
 .. _efg-194:
 

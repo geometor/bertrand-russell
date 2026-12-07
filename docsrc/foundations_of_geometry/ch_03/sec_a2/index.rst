@@ -5,15 +5,15 @@
 :folio: 0146
 :folios: 0146, 0147, 0148, 0149, 0150, 0151
 :page: 122
-:title: Projective Coordinates and the Complete Quadrilateral
+:title: Section A: The Axioms of Projective Geometry (§§ 111–114)
 :excerpt: Constructs pure projective coordinates via von Staudt's complete quadrilateral and harmonic conjugates without invoking any prior concept of length or congruence.
 
 .. _efg-ch_03-sec_a2-en:
 
-Projective Coordinates and the Complete Quadrilateral
-=====================================================
+Section A: The Axioms of Projective Geometry (§§ 111–114)
+=========================================================
 
-.. rubric:: Chapter III, Section A — Complete Quadrilateral Construction (§§ 111–114, pp. 122–126)
+.. rubric:: Chapter III, Section A: The Axioms of Projective Geometry (pp. 122–127)
 
 .. _efg-111:
 

@@ -5,15 +5,15 @@
 :folio: §392
 :folios: §392, §393, §394, §395, §396, §397, §398, §399
 :page: 407
-:title: Axioms of Distance, Stretches, and Magnitude of Divisibility
+:title: Metrical Geometry (§§ 392–399)
 :excerpt: Rebuilds metrical geometry without rigid motion using intrinsic axioms of distance, linear stretches, and magnitude of divisibility.
 
 .. _pom-ch_47-sec_02-en:
 
-Axioms of Distance, Stretches, and Magnitude of Divisibility
-============================================================
+Metrical Geometry (§§ 392–399)
+==============================
 
-.. rubric:: Metrical Geometry (§§ 392–399, pp. 407–414)
+.. rubric:: Part VI: Space — Chapter XLVII (pp. 407–414)
 
 .. _pom-392:
 

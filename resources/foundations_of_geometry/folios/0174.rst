@@ -1,7 +1,7 @@
 :folio: 0174
 :page: 150
 :book: foundations_of_geometry
-:unit: ch_03/sec_b1, ch_03/sec_b2
+:unit: ch_03/sec_b2
 :section: ch_03 (§ 144)
 :title: Page 150 (§ 144)
 :language: en

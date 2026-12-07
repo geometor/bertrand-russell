@@ -5,8 +5,10 @@
 .. _pom-ch-52-summary:
 .. _pom-ch_52-sec_01-summary:
 
-Summary — Refutation of Kant's Theory of Space and Spatial Intuition
-====================================================================
+Summary — Kant's Theory of Space (§§ 432–436)
+=============================================
+
+.. rubric:: Refutation of Kant's Theory of Space and Spatial Intuition (§§ 432–436, pp. 454–461)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_52-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_52-sec_01-notes>`
 

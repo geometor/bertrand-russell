@@ -5,15 +5,15 @@
 :folio: pom-§6
 :folios: pom-§6, pom-§7, pom-§8, pom-§9, pom-§10
 :page: 5
-:title: Logical Constants, Variables, and Relation to Pure Logic
+:title: Definition of Pure Mathematics (§§ 6–10)
 :excerpt: Distinguishes logical constants from free variables and explains why the formal deductive structure of geometry belongs to pure logic rather than spatial intuition.
 
 .. _pom-ch_01-sec_02-en:
 
-Logical Constants, Variables, and Relation to Pure Logic
-========================================================
+Definition of Pure Mathematics (§§ 6–10)
+========================================
 
-.. rubric:: Definition of Pure Mathematics (§§ 6–10, pp. 5–9)
+.. rubric:: Part I: The Indefinables of Mathematics — Chapter I (pp. 5–9)
 
 .. _pom-6:
 

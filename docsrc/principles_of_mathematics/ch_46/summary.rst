@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLVI: Descriptive Geometry — Chapter Summary
+:title: Summary — Chapter XLVI: Descriptive Geometry
 :layout: book
 
 .. _pom-ch_46-chapter-summary:
 
-================================================
+============================================
 Summary — Chapter XLVI: Descriptive Geometry
-================================================
+============================================
 
 .. rubric:: Part VI — Space (§§ 374–387, pp. 393–403)
 

@@ -5,7 +5,7 @@
 :folio: §388
 :folios: §388, §389, §390, §391
 :page: 404
-:title: Critique of Euclid, Superposition, and Rigid Bodies
+:title: Metrical Geometry (§§ 388–391)
 :excerpt: Critiques Euclid's unproved circle intersection in I.1 and rigid-body superposition in I.4 as logically circular, rejecting motion as a foundation for congruence.
 
 .. _pom-ch-47-metrical:
@@ -14,10 +14,10 @@
 .. _pom-ch-47-en:
 .. _pom-ch_47-sec_01-en:
 
-Critique of Euclid, Superposition, and Rigid Bodies
-===================================================
+Metrical Geometry (§§ 388–391)
+==============================
 
-.. rubric:: Metrical Geometry (§§ 388–391, pp. 404–407)
+.. rubric:: Part VI: Space — Chapter XLVII (pp. 404–407)
 
 .. _pom-388:
 

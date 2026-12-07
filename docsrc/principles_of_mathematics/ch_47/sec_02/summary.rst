@@ -3,8 +3,10 @@
 
 .. _pom-ch_47-sec_02-summary:
 
-Summary — Axioms of Distance, Stretches, and Magnitude of Divisibility
-======================================================================
+Summary — Metrical Geometry (§§ 392–399)
+========================================
+
+.. rubric:: Axioms of Distance, Stretches, and Magnitude of Divisibility (§§ 392–399, pp. 407–414)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_47-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_47-sec_02-notes>`
 

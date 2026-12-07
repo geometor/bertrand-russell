@@ -5,15 +5,15 @@
 :folio: 0027
 :folios: 0027, 0028, 0029
 :page: 3
-:title: The Logical Criterion of Necessity and Experience
+:title: Introduction (§§ 5–8)
 :excerpt: Establishes the logical criterion of the a priori as whatever is presupposed by the possibility of spatial measurement and experience.
 
 .. _efg-introduction-sec_02-en:
 
-The Logical Criterion of Necessity and Experience
-=================================================
+Introduction (§§ 5–8)
+=====================
 
-.. rubric:: Introduction: Our Problem Defined (§§ 5–8, pp. 3–5)
+.. rubric:: Our Problem Defined by Its Relations to Logic, Psychology and Mathematics (pp. 3–5)
 
 .. _efg-5:
 

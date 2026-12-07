@@ -7,8 +7,10 @@
 .. _efg-ch-01-summary:
 .. _efg-ch_01-sec_01-summary:
 
-Summary — First Period: The Synthetic Period
-============================================
+Summary — First Period
+======================
+
+.. rubric:: The Synthetic Period — Gauss, Lobatchewsky, and Bolyai (§§ 10–15, pp. 7–13)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_01-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_01-sec_01-notes>`
 
