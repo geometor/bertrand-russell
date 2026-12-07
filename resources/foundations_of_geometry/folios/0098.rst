@@ -1,7 +1,7 @@
 :folio: 0098
 :page: 74
 :book: foundations_of_geometry
-:unit: ch_02/sec_02_riemann
+:unit: ch_02/sec_03_helmholtz
 :section: ch_02 (§ 69)
 :title: Page 74 (§ 69)
 :language: en

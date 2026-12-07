@@ -14,8 +14,7 @@ Assembles 100% of ``docsrc/foundations_of_geometry/`` directly from
     co-located calibrated ``.euclid-graphic`` SVGs, and interactive ``:g:`` wiring)
   - ``summary.rst`` (analytical summary compiled from ``summaries/<ch>/<sec>.rst``)
   - ``notes.rst`` (editorial commentary from ``notes/<ch>/<sec>.rst`` plus deterministic
-    **Archival Folio Provenance** table linking every folio to Internet Archive
-    ``anessayonfounda01russgoog`` and GitHub witness files)
+    **Archival Provenance** colophon rendered via ``render_provenance_colophon``)
 
 Usage::
 
@@ -34,8 +33,9 @@ from typing import Any
 
 try:
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish checkout
@@ -43,16 +43,18 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
     if _publish_src.is_dir() and str(_publish_src) not in sys.path:
         sys.path.insert(0, str(_publish_src))
     from photon_platform.publish.folio_assemble import (
+        FolioRecord,
         audit_edition_structure,
-        emit_repo_stats_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
 EDITION_SLUG = "foundations_of_geometry"
 BOOK_DOCSRC = "foundations_of_geometry"
-GITHUB_BLOB_BASE = (
-    "https://github.com/geometor/bertrand-russell/blob/main/resources/foundations_of_geometry/folios"
-)
+POM_DOCSRC = "principles_of_mathematics"
+GH_ORG = "geometor"
+GH_REPO = "bertrand-russell"
+GH_BRANCH = "main"
 IA_BASE_URL = "https://archive.org/details/anessayonfounda01russgoog"
 
 _FOLIO_META_LINE_RE = re.compile(
@@ -520,55 +522,129 @@ def compile_unit_en_body(
     return body_text.strip()
 
 
-def _render_provenance_table(
+def _render_provenance_colophon(
     folios: list[str],
     folio_map_entries: dict[str, Any],
+    *,
+    repo_root: Path,
+    folios_dir: Path,
+    unit_slug: str,
 ) -> str:
-    """Render deterministic Archival Folio Provenance table for ``notes.rst``."""
-    lines = [
-        "Archival Folio Provenance",
-        "-------------------------",
-        "",
-        (
-            "Primary witness: Bertrand A. W. Russell, *An Essay on the Foundations of Geometry* "
-            "(Cambridge: At the University Press, 1897; Internet Archive "
-            f"`anessayonfounda01russgoog <{IA_BASE_URL}>`__, Harvard College Library, Farrar Fund)."
-        ),
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 12 22 54",
-        "",
-        "   * - Folio",
-        "     - 1897 p.",
-        "     - Internet Archive",
-        "     - GitHub Witness Assets",
-    ]
-    for fid in folios:
-        entry = folio_map_entries.get(fid) or {}
-        page = str(entry.get("page") or "—")
-        leaf = entry.get("leaf")
-        ia_url = str(entry.get("url") or f"{IA_BASE_URL}/page/n{int(fid) - 1}/mode/1up")
-        leaf_label = f"leaf n{leaf}" if leaf is not None else f"scan {fid}"
-        png_url = f"{GITHUB_BLOB_BASE}/{fid}.png"
-        rst_url = f"{GITHUB_BLOB_BASE}/{fid}.rst"
-        notes_url = f"{GITHUB_BLOB_BASE}/{fid}.notes.rst"
-        json_url = f"{GITHUB_BLOB_BASE}/{fid}.json"
-        lines.extend(
-            [
-                f"   * - ``{fid}``",
-                f"     - {page}",
-                f"     - `{leaf_label} <{ia_url}>`__",
-                (
-                    f"     - `Scan (.png) <{png_url}>`__ · "
-                    f"`Transcription (.rst) <{rst_url}>`__ · "
-                    f"`Notes (.notes.rst) <{notes_url}>`__ · "
-                    f"`Manifest (.json) <{json_url}>`__"
-                ),
-            ]
+    """Render compact Archival Provenance colophon for ``notes.rst`` via ``render_provenance_colophon``."""
+    records = [
+        FolioRecord(
+            folio_id=fid,
+            rst_path=folios_dir / f"{fid}.rst",
+            png_path=folios_dir / f"{fid}.png",
+            notes_path=folios_dir / f"{fid}.notes.rst",
+            json_path=folios_dir / f"{fid}.json",
+            page=str((folio_map_entries.get(fid) or {}).get("page") or ""),
         )
-    lines.append("")
-    return "\n".join(lines)
+        for fid in folios
+    ]
+    witness = (
+        "Primary witness: Bertrand A. W. Russell, *An Essay on the Foundations of Geometry* "
+        "(Cambridge: At the University Press, 1897; Internet Archive "
+        f"`anessayonfounda01russgoog <{IA_BASE_URL}>`__, Harvard College Library, Farrar Fund)."
+    )
+    colophon = render_provenance_colophon(
+        records,
+        repo_root=repo_root,
+        gh_org=GH_ORG,
+        gh_repo=GH_REPO,
+        gh_branch=GH_BRANCH,
+        unit_rel_docsrc=f"{BOOK_DOCSRC}/{unit_slug}",
+    )
+    return f"{witness}\n\n{colophon}".strip() + "\n"
+
+
+def _sync_pom_provenance_colophons(
+    repo_root: Path,
+    *,
+    write: bool,
+) -> list[str]:
+    """Ensure every ``principles_of_mathematics`` unit ``notes.rst`` ends with a ``render_provenance_colophon`` block."""
+    pom_dir = repo_root / "docsrc" / POM_DOCSRC
+    pom_src = repo_root / "resources" / "bertrand_russell" / "sources" / "pom_1903_extract.html"
+    pom_toc_path = repo_root / "resources" / "bertrand_russell" / "sources" / "pom_1903_toc.json"
+    if not pom_dir.is_dir() or not pom_src.is_file():
+        return []
+
+    pom_toc: dict[str, Any] = (
+        json.loads(pom_toc_path.read_text(encoding="utf-8")) if pom_toc_path.is_file() else {}
+    )
+    changed: list[str] = []
+    for notes_path in sorted(pom_dir.glob("*/*/notes.rst")):
+        unit_dir = notes_path.parent
+        idx_path = unit_dir / "index.rst"
+        if not idx_path.is_file():
+            continue
+        idx_text = idx_path.read_text(encoding="utf-8")
+        idx_meta, _idx_body = _split_source_meta_and_body(idx_text)
+        raw_folios = [f.strip() for f in (idx_meta.get("folios") or "").split(",") if f.strip()]
+        if not raw_folios and idx_meta.get("folio"):
+            raw_folios = [idx_meta["folio"].strip()]
+
+        records: list[FolioRecord] = []
+        for fid in raw_folios:
+            m_sec = re.search(r"(\d+)$", fid)
+            page = ""
+            if m_sec and m_sec.group(1) in pom_toc:
+                page = str(pom_toc[m_sec.group(1)].get("page") or "")
+            records.append(
+                FolioRecord(
+                    folio_id=fid,
+                    rst_path=pom_src,
+                    png_path=None,
+                    notes_path=None,
+                    json_path=None,
+                    page=page,
+                )
+            )
+        # Ensure multi-page end-page coverage from `.. _pom-p<N>:` anchors when present
+        page_anchors = re.findall(r"^\.\. _pom-p(\d+|[ivxlcdm]+):$", idx_text, flags=re.MULTILINE)
+        if records and not any(r.page for r in records) and page_anchors:
+            if len(page_anchors) == 1:
+                records[0].page = page_anchors[0]
+            else:
+                records.append(
+                    FolioRecord(
+                        folio_id="",
+                        rst_path=pom_src,
+                        png_path=None,
+                        notes_path=None,
+                        json_path=None,
+                        page=page_anchors[-1],
+                    )
+                )
+                records[0].page = page_anchors[0]
+        elif records and page_anchors and page_anchors[-1].isdigit():
+            last_pg = page_anchors[-1]
+            if records[-1].page and int(last_pg) > int(records[-1].page):
+                records[-1].page = last_pg
+
+        unit_rel = unit_dir.relative_to(repo_root / "docsrc").as_posix()
+        colophon = render_provenance_colophon(
+            records,
+            repo_root=repo_root,
+            gh_org=GH_ORG,
+            gh_repo=GH_REPO,
+            gh_branch=GH_BRANCH,
+            unit_rel_docsrc=unit_rel,
+        )
+        witness = (
+            "Primary witness: Bertrand Russell, *The Principles of Mathematics*, Vol. I "
+            "(Cambridge: At the University Press, 1903)."
+        )
+        raw_notes = notes_path.read_text(encoding="utf-8")
+        base_notes = re.split(
+            r"\n+(?:Primary witness:|\.\.\s+container::\s+provenance-colophon)",
+            raw_notes,
+        )[0].rstrip()
+        rendered = f"{base_notes}\n\n{witness}\n\n{colophon.strip()}\n"
+        if _write_if_changed(notes_path, rendered, write=write):
+            changed.append(f"{unit_rel}/notes.rst")
+    return changed
 
 
 def _sync_unit_svgs(
@@ -639,13 +715,16 @@ def _render_notes_file(
     *,
     folios: list[str],
     folio_map_entries: dict[str, Any],
+    repo_root: Path,
+    folios_dir: Path,
+    unit_slug: str,
 ) -> str:
-    """Compile a unit ``notes.rst`` combining editorial commentary and archival folio provenance."""
+    """Compile a unit ``notes.rst`` combining editorial commentary and archival provenance colophon."""
     meta, raw_body = _split_source_meta_and_body(src_path.read_text(encoding="utf-8"))
     anchors, body = _extract_leading_anchors(raw_body)
     body = _strip_inline_folio_directives(body)
     body = re.split(
-        r"\n+(?:Archival Folio Provenance|Folio Audit Trail[^\n]*)\n-+",
+        r"\n+(?:Archival Folio Provenance\n-+|Folio Audit Trail[^\n]*\n-+|Primary witness:|\.\.\s+container::\s+provenance-colophon)",
         body,
     )[0].strip()
 
@@ -657,7 +736,13 @@ def _render_notes_file(
         fm_fields.append(("folio", folios[0]))
         fm_fields.append(("folios", ", ".join(folios)))
 
-    prov = _render_provenance_table(folios, folio_map_entries)
+    prov = _render_provenance_colophon(
+        folios,
+        folio_map_entries,
+        repo_root=repo_root,
+        folios_dir=folios_dir,
+        unit_slug=unit_slug,
+    )
     parts = [_format_frontmatter(fm_fields)]
     if anchors:
         parts.append("\n".join(f".. _{a}:" for a in _dedupe_anchors(anchors)))
@@ -789,13 +874,16 @@ def assemble_edition(
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=do_write):
                 changed_files.append("summary.rst")
 
-        # Track 3: Critical Notes + Archival Folio Provenance -> notes.rst
+        # Track 3: Critical Notes + Archival Provenance colophon -> notes.rst
         not_src = ed_dir / "notes" / ch / f"{sec_dir_name}.rst"
         if not_src.is_file():
             rendered_not = _render_notes_file(
                 not_src,
                 folios=folios,
                 folio_map_entries=folio_map_entries,
+                repo_root=root,
+                folios_dir=folios_dir,
+                unit_slug=slug,
             )
             if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=do_write):
                 changed_files.append("notes.rst")
@@ -816,10 +904,12 @@ def assemble_edition(
             }
         )
 
-    # 4. Update docsrc/sources/_stats.rst.inc (and per-book _stats.rst.inc)
-    stats_info: dict[str, Any] | None = None
-    if (root / "docsrc" / "sources").is_dir():
-        stats_info = emit_repo_stats_rst(root, write=do_write)
+    # 4. Sync Archival Provenance colophons on Principles of Mathematics notes.rst (when present)
+    pom_changed = _sync_pom_provenance_colophons(root, write=do_write)
+    for rel_p in pom_changed:
+        diffs.append(rel_p)
+        if do_write:
+            written_files.append(rel_p)
 
     audit_ok = bool(audit.get("ok"))
     return {
@@ -831,7 +921,6 @@ def assemble_edition(
         "collections_count": len(coll_results),
         "units": units_out,
         "units_count": len(units_out),
-        "stats": stats_info,
         "diffs": [] if do_write else diffs,
         "written": written_files,
     }

@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLIX: Definitions of Various Spaces — Chapter Summary
+:title: Summary — Chapter XLIX: Definitions of Various Spaces
 :layout: book
 
 .. _pom-ch_49-chapter-summary:
 
-========================================================
+=====================================================
 Summary — Chapter XLIX: Definitions of Various Spaces
-========================================================
+=====================================================
 
 .. rubric:: Part VI — Space (§§ 412–415, pp. 429–436)
 

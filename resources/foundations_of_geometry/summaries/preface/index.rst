@@ -1,12 +1,12 @@
 :layout: book
 :type: summary
-:title: Preface & Dedication (1897) — Chapter Summary
+:title: Summary — Preface and Dedication
 
 .. _efg-preface-chapter-summary:
 
-=============================================
-Summary — Preface & Dedication (1897)
-=============================================
+================================
+Summary — Preface and Dedication
+================================
 
 .. rubric:: Haslemere, May 1897 — Dedicated to :person:`John McTaggart Ellis McTaggart <mctaggart>` (pp. v–vi)
 

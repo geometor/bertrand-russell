@@ -5,7 +5,7 @@
 :folio: §412
 :folios: §412, §413, §414, §415
 :page: 429
-:title: Definitions of Various Spaces as Classes of Relations
+:title: Definitions of Various Spaces (§§ 412–415)
 :excerpt: Constructs explicit class-definitions for projective, Euclidean, and non-Euclidean spaces and secures their mathematical existence via real-number arithmetic models.
 
 .. _pom-ch-49-spaces:
@@ -14,10 +14,10 @@
 .. _pom-ch-49-en:
 .. _pom-ch_49-sec_01-en:
 
-Definitions of Various Spaces as Classes of Relations
-=====================================================
+Definitions of Various Spaces (§§ 412–415)
+==========================================
 
-.. rubric:: Definitions of Various Spaces (§§ 412–415, pp. 429–436)
+.. rubric:: Part VI: Space — Chapter XLIX (pp. 429–436)
 
 .. _pom-412:
 

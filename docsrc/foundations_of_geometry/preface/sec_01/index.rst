@@ -5,17 +5,17 @@
 :folio: 0013
 :folios: 0013, 0014
 :page: v
-:title: Preface & Dedication (1897)
-:excerpt: Presents the dedication to A. N. Whitehead and Russell's preface framing the philosophical inquiry into non-Euclidean and projective axioms.
+:title: Preface and Dedication
+:excerpt: Presents Russell's 1897 Cambridge preface and dedication to John McTaggart Ellis McTaggart, acknowledging Klein, Bradley, Stout, and Whitehead.
 
 .. _efg-preface:
 .. _efg-preface-en:
 .. _efg-preface-sec_01-en:
 
-Preface & Dedication (1897)
-===========================
+Preface and Dedication
+======================
 
-.. rubric:: Haslemere, May 1897 — Dedicated to John McTaggart Ellis McTaggart
+.. rubric:: Haslemere, May 1897 — Dedicated to John McTaggart Ellis McTaggart (pp. v–vi)
 
 The present work is based on a dissertation submitted at the Fellowship Examination of Trinity College, Cambridge, in the year 1895. Section B of the third chapter is in the main a reprint, with some serious alterations, of an article in *Mind* (New Series, No. 17). The substance of the book has been given in the form of lectures at the Johns Hopkins University, Baltimore, and at Bryn Mawr College, Pennsylvania.
 

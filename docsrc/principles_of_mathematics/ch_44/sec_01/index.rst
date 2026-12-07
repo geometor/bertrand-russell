@@ -5,7 +5,7 @@
 :folio: §351
 :folios: §351, §352, §353, §354, §355
 :page: 371
-:title: Definition of Dimensions and Positional Manifolds
+:title: Dimensions and Complex Numbers (§§ 351–355)
 :excerpt: Refutes Cantor's cardinal-bijection threat to dimensionality by grounding spatial dimension in nested generating serial relations rather than point-set cardinality.
 
 .. _pom-ch-44-dimensions:
@@ -14,10 +14,10 @@
 .. _pom-ch-44-en:
 .. _pom-ch_44-sec_01-en:
 
-Definition of Dimensions and Positional Manifolds
-=================================================
+Dimensions and Complex Numbers (§§ 351–355)
+===========================================
 
-.. rubric:: Dimensions and Complex Numbers (§§ 351–355, pp. 371–375)
+.. rubric:: Part VI: Space — Chapter XLIV (pp. 371–375)
 
 .. _pom-351:
 

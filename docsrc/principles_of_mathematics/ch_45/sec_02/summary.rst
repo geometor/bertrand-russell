@@ -3,8 +3,10 @@
 
 .. _pom-ch_45-sec_02-summary:
 
-Summary — Möbius Nets, Projective Order, and Duality
-====================================================
+Summary — Projective Geometry (§§ 367–373)
+==========================================
+
+.. rubric:: Möbius Nets, Projective Order, and Duality (§§ 367–373, pp. 386–392)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_45-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_45-sec_02-notes>`
 

@@ -3,8 +3,10 @@
 
 .. _pom-ch_45-sec_02-notes:
 
-Critical Notes — Möbius Nets, Projective Order, and Duality
-===========================================================
+Critical Notes — Projective Geometry (§§ 367–373)
+=================================================
+
+.. rubric:: Möbius Nets, Projective Order, and Duality (§§ 367–373, pp. 386–392)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_45-sec_02-en>` · *Summary:* :ref:`Executive Summary Track <pom-ch_45-sec_02-summary>`
 
@@ -20,3 +22,9 @@ Refinement of 1897 EFG §§111–121
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 In :ref:`1897 Ch. III Sec. A <efg-113>`, Russell had not yet discovered :person:`Pieri <pieri>`'s 1898 proof deriving cyclic order purely from harmonic conjugates without assuming open segments.
+
+Primary witness: Bertrand Russell, *The Principles of Mathematics*, Vol. I (Cambridge: At the University Press, 1903).
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``§367``–``§373`` (pp. 386–392) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/bertrand-russell/tree/main/resources/bertrand_russell/sources>`_ · `Edit this unit <https://github.com/geometor/bertrand-russell/tree/main/docsrc/principles_of_mathematics/ch_45/sec_02>`_.

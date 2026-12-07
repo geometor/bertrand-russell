@@ -1,19 +1,21 @@
 :layout: book
 :type: summary
-:folio: 0110
-:folios: 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122
+:folio: 0105
+:folios: 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116
 
 .. _efg-ch_02-sec_04_erdmann-summary:
 
-Summary — Erdmann's Axioms and the Epistemology of Mechanics
-============================================================
+Summary — Erdmann
+=================
+
+.. rubric:: Erdmann's Axioms and the Epistemology of Mechanics (§§ 74–84, pp. 81–92)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_02-sec_04_erdmann-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_02-sec_04_erdmann-notes>`
 
 Executive Summary
 -----------------
 
-Chapter II (*Critical Account of Some Previous Philosophical Theories of Geometry*, §§51–101, pp. 54–116) subjects six major philosophers and scientist-philosophers to sustained mathematical and logical scrutiny: :person:`Kant <kant>` (§§51–58), :person:`Riemann <riemann>` (§§59–65), :person:`Helmholtz <helmholtz>` (§§66–73), :person:`Erdmann <erdmann>` (§§74–84), :person:`Lotze <lotze>` (§§85–96), and Delbœuf plus French conventionalists (§§97–101). Particularly notable are §§69–73, refuting Helmholtz's claim that pure geometry depends on physical rigid bodies, and §§90–95, exposing the mathematical fallacies in Lotze's attacks on parallels, spherical 2-space, and higher dimensions.
+Chapter II (*Critical Account of Some Previous Philosophical Theories of Geometry*, §§51–101, pp. 54–116) subjects six major philosophers and scientist-philosophers to sustained mathematical and logical scrutiny: :person:`Kant <kant>` (§§51–59), :person:`Riemann <riemann>` (§§60–65), :person:`Helmholtz <helmholtz>` (§§66–73), :person:`Erdmann <erdmann>` (§§74–84), :person:`Lotze <lotze>` (§§85–97), and Delbœuf plus French conventionalists (§§98–101). Particularly notable are §§69–73, refuting Helmholtz's claim that pure geometry depends on physical rigid bodies, and §§90–95, exposing the mathematical fallacies in Lotze's attacks on parallels, spherical 2-space, and higher dimensions.
 
 Key Arguments & Theses
 ----------------------

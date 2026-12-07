@@ -13,7 +13,7 @@
 II. The Axiom of Dimensions
 ===========================
 
-.. rubric:: Chapter III, Section B — Dimensions (§§ 158–161, pp. 161–163)
+.. rubric:: Chapter III, Section B: The Axioms of Metrical Geometry (§§ 158–161, pp. 161–164)
 
 .. rubric:: II. The Axiom of Dimensions. [#efg_fn163]_
 

@@ -5,8 +5,10 @@
 
 .. _efg-ch_03-sec_a4-summary:
 
-Summary — Transcendental Deduction of the Projective Axioms
-===========================================================
+Summary — Section A: The Axioms of Projective Geometry (§§ 123–140)
+===================================================================
+
+.. rubric:: Transcendental Deduction of the Projective Axioms (§§ 123–140, pp. 132–147)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_03-sec_a4-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_03-sec_a4-notes>`
 

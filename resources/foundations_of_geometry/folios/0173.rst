@@ -1,7 +1,7 @@
 :folio: 0173
 :page: 149
 :book: foundations_of_geometry
-:unit: ch_03/sec_b1
+:unit: ch_03/sec_b1, ch_03/sec_b2
 :section: ch_03 (§ 143)
 :title: Page 149 (§ 143)
 :language: en

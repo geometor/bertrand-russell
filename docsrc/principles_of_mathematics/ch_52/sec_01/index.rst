@@ -5,7 +5,7 @@
 :folio: §432
 :folios: §432, §433, §434, §435, §436
 :page: 454
-:title: Refutation of Kant's Theory of Space and Spatial Intuition
+:title: Kant's Theory of Space (§§ 432–436)
 :excerpt: Dismantles Kant's arguments from incongruous counterparts and synthetic mathematical judgments, overturning Russell's own earlier 1897 neo-Kantian position.
 
 .. _pom-ch-52-kant:
@@ -14,10 +14,10 @@
 .. _pom-ch-52-en:
 .. _pom-ch_52-sec_01-en:
 
-Refutation of Kant's Theory of Space and Spatial Intuition
-==========================================================
+Kant's Theory of Space (§§ 432–436)
+===================================
 
-.. rubric:: Kant's Theory of Space (§§ 432–436, pp. 454–461)
+.. rubric:: Part VI: Space — Chapter LII (pp. 454–461)
 
 .. _pom-432:
 

@@ -7,8 +7,10 @@
 .. _efg-introduction-summary:
 .. _efg-introduction-sec_01-summary:
 
-Summary — Psychology and Epistemology: The Problem of the A Priori
-==================================================================
+Summary — Introduction (§§ 1–4)
+===============================
+
+.. rubric:: Psychology and Epistemology: The Problem of the A Priori (§§ 1–4, pp. 1–3)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-introduction-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <efg-introduction-sec_01-notes>`
 

@@ -5,8 +5,10 @@
 .. _pom-ch-46-summary:
 .. _pom-ch_46-sec_01-summary:
 
-Summary — Pasch, Peano, and the Serial Definition of Betweenness
-================================================================
+Summary — Descriptive Geometry (§§ 374–380)
+===========================================
+
+.. rubric:: Pasch, Peano, and the Serial Definition of Betweenness (§§ 374–380, pp. 393–399)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_46-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_46-sec_01-notes>`
 

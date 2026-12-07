@@ -7,8 +7,10 @@
 .. _efg-ch-04-summary:
 .. _efg-ch_04-sec_01-summary:
 
-Summary — Relativity of Space and the Form of Externality
-=========================================================
+Summary — Philosophical Consequences (§§ 180–193)
+=================================================
+
+.. rubric:: Relativity of Space and the Form of Externality (§§ 180–193, pp. 178–187)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_04-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_04-sec_01-notes>`
 

@@ -5,8 +5,10 @@
 
 .. _efg-ch_01-sec_04-summary:
 
-Summary — Philosophical Outcome: The Indispensable Axioms of Geometry
-=====================================================================
+Summary — A Short History of Metageometry (§§ 46–50)
+====================================================
+
+.. rubric:: Philosophical Outcome: The Indispensable Axioms of Geometry (§§ 46–50, pp. 50–53)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_01-sec_04-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_01-sec_04-notes>`
 

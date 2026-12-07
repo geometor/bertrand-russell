@@ -1,7 +1,7 @@
 :folio: 0118
 :page: 94
 :book: foundations_of_geometry
-:unit: ch_02/sec_04_erdmann
+:unit: ch_02/sec_05_lotze
 :section: ch_02 (p. 94)
 :title: Page 94 (p. 94)
 :language: en

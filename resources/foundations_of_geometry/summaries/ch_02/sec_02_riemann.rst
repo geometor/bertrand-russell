@@ -1,19 +1,21 @@
 :layout: book
 :type: summary
-:folio: 0093
-:folios: 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100
+:folio: 0087
+:folios: 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094
 
 .. _efg-ch_02-sec_02_riemann-summary:
 
-Summary — Riemann's Conception of Space as a Manifold
-=====================================================
+Summary — Riemann
+=================
+
+.. rubric:: Riemann's Conception of Space as a Manifold (§§ 60–65, pp. 63–70)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_02-sec_02_riemann-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_02-sec_02_riemann-notes>`
 
 Executive Summary
 -----------------
 
-Chapter II (*Critical Account of Some Previous Philosophical Theories of Geometry*, §§51–101, pp. 54–116) subjects six major philosophers and scientist-philosophers to sustained mathematical and logical scrutiny: :person:`Kant <kant>` (§§51–58), :person:`Riemann <riemann>` (§§59–65), :person:`Helmholtz <helmholtz>` (§§66–73), :person:`Erdmann <erdmann>` (§§74–84), :person:`Lotze <lotze>` (§§85–96), and Delbœuf plus French conventionalists (§§97–101). Particularly notable are §§69–73, refuting Helmholtz's claim that pure geometry depends on physical rigid bodies, and §§90–95, exposing the mathematical fallacies in Lotze's attacks on parallels, spherical 2-space, and higher dimensions.
+Chapter II (*Critical Account of Some Previous Philosophical Theories of Geometry*, §§51–101, pp. 54–116) subjects six major philosophers and scientist-philosophers to sustained mathematical and logical scrutiny: :person:`Kant <kant>` (§§51–59), :person:`Riemann <riemann>` (§§60–65), :person:`Helmholtz <helmholtz>` (§§66–73), :person:`Erdmann <erdmann>` (§§74–84), :person:`Lotze <lotze>` (§§85–97), and Delbœuf plus French conventionalists (§§98–101). Particularly notable are §§69–73, refuting Helmholtz's claim that pure geometry depends on physical rigid bodies, and §§90–95, exposing the mathematical fallacies in Lotze's attacks on parallels, spherical 2-space, and higher dimensions.
 
 Key Arguments & Theses
 ----------------------

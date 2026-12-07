@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLIV: Dimensions and Complex Numbers — Chapter Summary
+:title: Summary — Chapter XLIV: Dimensions and Complex Numbers
 :layout: book
 
 .. _pom-ch_44-chapter-summary:
 
-==========================================================
+======================================================
 Summary — Chapter XLIV: Dimensions and Complex Numbers
-==========================================================
+======================================================
 
 .. rubric:: Part VI — Space (§§ 351–360, pp. 371–380)
 

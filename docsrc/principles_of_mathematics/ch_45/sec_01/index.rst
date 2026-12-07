@@ -5,7 +5,7 @@
 :folio: §361
 :folios: §361, §362, §363, §364, §365, §366
 :page: 381
-:title: Pieri's Projective Postulates, Lines, and Involutions
+:title: Projective Geometry (§§ 361–366)
 :excerpt: Formalizes Pieri's projective axioms of points, lines, harmonic separation, and projective involutions within pure relational logic.
 
 .. _pom-ch-45-projective:
@@ -14,10 +14,10 @@
 .. _pom-ch-45-en:
 .. _pom-ch_45-sec_01-en:
 
-Pieri's Projective Postulates, Lines, and Involutions
-=====================================================
+Projective Geometry (§§ 361–366)
+================================
 
-.. rubric:: Projective Geometry (§§ 361–366, pp. 381–386)
+.. rubric:: Part VI: Space — Chapter XLV (pp. 381–386)
 
 .. _pom-361:
 

@@ -5,7 +5,7 @@
 :folio: 0202
 :folios: 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211
 :page: 178
-:title: Relativity of Space and the Form of Externality
+:title: Philosophical Consequences (§§ 180–193)
 :excerpt: Explains why space as a pure form of externality is wholly relational, lacking intrinsic qualitative differences between distinct positions.
 
 .. _efg-ch-04-consequences:
@@ -14,10 +14,10 @@
 .. _efg-ch-04-en:
 .. _efg-ch_04-sec_01-en:
 
-Relativity of Space and the Form of Externality
-===============================================
+Philosophical Consequences (§§ 180–193)
+=======================================
 
-.. rubric:: Chapter IV: Philosophical Consequences — Form of Externality (§§ 180–193, pp. 178–187)
+.. rubric:: Chapter IV: Philosophical Consequences (pp. 178–187)
 
 .. _efg-180:
 

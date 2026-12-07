@@ -5,8 +5,10 @@
 
 .. _efg-ch_03-sec_a2-summary:
 
-Summary — Projective Coordinates and the Complete Quadrilateral
-===============================================================
+Summary — Section A: The Axioms of Projective Geometry (§§ 111–114)
+===================================================================
+
+.. rubric:: Projective Coordinates and the Complete Quadrilateral (§§ 111–114, pp. 122–127)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_03-sec_a2-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_03-sec_a2-notes>`
 

@@ -1,19 +1,21 @@
 :layout: book
 :type: summary
-:folio: 0174
-:folios: 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185
+:folio: 0173
+:folios: 0173, 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185
 
 .. _efg-ch_03-sec_b2-summary:
 
 Summary — I. The Axiom of Free Mobility
 =======================================
 
+.. rubric:: I. The Axiom of Free Mobility — Superposition, Homogeneity, and Relativity (§§ 143–157, pp. 149–161)
+
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_03-sec_b2-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_03-sec_b2-notes>`
 
 Executive Summary
 -----------------
 
-Chapter III, Section B (*The Axioms of Metrical Geometry*, §§141–179, pp. 147–177) transitions from pure projective quality to spatial quantity and measurement, deriving three *a priori* metrical axioms presupposed in any measurable spatial manifold: **I. The Axiom of Free Mobility** (Congruence, §§146–161), **II. The Axiom of Dimensions** (finite integral dimensionality, with :math:`n = 3` empirical, §§162–166), and **III. The Axiom of Distance** (unique two-point magnitude along geodesics, with local Euclidean flatness as limiting calculus condition, §§167–176).
+Chapter III, Section B (*The Axioms of Metrical Geometry*, §§141–179, pp. 147–177) transitions from pure projective quality to spatial quantity and measurement, deriving three *a priori* metrical axioms presupposed in any measurable spatial manifold: **I. The Axiom of Free Mobility** (Congruence, §§143–157), **II. The Axiom of Dimensions** (finite integral dimensionality, with :math:`n = 3` empirical, §§158–161), and **III. The Axiom of Distance** (unique two-point magnitude along geodesics, with local Euclidean flatness as limiting calculus condition, §§162–179).
 
 Key Arguments & Theses
 ----------------------
@@ -28,7 +30,7 @@ Spatial comparison of separated magnitudes requires motion without distortion; t
 
 Russell resolves four objections to congruence: chiral solids (right/left hands), temporal measurement, optical estimation, and curved surfaces embedded in 3-space.
 
-§§167–176: Unique Two-Point Distance and Spherical Exception
+§§162–179: Unique Two-Point Distance and Spherical Exception
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Pairwise point-relations require unique distance; antipodal ambiguity in spherical space (§170–172) motivates preferring Klein's polar elliptic space or treating spherical geometry via embedded intuition.

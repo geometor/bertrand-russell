@@ -13,7 +13,7 @@
 III. The Axiom of Distance
 ==========================
 
-.. rubric:: Chapter III, Section B — Distance and the Straight Line (§§ 162–179, pp. 164–177)
+.. rubric:: Chapter III, Section B: The Axioms of Metrical Geometry (§§ 162–179, pp. 164–177)
 
 .. rubric:: III. The Axiom of Distance.
 

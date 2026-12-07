@@ -5,8 +5,10 @@
 
 .. _efg-introduction-sec_03-summary:
 
-Summary — Methodological Forecast of the Work
-=============================================
+Summary — Forecast of the Work
+==============================
+
+.. rubric:: Methodological Forecast of the Work (§ 9, pp. 5–6)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-introduction-sec_03-en>` · *Critical Notes:* :ref:`Notes Track <efg-introduction-sec_03-notes>`
 

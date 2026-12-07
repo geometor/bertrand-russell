@@ -3,8 +3,10 @@
 
 .. _pom-ch_01-sec_02-summary:
 
-Summary — Logical Constants, Variables, and Relation to Pure Logic
-==================================================================
+Summary — Definition of Pure Mathematics (§§ 6–10)
+==================================================
+
+.. rubric:: Logical Constants, Variables, and Relation to Pure Logic (§§ 6–10, pp. 5–9)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_01-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_01-sec_02-notes>`
 

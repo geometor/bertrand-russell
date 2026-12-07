@@ -5,8 +5,10 @@
 
 .. _efg-ch_01-sec_03-summary:
 
-Summary — Third Period: The Projective Period
-=============================================
+Summary — Third Period
+======================
+
+.. rubric:: The Projective Period — Cayley, Klein, and Sophus Lie (§§ 30–45, pp. 27–50)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_01-sec_03-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_01-sec_03-notes>`
 

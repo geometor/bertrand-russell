@@ -5,15 +5,15 @@
 :folio: 0029
 :folios: 0029, 0030
 :page: 5
-:title: Methodological Forecast of the Work
+:title: Forecast of the Work
 :excerpt: Outlines the four-chapter architecture moving from metageometrical history and philosophical critique to transcendental deduction of projective and metrical axioms.
 
 .. _efg-introduction-sec_03-en:
 
-Methodological Forecast of the Work
-===================================
+Forecast of the Work
+====================
 
-.. rubric:: Introduction: Our Problem Defined (§ 9, pp. 5–6)
+.. rubric:: Introduction: Our Problem Defined by Its Relations to Logic, Psychology and Mathematics (§ 9, pp. 5–6)
 
 .. _efg-9:
 

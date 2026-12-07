@@ -5,15 +5,15 @@
 :folio: 0051
 :folios: 0051, 0052, 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074
 :page: 27
-:title: Third Period: The Projective Period
+:title: Third Period
 :excerpt: Expounds the projective third period of Cayley and Klein, deriving Euclidean, hyperbolic, and elliptic metrics from cross-ratio invariance relative to the Absolute conic.
 
 .. _efg-ch_01-sec_03-en:
 
-Third Period: The Projective Period
-===================================
+Third Period
+============
 
-.. rubric:: A Short History of Metageometry — Cayley, Klein, Lie (§§ 30–45, pp. 27–50)
+.. rubric:: Chapter I: A Short History of Metageometry (§§ 30–45, pp. 27–50)
 
 .. rubric:: Third Period.
 

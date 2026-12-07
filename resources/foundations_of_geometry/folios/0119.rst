@@ -1,7 +1,7 @@
 :folio: 0119
 :page: 95
 :book: foundations_of_geometry
-:unit: ch_02/sec_04_erdmann
+:unit: ch_02/sec_05_lotze
 :section: ch_02 (p. 95)
 :title: Page 95 (p. 95)
 :language: en

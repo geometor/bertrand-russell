@@ -3,8 +3,10 @@
 
 .. _pom-ch_01-sec_02-notes:
 
-Critical Notes — Logical Constants, Variables, and Relation to Pure Logic
-=========================================================================
+Critical Notes — Definition of Pure Mathematics (§§ 6–10)
+=========================================================
+
+.. rubric:: Logical Constants, Variables, and Relation to Pure Logic (§§ 6–10, pp. 5–9)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_01-sec_02-en>` · *Summary:* :ref:`Executive Summary Track <pom-ch_01-sec_02-summary>`
 
@@ -20,3 +22,9 @@ Leibniz's Anticipation (§5)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Russell notes that :person:`Leibniz <leibniz>` sought to prove Euclidean axioms logically, failing only because he lacked asymmetric relational logic and assumed Euclidean space categorically necessary.
+
+Primary witness: Bertrand Russell, *The Principles of Mathematics*, Vol. I (Cambridge: At the University Press, 1903).
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``pom-§6``–``pom-§10`` (pp. 5–9) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/bertrand-russell/tree/main/resources/bertrand_russell/sources>`_ · `Edit this unit <https://github.com/geometor/bertrand-russell/tree/main/docsrc/principles_of_mathematics/ch_01/sec_02>`_.

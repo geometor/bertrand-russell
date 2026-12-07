@@ -5,8 +5,10 @@
 .. _pom-ch-01-summary:
 .. _pom-ch_01-sec_01-summary:
 
-Summary — Pure Mathematics as Formal Implication (p implies q)
-==============================================================
+Summary — Definition of Pure Mathematics (§§ 1–5)
+=================================================
+
+.. rubric:: Pure Mathematics as Formal Implication (p implies q) (§§ 1–5, pp. 3–5)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_01-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_01-sec_01-notes>`
 
