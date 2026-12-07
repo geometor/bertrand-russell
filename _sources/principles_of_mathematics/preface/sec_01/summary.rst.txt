@@ -4,8 +4,10 @@
 .. _pom-preface-summary:
 .. _pom-preface-sec_01-summary:
 
-Summary — Preface (1903)
-========================
+Summary — Preface
+=================
+
+.. rubric:: Preface to the 1903 First Edition — Logicism, Propositional Realism, and the Indefinables (pp. v–ix)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-preface-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-preface-sec_01-notes>`
 

@@ -5,8 +5,10 @@
 .. _pom-ch-48-summary:
 .. _pom-ch_48-sec_01-summary:
 
-Summary — Projective and Descriptive Metric and the Absolute Quadric
-====================================================================
+Summary — Relation of Metrical to Projective and Descriptive Geometry (§§ 405–411)
+==================================================================================
+
+.. rubric:: Projective and Descriptive Metric and the Absolute Quadric (§§ 405–411, pp. 419–428)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_48-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_48-sec_01-notes>`
 

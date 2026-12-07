@@ -5,8 +5,10 @@
 
 .. _efg-ch_01-sec_02-summary:
 
-Summary — Second Period: The Metrical Period
-============================================
+Summary — Second Period
+=======================
+
+.. rubric:: The Metrical Period — Riemann, Helmholtz, and Beltrami (§§ 16–29, pp. 13–27)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_01-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_01-sec_02-notes>`
 

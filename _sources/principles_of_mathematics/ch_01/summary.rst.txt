@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter I: Definition of Pure Mathematics — Chapter Summary
+:title: Summary — Chapter I: Definition of Pure Mathematics
 :layout: book
 
 .. _pom-ch_01-chapter-summary:
 
-=======================================================
+===================================================
 Summary — Chapter I: Definition of Pure Mathematics
-=======================================================
+===================================================
 
 .. rubric:: Part I — The Indefinables of Mathematics (§§ 1–10, pp. 3–9)
 

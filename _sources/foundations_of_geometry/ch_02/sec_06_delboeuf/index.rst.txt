@@ -5,15 +5,15 @@
 :folio: 0134
 :folios: 0134, 0135, 0136, 0137, 0138, 0139, 0140
 :page: 110
-:title: Delbœuf and Recent French Geometrical Speculation
+:title: Delbœuf
 :excerpt: Evaluates Joseph Delboeuf's attempt to ground Euclidean similarity on homogeneous isogenous spaces alongside recent French geometrical philosophy.
 
 .. _efg-ch_02-sec_06_delboeuf-en:
 
-Delbœuf and Recent French Geometrical Speculation
-=================================================
+Delbœuf
+=======
 
-.. rubric:: Critical Account of Previous Philosophical Theories — Delbœuf (§§ 98–101, pp. 110–116)
+.. rubric:: Chapter II: Critical Account of Some Previous Philosophical Theories of Geometry (§§ 98–101, pp. 110–116)
 
 .. _efg-p110:
 

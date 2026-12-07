@@ -5,7 +5,7 @@
 :folio: §416
 :folios: §416, §417, §418, §419, §420, §421, §422
 :page: 437
-:title: The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
+:title: The Continuity of Space (§§ 416–422)
 :excerpt: Defines the spatial continuum via Dedekind cuts and Cantorian perfect sets, dissolving classical paradoxes of indivisibles and infinite divisibility.
 
 .. _pom-ch-50-continuity:
@@ -14,10 +14,10 @@
 .. _pom-ch-50-en:
 .. _pom-ch_50-sec_01-en:
 
-The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
-============================================================
+The Continuity of Space (§§ 416–422)
+====================================
 
-.. rubric:: The Continuity of Space (§§ 416–422, pp. 437–444)
+.. rubric:: Part VI: Space — Chapter L (pp. 437–444)
 
 .. _pom-416:
 

@@ -5,8 +5,10 @@
 .. _pom-ch-50-summary:
 .. _pom-ch_50-sec_01-summary:
 
-Summary — The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum
-======================================================================
+Summary — The Continuity of Space (§§ 416–422)
+==============================================
+
+.. rubric:: The Spatial Continuum, Dedekind Cuts, and Cantor's Continuum (§§ 416–422, pp. 437–444)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_50-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_50-sec_01-notes>`
 

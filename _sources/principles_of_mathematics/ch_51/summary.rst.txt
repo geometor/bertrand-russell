@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter LI: Logical Arguments Against Points — Chapter Summary
+:title: Summary — Chapter LI: Logical Arguments Against Points
 :layout: book
 
 .. _pom-ch_51-chapter-summary:
 
-==========================================================
+======================================================
 Summary — Chapter LI: Logical Arguments Against Points
-==========================================================
+======================================================
 
 .. rubric:: Part VI — Space (§§ 423–431, pp. 445–453)
 

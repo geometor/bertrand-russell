@@ -5,15 +5,15 @@
 :folio: 0151
 :folios: 0151, 0152, 0153, 0154, 0155, 0156
 :page: 127
-:title: The Principle of Duality and the Antinomy of the Point
+:title: Section A: The Axioms of Projective Geometry (§§ 115–122)
 :excerpt: Analyzes the projective principle of duality between points and lines/planes and diagnoses the resulting antinomy of the extensionless point.
 
 .. _efg-ch_03-sec_a3-en:
 
-The Principle of Duality and the Antinomy of the Point
-======================================================
+Section A: The Axioms of Projective Geometry (§§ 115–122)
+=========================================================
 
-.. rubric:: Chapter III, Section A — Duality and Qualitative Equivalence (§§ 115–122, pp. 127–132)
+.. rubric:: Chapter III, Section A: The Axioms of Projective Geometry (pp. 127–132)
 
 .. _efg-115:
 

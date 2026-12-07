@@ -1,12 +1,12 @@
 :type: summary
-:title: Preface (1903) — Chapter Summary
+:title: Summary — Preface
 :layout: book
 
 .. _pom-preface-chapter-summary:
 
-==============================
-Summary — Preface (1903)
-==============================
+=================
+Summary — Preface
+=================
 
 .. rubric:: Front Matter (London, December 1902 · pp. v–ix)
 

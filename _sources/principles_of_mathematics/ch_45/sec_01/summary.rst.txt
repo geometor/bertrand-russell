@@ -5,8 +5,10 @@
 .. _pom-ch-45-summary:
 .. _pom-ch_45-sec_01-summary:
 
-Summary — Pieri's Projective Postulates, Lines, and Involutions
-===============================================================
+Summary — Projective Geometry (§§ 361–366)
+==========================================
+
+.. rubric:: Pieri's Projective Postulates, Lines, and Involutions (§§ 361–366, pp. 381–386)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_45-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_45-sec_01-notes>`
 

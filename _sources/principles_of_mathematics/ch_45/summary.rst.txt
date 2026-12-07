@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLV: Projective Geometry — Chapter Summary
+:title: Summary — Chapter XLV: Projective Geometry
 :layout: book
 
 .. _pom-ch_45-chapter-summary:
 
-===============================================
+==========================================
 Summary — Chapter XLV: Projective Geometry
-===============================================
+==========================================
 
 .. rubric:: Part VI — Space (§§ 361–373, pp. 381–392)
 

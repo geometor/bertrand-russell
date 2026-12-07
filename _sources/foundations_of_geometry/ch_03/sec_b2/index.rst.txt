@@ -2,9 +2,9 @@
 :type: section
 :order: 6
 :canonical_id: III.B.2
-:folio: 0174
-:folios: 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185
-:page: 150
+:folio: 0173
+:folios: 0173, 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185
+:page: 149
 :title: I. The Axiom of Free Mobility
 :excerpt: Establishes the Axiom of Free Mobility—that spatial figures can be moved without distortion—as the logical prerequisite for spatial congruence and constant curvature.
 
@@ -13,7 +13,18 @@
 I. The Axiom of Free Mobility
 =============================
 
-.. rubric:: Chapter III, Section B — Free Mobility (§§ 144–157, pp. 150–160)
+.. rubric:: Chapter III, Section B: The Axioms of Metrical Geometry (§§ 143–157, pp. 149–161)
+
+.. rubric:: I. The Axiom of Free Mobility.
+
+.. _efg-143:
+
+§ 143. Measurement requires a criterion of spatial equality
+-----------------------------------------------------------
+
+.. _efg-p150:
+
+**143.** Metrical Geometry, to begin with, may be defined as the science which deals with the comparison and relations of spatial magnitudes. The conception of magnitude, therefore, is necessary from the start. Some of Euclid's axioms, accordingly, have been classed as arithmetical, and have been supposed to have nothing particular to do with space. Such are the axioms that equals added to or subtracted from equals give equals, and that things which are equal to the same thing are equal to one another. These axioms, it is said, are purely arithmetical, and do not, like the others, ascribe an adjective to space. As regards their use in arithmetic, this is of course true. But if an arithmetical axiom is to be applied to spatial magnitudes, it must have some spatial import [#efg_fn147]_, and thus even this class is not, in Geometry, *merely* arithmetical. Fortunately, the geometrical element is the same in all the axioms of this class—we can see at once, in fact, that it can amount to no more than a definition of spatial magnitude [#efg_fn148]_. Again, since the space with which Geometry deals is infinitely divisible, a definition of spatial magnitude reduces itself to a definition of spatial equality, for, as soon as we have this last, we can compare two spatial magnitudes by dividing each into a number of equal units, and counting the number of such units in each [#efg_fn149]_. The ratio of the number of units is, of course, the ratio of the two magnitudes.
 
 .. _efg-144:
 
@@ -144,6 +155,12 @@ Even if we waive this fundamental objection, however, others remain. To begin wi
 **157.** In summing up the argument we have just concluded, we may exhibit it, in consequence of the two preceding paragraphs, in the form of a completed circle. Starting from the conditions of spatial measurement, we found that the comparison, required for measurement, could only be effected by superposition. But we found, further, that the result of such comparison will only be unambiguous, if spatial magnitudes and shapes are unaltered by motion in space, if, in other words, shapes do not depend upon absolute position in space. But this axiom can only be true if space is homogeneous and position merely relative. Conversely, if position is assumed to be merely relative, a change of magnitude in motion—involving as it does, the assertion of absolute position—is impossible, and our test of spatial equality is therefore adequate. But position in any form of externality must be purely relative, since externality cannot be an intrinsic property of anything. Our axiom, therefore, is *à priori* in a double sense. It is presupposed in all spatial measurement, and it is a necessary property of any form of externality. A similar double apriority, we shall see, appears in our other necessary axioms.
 
 .. rubric:: Footnotes
+
+.. [#efg_fn147] Contrast Erdmann, op. cit. p. 138.
+
+.. [#efg_fn148] Cf. Erdmann, op. cit. p. 164.
+
+.. [#efg_fn149] Strictly speaking, this method is only applicable where the two magnitudes are commensurable. But if we take infinite divisibility rigidly, the units can theoretically be taken so small as to obtain any required degree of approximation. The difficulty is the universal one of applying to continua the essentially discrete conception of number.
 
 .. [#efg_fn150] Cf. Erdmann, op. cit. p. 50.
 

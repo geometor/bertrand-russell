@@ -5,8 +5,10 @@
 
 .. _efg-introduction-sec_02-summary:
 
-Summary — The Logical Criterion of Necessity and Experience
-===========================================================
+Summary — Introduction (§§ 5–8)
+===============================
+
+.. rubric:: The Logical Criterion of Necessity and Experience (§§ 5–8, pp. 3–5)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-introduction-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <efg-introduction-sec_02-notes>`
 

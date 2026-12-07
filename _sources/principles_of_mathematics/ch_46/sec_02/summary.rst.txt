@@ -3,8 +3,10 @@
 
 .. _pom-ch_46-sec_02-summary:
 
-Summary — Ideal Points, Lines, Planes, and Projective Completion
-================================================================
+Summary — Descriptive Geometry (§§ 381–387)
+===========================================
+
+.. rubric:: Ideal Points, Lines, Planes, and Projective Completion (§§ 381–387, pp. 399–403)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_46-sec_02-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_46-sec_02-notes>`
 

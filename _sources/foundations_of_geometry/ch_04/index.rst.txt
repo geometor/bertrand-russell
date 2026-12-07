@@ -12,7 +12,7 @@
 Chapter IV: Philosophical Consequences
 ======================================
 
-.. rubric:: Philosophical Consequences (§§ 180–209, pp. 178–201)
+.. rubric:: §§ 180–209 (pp. 178–201)
 
 The philosophical synthesis confronting the antinomy of the point and resolving the conflict between the relativity of empty space and the necessity of matter for geometrical relations.
 

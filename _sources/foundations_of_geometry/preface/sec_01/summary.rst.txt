@@ -6,8 +6,10 @@
 .. _efg-preface-summary:
 .. _efg-preface-sec_01-summary:
 
-Summary — Preface & Dedication (1897)
-=====================================
+Summary — Preface and Dedication
+================================
+
+.. rubric:: Haslemere, May 1897 — Dedicated to John McTaggart Ellis McTaggart (pp. v–vi)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-preface-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <efg-preface-sec_01-notes>`
 

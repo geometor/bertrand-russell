@@ -3,8 +3,10 @@
 
 .. _pom-ch_47-sec_03-summary:
 
-Summary — Angles as Stretches of Rays, Areas, and the Metrical Hierarchy
-========================================================================
+Summary — Metrical Geometry (§§ 400–404)
+========================================
+
+.. rubric:: Angles as Stretches of Rays, Areas, and the Metrical Hierarchy (§§ 400–404, pp. 414–418)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_47-sec_03-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_47-sec_03-notes>`
 

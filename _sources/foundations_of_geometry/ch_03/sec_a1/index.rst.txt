@@ -5,7 +5,7 @@
 :folio: 0141
 :folios: 0141, 0142, 0143, 0144, 0145, 0146
 :page: 117
-:title: The Nature and Qualitative Postulates of Projective Geometry
+:title: Section A: The Axioms of Projective Geometry (§§ 102–110)
 :excerpt: Formulates the qualitative postulates of projective geometry—homogeneity, unique straight-line determination, and plane incidence—prior to all metrical distance.
 
 .. _efg-ch-03a-projective:
@@ -13,10 +13,10 @@
 .. _efg-ch-03a:
 .. _efg-ch_03-sec_a1-en:
 
-The Nature and Qualitative Postulates of Projective Geometry
-============================================================
+Section A: The Axioms of Projective Geometry (§§ 102–110)
+=========================================================
 
-.. rubric:: Chapter III, Section A — Projective Geometry (§§ 102–110, pp. 117–122)
+.. rubric:: Chapter III, Section A: The Axioms of Projective Geometry (pp. 117–122)
 
 .. _efg-102:
 

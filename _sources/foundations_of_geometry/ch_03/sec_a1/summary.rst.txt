@@ -7,8 +7,10 @@
 .. _efg-ch-03a-summary:
 .. _efg-ch_03-sec_a1-summary:
 
-Summary — The Nature and Qualitative Postulates of Projective Geometry
-======================================================================
+Summary — Section A: The Axioms of Projective Geometry (§§ 102–110)
+===================================================================
+
+.. rubric:: The Nature and Qualitative Postulates of Projective Geometry (§§ 102–110, pp. 117–122)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <efg-ch_03-sec_a1-en>` · *Critical Notes:* :ref:`Notes Track <efg-ch_03-sec_a1-notes>`
 

@@ -3,9 +3,9 @@
 :order: 5
 :canonical_id: III.B.1
 :folio: 0171
-:folios: 0171, 0172, 0173, 0174
+:folios: 0171, 0172, 0173
 :page: 147
-:title: The Postulate of Measurement and Motion
+:title: Section B: The Axioms of Metrical Geometry (§§ 141–142)
 :excerpt: Transitions from projective to metrical geometry by showing that quantitative spatial measurement requires an a priori criterion of equality across distant positions.
 
 .. _efg-ch-03b-metrical:
@@ -13,10 +13,10 @@
 .. _efg-ch-03b:
 .. _efg-ch_03-sec_b1-en:
 
-The Postulate of Measurement and Motion
-=======================================
+Section B: The Axioms of Metrical Geometry (§§ 141–142)
+=======================================================
 
-.. rubric:: Chapter III, Section B — Metrical Geometry (§§ 141–143, pp. 147–150)
+.. rubric:: Chapter III, Section B: The Axioms of Metrical Geometry (pp. 147–149)
 
 .. _efg-141:
 
@@ -40,25 +40,8 @@ Metrical Geometry is, then, a necessary part of the science of space, and a part
 
 Let us now examine in detail the prerequisites of spatial measurement. We shall find three axioms, without which such measurement would be impossible, but with which it is adequate to decide, empirically and approximately, the Euclidean or non-Euclidean nature of our actual space. We shall find, further, that these three axioms can be deduced from the conception of a form of externality, and owe nothing to the evidence of intuition. They are, therefore, like their equivalents the axioms of projective Geometry, *à priori*, and deducible from the conditions of spatial experience. This experience, accordingly, can never disprove them, since its very existence presupposes them.
 
-.. rubric:: I. The Axiom of Free Mobility.
-
-.. _efg-143:
-
-§ 143. Measurement requires a criterion of spatial equality
------------------------------------------------------------
-
-.. _efg-p150:
-
-**143.** Metrical Geometry, to begin with, may be defined as the science which deals with the comparison and relations of spatial magnitudes. The conception of magnitude, therefore, is necessary from the start. Some of Euclid's axioms, accordingly, have been classed as arithmetical, and have been supposed to have nothing particular to do with space. Such are the axioms that equals added to or subtracted from equals give equals, and that things which are equal to the same thing are equal to one another. These axioms, it is said, are purely arithmetical, and do not, like the others, ascribe an adjective to space. As regards their use in arithmetic, this is of course true. But if an arithmetical axiom is to be applied to spatial magnitudes, it must have some spatial import [#efg_fn147]_, and thus even this class is not, in Geometry, *merely* arithmetical. Fortunately, the geometrical element is the same in all the axioms of this class—we can see at once, in fact, that it can amount to no more than a definition of spatial magnitude [#efg_fn148]_. Again, since the space with which Geometry deals is infinitely divisible, a definition of spatial magnitude reduces itself to a definition of spatial equality, for, as soon as we have this last, we can compare two spatial magnitudes by dividing each into a number of equal units, and counting the number of such units in each [#efg_fn149]_. The ratio of the number of units is, of course, the ratio of the two magnitudes.
-
 .. rubric:: Footnotes
 
 .. [#efg_fn145] A detailed proof has been given above, Chap. I. 3rd period. It is to be observed that any reference to infinitely distant elements involves metrical ideas.
 
 .. [#efg_fn146] Cf. :ref:`Section A, §§ 115–117. <efg-115>`
-
-.. [#efg_fn147] Contrast Erdmann, op. cit. p. 138.
-
-.. [#efg_fn148] Cf. Erdmann, op. cit. p. 164.
-
-.. [#efg_fn149] Strictly speaking, this method is only applicable where the two magnitudes are commensurable. But if we take infinite divisibility rigidly, the units can theoretically be taken so small as to obtain any required degree of approximation. The difficulty is the universal one of applying to continua the essentially discrete conception of number.

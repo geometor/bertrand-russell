@@ -21,8 +21,7 @@ geometor.bertrand_russell.assemble
        co-located calibrated ``.euclid-graphic`` SVGs, and interactive ``:g:`` wiring)
      - ``summary.rst`` (analytical summary compiled from ``summaries/<ch>/<sec>.rst``)
      - ``notes.rst`` (editorial commentary from ``notes/<ch>/<sec>.rst`` plus deterministic
-       **Archival Folio Provenance** table linking every folio to Internet Archive
-       ``anessayonfounda01russgoog`` and GitHub witness files)
+       **Archival Provenance** colophon rendered via ``render_provenance_colophon``)
 
    Usage::
 

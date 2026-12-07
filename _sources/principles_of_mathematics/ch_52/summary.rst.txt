@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter LII: Kant's Theory of Space — Chapter Summary
+:title: Summary — Chapter LII: Kant's Theory of Space
 :layout: book
 
 .. _pom-ch_52-chapter-summary:
 
-==================================================
+=============================================
 Summary — Chapter LII: Kant's Theory of Space
-==================================================
+=============================================
 
 .. rubric:: Part VI — Space (§§ 432–436, pp. 454–461)
 

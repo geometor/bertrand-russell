@@ -1,12 +1,12 @@
 :type: summary
-:title: Chapter XLVIII: Metrical, Projective, and Descriptive Geometry — Chapter Summary
+:title: Summary — Chapter XLVIII: Relation of Metrical to Projective and Descriptive Geometry
 :layout: book
 
 .. _pom-ch_48-chapter-summary:
 
-================================================================================
-Summary — Chapter XLVIII: Relation of Metrical to Projective & Descriptive Space
-================================================================================
+=====================================================================================
+Summary — Chapter XLVIII: Relation of Metrical to Projective and Descriptive Geometry
+=====================================================================================
 
 .. rubric:: Part VI — Space (§§ 405–411, pp. 419–428)
 

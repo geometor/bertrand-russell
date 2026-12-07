@@ -5,7 +5,7 @@
 :folio: §405
 :folios: §405, §406, §407, §408, §409, §410, §411
 :page: 419
-:title: Projective and Descriptive Metric and the Absolute Quadric
+:title: Relation of Metrical to Projective and Descriptive Geometry (§§ 405–411)
 :excerpt: Shows how hyperbolic, elliptic, and Euclidean metrics arise projectively from an invariant Absolute quadric while distinguishing intrinsic distance from projective coordinates.
 
 .. _pom-ch-48-relation:
@@ -14,10 +14,10 @@
 .. _pom-ch-48-en:
 .. _pom-ch_48-sec_01-en:
 
-Projective and Descriptive Metric and the Absolute Quadric
-==========================================================
+Relation of Metrical to Projective and Descriptive Geometry (§§ 405–411)
+========================================================================
 
-.. rubric:: Relation of Metrical to Projective and Descriptive Geometry (§§ 405–411, pp. 419–428)
+.. rubric:: Part VI: Space — Chapter XLVIII (pp. 419–428)
 
 .. _pom-405:
 

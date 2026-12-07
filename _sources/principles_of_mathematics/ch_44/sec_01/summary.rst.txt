@@ -5,8 +5,10 @@
 .. _pom-ch-44-summary:
 .. _pom-ch_44-sec_01-summary:
 
-Summary — Definition of Dimensions and Positional Manifolds
-===========================================================
+Summary — Dimensions and Complex Numbers (§§ 351–355)
+=====================================================
+
+.. rubric:: Definition of Dimensions and Positional Manifolds (§§ 351–355, pp. 371–375)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_44-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_44-sec_01-notes>`
 
@@ -23,8 +25,8 @@ Key Arguments & Theses
 
 Summarizing :person:`Gauss <gauss>`, :person:`Lobachevsky <lobatchewsky>`, :person:`Bolyai <bolyai>`, :person:`Riemann <riemann>`, :person:`Beltrami <beltrami>`, and :person:`Cayley <cayley>`–:person:`Klein <klein>`, Russell shows how metageometry forced the separation of pure relational geometry from physical space.
 
-§§354–356: Purely Logical Definition of :math:`n` Dimensions
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+§§354–356: Purely Logical Definition of n Dimensions
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 An :math:`n`-dimensional series is defined inductively through :math:`n` transitive asymmetrical relations mapping terms through nested classes of series, resolving Cantor's discovery that a line and a plane have the same cardinal number of points.
 

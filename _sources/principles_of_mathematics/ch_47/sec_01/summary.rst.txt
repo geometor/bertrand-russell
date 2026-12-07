@@ -5,8 +5,10 @@
 .. _pom-ch-47-summary:
 .. _pom-ch_47-sec_01-summary:
 
-Summary — Critique of Euclid, Superposition, and Rigid Bodies
-=============================================================
+Summary — Metrical Geometry (§§ 388–391)
+========================================
+
+.. rubric:: Critique of Euclid, Superposition, and Rigid Bodies (§§ 388–391, pp. 404–407)
 
 *Primary Text:* :ref:`Read Verbatim Section Track <pom-ch_47-sec_01-en>` · *Critical Notes:* :ref:`Notes Track <pom-ch_47-sec_01-notes>`
 
