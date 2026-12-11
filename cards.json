@@ -5157,7 +5157,9 @@
       "description": "Archival first-edition scan witness of Bertrand Russell’s An Essay on the Foundations of Geometry (Cambridge: At the University Press, 1897) from the Harvard College Library Farrar Fund copy (Math 5038.97 A).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/bertrand-russell/_static/medallion.svg",
-      "image_alt": "An Essay on the Foundations of Geometry — 1897 Harvard College Library Witness",
+      "image": "https://geometor.github.io/bertrand-russell/foundations_of_geometry/ch_03/sec_a2/0149.g1.svg",
+      "image_alt": "An Essay on the Foundations of Geometry — Sources & Build",
+      "media_style": "vector",
       "facets": {
         "author": "Bertrand Russell",
         "year": "1897",
